@@ -1,0 +1,127 @@
+* ******************************************************************************
+
+* iCEcube Report
+
+* Version:            2020.12.27943
+
+* Build Date:         Dec  9 2020 17:31:51
+
+* File Generated:     May 3 2024 12:25:29
+
+* Purpose:            General info of design implementation
+
+* Copyright (C) 2006-2010 by Lattice Semiconductor Corp. All rights reserved.
+
+* ******************************************************************************
+
+Synthesis/Placement Summary:
+----------------------------
+    Status:  Successful
+    Runtime: 1 seconds
+
+Device Info:
+------------
+    Device Family: iCE40UP
+    Device:        iCE40UP5K
+    Package:       SG48
+
+Design statistics:
+------------------
+    FFs:                  939
+    LUTs:                 2063
+    RAMs:                 8
+    IOBs:                 12
+    GBs:                  2
+    PLLs:                 0
+    Warm Boots:           0
+    SPIs:                 0
+    I2Cs:                 0
+    HFOSCs:               1
+    LFOSCs:               0
+    RGBA_DRVs:            0
+    LEDDA_IPs:            0
+    DSPs:                 0
+    SPRAMs:               3
+    FILTER_50NSs:         0
+
+Logic Resource Utilization:
+---------------------------
+    Total Logic Cells: 2115/5280
+        Combinational Logic Cells: 1176     out of   5280      22.2727%
+        Sequential Logic Cells:    939      out of   5280      17.7841%
+        Logic Tiles:               343      out of   660       51.9697%
+    Registers: 
+        Logic Registers:           939      out of   5280      17.7841%
+        IO Registers:              0        out of   480       0
+    Block RAMs:                    8        out of   30        26.6667%
+    Warm Boots:                    0        out of   1         0%
+    SPIs:                          0        out of   2         0%
+    I2Cs:                          0        out of   2         0%
+    HFOSCs:                        1        out of   1         100%
+    LFOSCs:                        0        out of   1         0%
+    RGBA_DRVs:                     0        out of   1         0%
+    LEDDA_IPs:                     0        out of   1         0%
+    DSPs:                          0        out of   8         0%
+    SPRAMs:                        3        out of   4         75%
+    FILTER_50NSs:                  0        out of   2         0%
+    Pins:
+        Input Pins:                2        out of   39        5.12821%
+        Output Pins:               8        out of   39        20.5128%
+        InOut Pins:                2        out of   39        5.12821%
+    Global Buffers:                2        out of   8         25%
+    PLLs:                          0        out of   1         0%
+
+IO Bank Utilization:
+--------------------
+    Bank 3: 0        out of   0         0%
+    Bank 1: 0        out of   0         0%
+    Bank 0: 6        out of   17        35.2941%
+    Bank 2: 6        out of   22        27.2727%
+
+Detailed I/O Info:
+------------------
+    Input Pins: 
+    Pin Number  Direction  IO Standard  Pull Up  IO Bank  IO Function                                Signal Name 
+    ----------  ---------  -----------  -------  -------  -----------                                ----------- 
+    17          Input      SB_LVCMOS    No       2        Simple Input                               spi_miso_i  
+    46          Input      SB_LVCMOS    No       2        Simple Input                               uart_rxd_i  
+
+    Output Pins: 
+    Pin Number  Direction  IO Standard  Pull Up  IO Bank  IO Function                                Signal Name 
+    ----------  ---------  -----------  -------  -------  -----------                                ----------- 
+    2           Output     SB_LVCMOS    No       2        Simple Output                              uart_txd_o  
+    14          Output     SB_LVCMOS    No       2        Simple Output                              spi_mosi_o  
+    15          Output     SB_LVCMOS    No       2        Simple Output                              spi_sclk_o  
+    16          Output     SB_LVCMOS    No       2        Simple Output                              spi_cs_o    
+    23          Output     SB_LVCMOS    No       0        Simple Output                              test4       
+    26          Output     SB_LVCMOS    No       0        Simple Output                              test3       
+    34          Output     SB_LVCMOS    No       0        Simple Output                              test2       
+    43          Output     SB_LVCMOS    No       0        Simple Output                              test1       
+
+    Inoutput Pins: 
+    Pin Number  Direction  IO Standard  Pull Up  IO Bank  IO Function                                Signal Name 
+    ----------  ---------  -----------  -------  -------  -----------                                ----------- 
+    31          InOut      SB_LVCMOS    Yes      0        Simple Input Output Tristatable by Enable  i2c_scl_io  
+    32          InOut      SB_LVCMOS    Yes      0        Simple Input Output Tristatable by Enable  i2c_sda_io  
+
+Detailed Global Buffer Info:
+----------------------------
+    Buffer Number  IO Bank  Driven By  Fanout  Signal Name                         
+    -------------  -------  ---------  ------  -----------                         
+    6              2                   44      neo430_top_test_inst.rd_en_i_g      
+    2              0                   44      neo430_top_test_inst.rst_gen_i_g_3  
+
+
+Router Summary:
+---------------
+    Status:  Successful
+    Runtime: 19 seconds
+
+Routing Resource Utilization:
+-----------------------------
+              Local line of tile    15599 out of 110555      14.1097%
+                          Span 4     5531 out of  23008      24.0395%
+                         Span 12      874 out of   4464      19.5789%
+                  Global network        3 out of      8      37.5%
+      Vertical Inter-LUT Connect      400 out of   4620      8.65801%
+

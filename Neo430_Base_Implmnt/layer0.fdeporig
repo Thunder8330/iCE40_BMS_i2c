@@ -1,0 +1,250 @@
+#defaultlanguage:vhdl
+#OPTIONS:"|-layerid|0|-orig_srs|osyn|-top|neo430_test|-prodtype|synplify_pro|-useclone|-ui|-primux|-fixsmult|-infer_seqShift|-ice|-sdff_counter|-nram|-divnmod|-nostructver|-lite|-ui|-fid2|-ram|-sharing|on|-ll|2000|-autosm|-ignore_undefined_lib|-lib|neo430|-lib|work|-lib|work|-lib|work|-lib|neo430|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|ice|-lib|neo430|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work"
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\bin64\\c_vhdl.exe":1629731589
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\location.map":1629731591
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\std.vhd":1629731591
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\snps_haps_pkg.vhd":1629731591
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\std1164.vhd":1629731591
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\numeric.vhd":1629731591
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\umr_capim.vhd":1629731591
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\arith.vhd":1629731591
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\unsigned.vhd":1629731591
+#CUR:"C:\\lscc\\iCEcube2.2020.12\\synpbase\\lib\\vhd\\hyperents.vhd":1629731591
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\library\\neo430_package.vhd":1646935156
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_addr_gen.vhd":1603194637
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_alu.vhd":1603194637
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_boot_rom.vhd":1603194637
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_bootloader_image.vhd":1646910565
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_cfu.vhd":1651045526
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_control.vhd":1603194637
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_cpu.vhd":1607958642
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_dmem.vhd":1622723210
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_exirq.vhd":1603194637
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_freq_gen.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_gpio.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_imem.vhd":1635235280
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_muldiv.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_pwm.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_reg_file.vhd":1621609391
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_spi.vhd":1614604395
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_sysconfig.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_test.vhd":1651062870
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_timer.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_top.vhd":1646935350
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_trng.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_twi.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_uart.vhd":1646906271
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_wb_interface.vhd":1603194638
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\library\\vcomponent_vital.vhd":1622723130
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\neo430_application_image.vhd":1606414422
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\CLOCK_SHIFT_CALC.vhd":1648139010
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\clock_status_check.vhd":1646841053
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\Local_pps_gen.vhd":1648055498
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\gnss_absolute_date_update.vhd":1643277041
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\Local_clock_drift.vhd":1648055547
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\PLL_FREQ_DIV.vhd":1649165400
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\clock_handler\\clock_handler.vhd":1646762825
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\clock_handler\\clk_validation.vhd":1646847231
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\gnss_status_check.vhd":1646847756
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\SPI_interface\\SB_RAM256x16.vhd":1651055353
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\SPI_interface\\SPI_handler.vhd":1651061632
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\SPI_interface\\SPI_slave.vhd":1651060931
+#CUR:"C:\\Users\\PC-FHU\\Documents\\FPGA\\Lattice\\456.011.402 - Time module\\hdl\\SPI_interface\\sram_32x8bits.vhd":1651056801
+0 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\library\neo430_package.vhd" vhdl
+1 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_addr_gen.vhd" vhdl
+2 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_alu.vhd" vhdl
+3 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_boot_rom.vhd" vhdl
+4 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_bootloader_image.vhd" vhdl
+5 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_cfu.vhd" vhdl
+6 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_control.vhd" vhdl
+7 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_cpu.vhd" vhdl
+8 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_dmem.vhd" vhdl
+9 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_exirq.vhd" vhdl
+10 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_freq_gen.vhd" vhdl
+11 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_gpio.vhd" vhdl
+12 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_imem.vhd" vhdl
+13 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_muldiv.vhd" vhdl
+14 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_pwm.vhd" vhdl
+15 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_reg_file.vhd" vhdl
+16 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_spi.vhd" vhdl
+17 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_sysconfig.vhd" vhdl
+18 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_test.vhd" vhdl
+19 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_timer.vhd" vhdl
+20 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_top.vhd" vhdl
+21 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_trng.vhd" vhdl
+22 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_twi.vhd" vhdl
+23 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_uart.vhd" vhdl
+24 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_wb_interface.vhd" vhdl
+25 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\library\vcomponent_vital.vhd" vhdl
+26 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_application_image.vhd" vhdl
+27 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\CLOCK_SHIFT_CALC.vhd" vhdl
+28 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\clock_status_check.vhd" vhdl
+29 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\Local_pps_gen.vhd" vhdl
+30 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\gnss_absolute_date_update.vhd" vhdl
+31 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\Local_clock_drift.vhd" vhdl
+32 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\PLL_FREQ_DIV.vhd" vhdl
+33 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\clock_handler\clock_handler.vhd" vhdl
+34 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\clock_handler\clk_validation.vhd" vhdl
+35 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\gnss_status_check.vhd" vhdl
+36 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\SPI_interface\SB_RAM256x16.vhd" vhdl
+37 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\SPI_interface\SPI_handler.vhd" vhdl
+38 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\SPI_interface\SPI_slave.vhd" vhdl
+39 "C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\SPI_interface\sram_32x8bits.vhd" vhdl
+
+# Dependency Lists (Uses list)
+0 -1
+1 0 
+2 0 
+3 0 4 
+4 -1
+5 33 34 0 
+6 0 
+7 6 15 2 1 0 
+8 0 25 
+9 0 
+10 0 
+11 0 
+12 0 26 25 
+13 0 
+14 0 
+15 0 
+16 0 
+17 0 
+18 20 37 0 
+19 0 
+20 7 12 8 3 13 24 23 16 11 19 5 14 22 21 9 10 17 0 
+21 0 
+22 0 
+23 0 
+24 0 
+25 -1
+26 -1
+27 -1
+28 -1
+29 -1
+30 -1
+31 -1
+32 -1
+33 32 29 30 31 27 
+34 35 28 
+35 -1
+36 -1
+37 39 38 
+38 -1
+39 36 
+
+# Dependency Lists (Users Of)
+0 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 3 2 1 
+1 7 
+2 7 
+3 20 
+4 3 
+5 20 
+6 7 
+7 20 
+8 20 
+9 20 
+10 20 
+11 20 
+12 20 
+13 20 
+14 20 
+15 7 
+16 20 
+17 20 
+18 -1
+19 20 
+20 18 
+21 20 
+22 20 
+23 20 
+24 20 
+25 12 8 
+26 12 
+27 33 
+28 34 
+29 33 
+30 33 
+31 33 
+32 33 
+33 5 
+34 5 
+35 34 
+36 39 
+37 18 
+38 37 
+39 37 
+
+# Design Unit to File Association
+arch work neo430_addr_gen neo430_addr_gen_rtl 1
+module work neo430_addr_gen 1
+arch work neo430_alu neo430_alu_rtl 2
+module work neo430_alu 2
+arch work neo430_boot_rom neo430_boot_rom_rtl 3
+module work neo430_boot_rom 3
+arch work neo430_cfu neo430_cfu_rtl 5
+module work neo430_cfu 5
+arch work neo430_control neo430_control_rtl 6
+module work neo430_control 6
+arch work neo430_cpu neo430_cpu_rtl 7
+module work neo430_cpu 7
+arch work neo430_dmem neo430_dmem_rtl 8
+module work neo430_dmem 8
+arch work neo430_exirq neo430_exirq_rtl 9
+module work neo430_exirq 9
+arch work neo430_freq_gen neo430_freq_gen_rtl 10
+module work neo430_freq_gen 10
+arch work neo430_gpio neo430_gpio_rtl 11
+module work neo430_gpio 11
+arch work neo430_imem neo430_imem_rtl 12
+module work neo430_imem 12
+arch work neo430_muldiv neo430_muldiv_rtl 13
+module work neo430_muldiv 13
+arch work neo430_pwm neo430_pwm_rtl 14
+module work neo430_pwm 14
+arch work neo430_reg_file neo430_reg_file_rtl 15
+module work neo430_reg_file 15
+arch work neo430_spi neo430_spi_rtl 16
+module work neo430_spi 16
+arch work neo430_sysconfig neo430_sysconfig_rtl 17
+module work neo430_sysconfig 17
+arch work neo430_test neo430_test_rtl 18
+module work neo430_test 18
+arch work neo430_timer neo430_timer_rtl 19
+module work neo430_timer 19
+arch work neo430_top neo430_top_rtl 20
+module work neo430_top 20
+arch work neo430_trng neo430_trng_rtl 21
+module work neo430_trng 21
+arch work neo430_twi neo430_twi_rtl 22
+module work neo430_twi 22
+arch work neo430_uart neo430_uart_rtl 23
+module work neo430_uart 23
+arch work neo430_wb_interface neo430_wb_interface_rtl 24
+module work neo430_wb_interface 24
+arch work clock_shift_calc rtl 27
+module work clock_shift_calc 27
+arch work clock_status_check rtl 28
+module work clock_status_check 28
+arch work local_pps_gen rtl 29
+module work local_pps_gen 29
+arch work gnss_absolute_date_update rtl 30
+module work gnss_absolute_date_update 30
+arch work local_clock_drift rtl 31
+module work local_clock_drift 31
+arch work pll_freq_div rtl 32
+module work pll_freq_div 32
+arch work local_clock_handler rtl 33
+module work local_clock_handler 33
+arch work clk_validation rtl 34
+module work clk_validation 34
+arch work gnss_status_check rtl 35
+module work gnss_status_check 35
+arch work sb_ram256x16 sb_ram256x16_arch 36
+module work sb_ram256x16 36
+arch work spi_handler rtl 37
+module work spi_handler 37
+arch work spi_slave rtl 38
+module work spi_slave 38
+arch work two_port_sram_32x8bits rtl 39
+module work two_port_sram_32x8bits 39

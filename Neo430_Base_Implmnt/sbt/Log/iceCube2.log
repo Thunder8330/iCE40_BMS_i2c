@@ -1,0 +1,1541 @@
+12:19:03
+"C:\lscc\iCEcube2.2020.12\sbt_backend\bin\win32\opt\synpwrap\synpwrap.exe" -prj "Neo430_Base_syn.prj" -log "Neo430_Base_Implmnt/Neo430_Base.srr"
+starting Synthesisrunning SynthesisCopyright (C) 1992-2014 Lattice Semiconductor Corporation. All rights reserved.
+
+==contents of Neo430_Base_Implmnt/Neo430_Base.srr
+#Build: Synplify Pro L-2016.09L+ice40, Build 077R, Dec  2 2016
+#install: C:\lscc\iCEcube2.2020.12\synpbase
+#OS: Windows 8 6.2
+#Hostname: DESKTOP-L83DEFS
+
+# Fri May 03 12:24:05 2024
+
+#Implementation: Neo430_Base_Implmnt
+
+Synopsys HDL Compiler, version comp2016q3p1, Build 141R, built Dec  5 2016
+@N|Running in 64-bit mode
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+
+Synopsys VHDL Compiler, version comp2016q3p1, Build 141R, built Dec  5 2016
+@N|Running in 64-bit mode
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+
+@N: CD720 :"C:\lscc\iCEcube2.2020.12\synpbase\lib\vhd\std.vhd":123:18:123:21|Setting time resolution to ps
+@N:"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":48:7:48:17|Top entity is set to neo430_test.
+Options changed - recompiling
+VHDL syntax check successful!
+Options changed - recompiling
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":48:7:48:17|Synthesizing work.neo430_test.neo430_test_rtl.
+@W: CD280 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":78:10:78:17|Unbound component SB_HFOSC mapped to black box
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":78:10:78:17|Synthesizing work.sb_hfosc.syn_black_box.
+Post processing for work.sb_hfosc.syn_black_box
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":88:9:88:13|Signal clk_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":89:9:89:19|Signal clk_cycle_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":91:9:91:13|Signal sw1_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":96:9:96:15|Signal twi_sda is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":97:9:97:15|Signal twi_scl is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":107:9:107:17|Signal clk_ref_r is undriven. Either assign the signal a value or remove the signal declaration.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":70:7:70:16|Synthesizing work.neo430_top.neo430_top_rtl.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":220:8:220:17|Signal cfu_wren_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":221:8:221:17|Signal cfu_rden_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":222:8:222:18|Signal cfu_datai_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":223:8:223:18|Signal cfu_datao_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":224:8:224:17|Signal cfu_addr_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":225:8:225:20|Signal uart_rx_sel_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":227:8:227:17|Signal uart_rxd_r is undriven. Either assign the signal a value or remove the signal declaration.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":45:7:45:22|Synthesizing work.neo430_sysconfig.neo430_sysconfig_rtl.
+Post processing for work.neo430_sysconfig.neo430_sysconfig_rtl
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":47:7:47:21|Synthesizing work.neo430_freq_gen.neo430_freq_gen_rtl.
+Post processing for work.neo430_freq_gen.neo430_freq_gen_rtl
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Register bit data_o(12) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Register bit data_o(13) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Register bit data_o(14) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Register bit data_o(15) is always 0.
+@W: CL279 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Pruning register bits 15 to 12 of data_o(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":46:7:46:16|Synthesizing work.neo430_twi.neo430_twi_rtl.
+Post processing for work.neo430_twi.neo430_twi_rtl
+@W: CL271 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":126:4:126:5|Pruning unused bits 3 to 1 of ctrl_4(8 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(9) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(10) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(11) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(12) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(13) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(14) is always 0.
+@W: CL279 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Pruning register bits 14 to 9 of data_o(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":49:7:49:16|Synthesizing work.neo430_cfu.neo430_cfu_rtl.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Signal user_reg10 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Signal user_reg11 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Signal user_reg12 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Signal user_reg13 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":101:9:101:18|Signal user_reg14 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":102:9:102:18|Signal user_reg15 is undriven. Either assign the signal a value or remove the signal declaration.
+Post processing for work.neo430_cfu.neo430_cfu_rtl
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 0 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 1 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 2 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 3 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 4 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 5 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 6 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 7 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 8 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 9 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 10 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 11 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 12 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 13 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 14 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 15 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 0 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 1 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 2 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 3 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 4 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 5 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 6 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 7 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 8 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 9 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 10 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 11 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 12 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 13 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 14 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 15 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 0 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 1 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 2 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 3 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 4 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 5 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 6 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 7 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 8 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 9 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 10 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 11 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 12 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 13 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 14 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 15 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 0 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 1 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 2 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 3 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 4 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 5 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 6 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 7 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 8 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 9 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 10 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 11 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 12 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 13 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 14 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 15 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":69:1:69:5|Signal test4 is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":68:1:68:5|Signal test3 is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":67:1:67:5|Signal test2 is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":66:1:66:5|Signal test1 is floating; a simulation mismatch is possible.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg9[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg8[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg7[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg6[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg5[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg4[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg3[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg2[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal user_reg1[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":155:4:155:5|Feedback mux created for signal cfu_ctrl_reg[15:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_timer.vhd":47:7:47:18|Synthesizing work.neo430_timer.neo430_timer_rtl.
+Post processing for work.neo430_timer.neo430_timer_rtl
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_gpio.vhd":46:7:46:17|Synthesizing work.neo430_gpio.neo430_gpio_rtl.
+Post processing for work.neo430_gpio.neo430_gpio_rtl
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_spi.vhd":45:7:45:16|Synthesizing work.neo430_spi.neo430_spi_rtl.
+Post processing for work.neo430_spi.neo430_spi_rtl
+@W: CL271 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_spi.vhd":127:4:127:5|Pruning unused bits 15 to 14 of ctrl_4(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":45:7:45:17|Synthesizing work.neo430_uart.neo430_uart_rtl.
+Post processing for work.neo430_uart.neo430_uart_rtl
+@W: CL265 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":198:4:198:5|Removing unused bit 0 of uart_rx_sreg_4(8 downto 0). Either assign all bits or reduce the width of the signal.
+@W: CL265 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":142:4:142:5|Removing unused bit 15 of ctrl_4(15 downto 0). Either assign all bits or reduce the width of the signal.
+@W: CL265 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":142:4:142:5|Removing unused bit 11 of ctrl_4(15 downto 0). Either assign all bits or reduce the width of the signal.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_boot_rom.vhd":46:7:46:21|Synthesizing work.neo430_boot_rom.neo430_boot_rom_rtl.
+Post processing for work.neo430_boot_rom.neo430_boot_rom_rtl
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_dmem.vhd":47:7:47:17|Synthesizing work.neo430_dmem.neo430_dmem_rtl.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_dmem.vhd":71:9:71:19|Signal dmem_file_l is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_dmem.vhd":72:9:72:19|Signal dmem_file_h is undriven. Either assign the signal a value or remove the signal declaration.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\library\vcomponent_vital.vhd":9:10:9:22|Synthesizing ice.sb_spram256ka.syn_black_box.
+Post processing for ice.sb_spram256ka.syn_black_box
+Post processing for work.neo430_dmem.neo430_dmem_rtl
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":52:7:52:17|Synthesizing work.neo430_imem.neo430_imem_rtl.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":101:9:101:28|Signal imem_file_init_ram_l is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":102:9:102:28|Signal imem_file_init_ram_h is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":109:9:109:23|Signal imem_file_ram_l is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":110:9:110:23|Signal imem_file_ram_h is undriven. Either assign the signal a value or remove the signal declaration.
+Post processing for work.neo430_imem.neo430_imem_rtl
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cpu.vhd":44:7:44:16|Synthesizing work.neo430_cpu.neo430_cpu_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_addr_gen.vhd":44:7:44:21|Synthesizing work.neo430_addr_gen.neo430_addr_gen_rtl.
+Post processing for work.neo430_addr_gen.neo430_addr_gen_rtl
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":44:7:44:16|Synthesizing work.neo430_alu.neo430_alu_rtl.
+Post processing for work.neo430_alu.neo430_alu_rtl
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":70:9:70:14|Signal parity is floating; a simulation mismatch is possible.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":44:7:44:21|Synthesizing work.neo430_reg_file.neo430_reg_file_rtl.
+@N: CD604 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":200:8:200:21|OTHERS clause is not synthesized.
+Post processing for work.neo430_reg_file.neo430_reg_file_rtl
+@N: CL134 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":75:9:75:16|Found RAM reg_file, depth=16, width=16
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(5) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(6) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(7) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(9) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(10) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(11) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(12) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(13) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":44:7:44:20|Synthesizing work.neo430_control.neo430_control_rtl.
+@N: CD231 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":71:15:71:16|Using onehot encoding for type state_t. For example, enumeration reset is mapped to "100000000000000000000000".
+@N: CD604 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":105:6:105:22|OTHERS clause is not synthesized.
+@N: CD604 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":656:6:656:19|OTHERS clause is not synthesized.
+Post processing for work.neo430_control.neo430_control_rtl
+Post processing for work.neo430_cpu.neo430_cpu_rtl
+@W: CL169 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cpu.vhd":170:4:170:5|Pruning unused register rd_ff_2. Make sure that there are no unused intermediate registers.
+Post processing for work.neo430_top.neo430_top_rtl
+@W: CL271 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":277:4:277:5|Pruning unused bits 8 to 7 of clk_div_ff_2(11 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":277:4:277:5|Pruning unused bits 4 to 3 of clk_div_ff_2(11 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+Post processing for work.neo430_test.neo430_test_rtl
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":71:1:71:5|Signal test4 is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":70:1:70:5|Signal test3 is floating; a simulation mismatch is possible.
+@W: CL169 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":217:1:217:2|Pruning unused register clk_div_r_2(3 downto 0). Make sure that there are no unused intermediate registers.
+@N: CL201 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":118:4:118:5|Trying to extract state machine for register state.
+Extracted state machine for register state
+State machine has 24 reachable states with original encodings of:
+   000000000000000000000001
+   000000000000000000000010
+   000000000000000000000100
+   000000000000000000001000
+   000000000000000000010000
+   000000000000000000100000
+   000000000000000001000000
+   000000000000000010000000
+   000000000000000100000000
+   000000000000001000000000
+   000000000000010000000000
+   000000000000100000000000
+   000000000001000000000000
+   000000000010000000000000
+   000000000100000000000000
+   000000001000000000000000
+   000000010000000000000000
+   000000100000000000000000
+   000001000000000000000000
+   000010000000000000000000
+   000100000000000000000000
+   001000000000000000000000
+   010000000000000000000000
+   100000000000000000000000
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":52:4:52:9|Input port bit 15 of sreg_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":52:4:52:9|Input port bits 13 to 9 of sreg_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":52:4:52:9|Input port bits 7 to 5 of sreg_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":56:4:56:9|Input port bit 4 of flag_i(4 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":58:4:58:9|Input port bits 28 to 12 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":51:4:51:9|Input port bits 15 to 9 of sreg_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":51:4:51:9|Input port bits 7 to 3 of sreg_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":53:4:53:9|Input port bits 28 to 20 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":53:4:53:9|Input port bits 11 to 0 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_addr_gen.vhd":54:4:54:9|Input port bits 28 to 27 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_addr_gen.vhd":54:4:54:9|Input port bits 19 to 0 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":165:4:165:5|Register bit uart_tx_sreg(9) is always 1.
+@W: CL260 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":165:4:165:5|Pruning register bit 9 of uart_tx_sreg(9 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@N: CL201 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":198:4:198:5|Trying to extract state machine for register uart_rx_avail.
+Extracted state machine for register uart_rx_avail
+State machine has 3 reachable states with original encodings of:
+   00
+   01
+   11
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":58:4:58:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":58:4:58:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":59:4:59:9|Input port bit 15 of data_i(15 downto 0) is unused 
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":59:4:59:9|Input port bit 11 of data_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_spi.vhd":51:4:51:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_spi.vhd":51:4:51:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_gpio.vhd":52:4:52:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_gpio.vhd":52:4:52:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_timer.vhd":53:4:53:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_timer.vhd":53:4:53:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":57:4:57:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":57:4:57:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":63:4:63:11|Input clkgen_i is unused.
+@N: CL201 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":166:4:166:5|Trying to extract state machine for register arbiter.
+Extracted state machine for register arbiter
+State machine has 8 reachable states with original encodings of:
+   000
+   001
+   010
+   011
+   100
+   101
+   110
+   111
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":52:4:52:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":52:4:52:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":53:4:53:9|Input port bits 15 to 9 of data_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":53:4:53:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":53:4:53:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL260 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bit 15 of data_o(15 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@W: CL279 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bits 11 to 9 of data_o(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL260 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bit 7 of data_o(15 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@W: CL279 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bits 5 to 4 of data_o(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL260 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bit 1 of data_o(15 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":76:4:76:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":76:4:76:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":75:4:75:9|Input wren_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":77:4:77:9|Input data_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":114:4:114:14|Input uart1_rxd_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":116:4:116:14|Input uart2_rxd_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":126:4:126:11|Input wb_dat_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":132:4:132:11|Input wb_ack_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":134:4:134:12|Input ext_irq_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":51:4:51:8|Input clk_i is unused.
+
+At c_vhdl Exit (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 1347MB peak: 1478MB)
+
+Process took 0h:00m:05s realtime, 0h:00m:05s cputime
+
+Process completed successfully.
+# Fri May 03 12:24:11 2024
+
+###########################################################]
+Synopsys Netlist Linker, version comp2016q3p1, Build 141R, built Dec  5 2016
+@N|Running in 64-bit mode
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 70MB peak: 70MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri May 03 12:24:11 2024
+
+###########################################################]
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:05s; Memory used current: 3MB peak: 4MB)
+
+Process took 0h:00m:06s realtime, 0h:00m:05s cputime
+
+Process completed successfully.
+# Fri May 03 12:24:11 2024
+
+###########################################################]
+Synopsys Netlist Linker, version comp2016q3p1, Build 141R, built Dec  5 2016
+@N|Running in 64-bit mode
+File C:\Users\PC-FHU\Documents\FPGA\Lattice\ice40up5k_breakout_board\Neo430_Base_Implmnt\synwork\Neo430_Base_comp.srs changed - recompiling
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 70MB peak: 71MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Fri May 03 12:24:12 2024
+
+###########################################################]
+Pre-mapping Report
+
+# Fri May 03 12:24:12 2024
+
+Synopsys Lattice Technology Pre-mapping, Version maplat, Build 1612R, Built Dec  5 2016 10:31:39
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+Product Version L-2016.09L+ice40
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 100MB)
+
+@A: MF827 |No constraint file specified.
+@L: C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\Neo430_Base_scck.rpt 
+Printing clock  summary report in "C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\Neo430_Base_scck.rpt" file 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 104MB peak: 107MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 104MB peak: 107MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 105MB peak: 107MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 105MB peak: 108MB)
+
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_gpio.vhd":98:4:98:5|Removing sequential instance irq_mask[15:0] (in view: work.neo430_gpio(neo430_gpio_rtl)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_freq_gen.vhd":148:4:148:5|Removing sequential instance freq_gen_o[2:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+ICG Latch Removal Summary:
+Number of ICG latches removed:	0
+Number of ICG latches not removed:	0
+syn_allowed_resources : blockrams=30  set on top level netlist neo430_test
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 135MB peak: 137MB)
+
+
+
+Clock Summary
+*****************
+
+Start                                    Requested     Requested     Clock        Clock                     Clock
+Clock                                    Frequency     Period        Type         Group                     Load 
+-----------------------------------------------------------------------------------------------------------------
+System                                   1.0 MHz       1000.000      system       system_clkgroup           0    
+neo430_test|cpu_clk_r_inferred_clock     12.0 MHz      83.320        inferred     Autoconstr_clkgroup_0     814  
+=================================================================================================================
+
+@W: MT529 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_control.vhd":118:4:118:5|Found inferred clock neo430_test|cpu_clk_r_inferred_clock which controls 814 sequential elements including neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.state[0:23]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 
+
+Finished Pre Mapping Phase.
+@N: BN225 |Writing default property annotation file C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\Neo430_Base.sap.
+
+Starting constraint checker (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 135MB peak: 137MB)
+
+Encoding state machine state[0:23] (in view: work.neo430_control(neo430_control_rtl))
+original code -> new code
+   000000000000000000000001 -> 000000000000000000000001
+   000000000000000000000010 -> 000000000000000000000010
+   000000000000000000000100 -> 000000000000000000000100
+   000000000000000000001000 -> 000000000000000000001000
+   000000000000000000010000 -> 000000000000000000010000
+   000000000000000000100000 -> 000000000000000000100000
+   000000000000000001000000 -> 000000000000000001000000
+   000000000000000010000000 -> 000000000000000010000000
+   000000000000000100000000 -> 000000000000000100000000
+   000000000000001000000000 -> 000000000000001000000000
+   000000000000010000000000 -> 000000000000010000000000
+   000000000000100000000000 -> 000000000000100000000000
+   000000000001000000000000 -> 000000000001000000000000
+   000000000010000000000000 -> 000000000010000000000000
+   000000000100000000000000 -> 000000000100000000000000
+   000000001000000000000000 -> 000000001000000000000000
+   000000010000000000000000 -> 000000010000000000000000
+   000000100000000000000000 -> 000000100000000000000000
+   000001000000000000000000 -> 000001000000000000000000
+   000010000000000000000000 -> 000010000000000000000000
+   000100000000000000000000 -> 000100000000000000000000
+   001000000000000000000000 -> 001000000000000000000000
+   010000000000000000000000 -> 010000000000000000000000
+   100000000000000000000000 -> 100000000000000000000000
+Encoding state machine uart_rx_avail[0:2] (in view: work.neo430_uart(neo430_uart_rtl))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   11 -> 10
+Encoding state machine arbiter[0:7] (in view: work.neo430_twi(neo430_twi_rtl))
+original code -> new code
+   000 -> 000
+   001 -> 001
+   010 -> 010
+   011 -> 011
+   100 -> 100
+   101 -> 101
+   110 -> 110
+   111 -> 111
+@N: MO225 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_twi.vhd":166:4:166:5|There are no possible illegal states for state machine arbiter[0:7] (in view: work.neo430_twi(neo430_twi_rtl)); safe FSM implementation is not required.
+None
+None
+
+Finished constraint checker (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 139MB peak: 141MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 51MB peak: 141MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Fri May 03 12:24:13 2024
+
+###########################################################]
+Map & Optimize Report
+
+# Fri May 03 12:24:13 2024
+
+Synopsys Lattice Technology Mapper, Version maplat, Build 1612R, Built Dec  5 2016 10:31:39
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+Product Version L-2016.09L+ice40
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 100MB peak: 100MB)
+
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 101MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 101MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 101MB peak: 101MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 101MB peak: 103MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 134MB peak: 136MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+@N: MT206 |Auto Constrain mode is enabled
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_freq_gen.vhd":148:4:148:5|Removing sequential instance nco_core\.nco_phase_accu_2[16:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.sdffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_freq_gen.vhd":148:4:148:5|Removing sequential instance nco_core\.nco_phase_accu_1[16:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.sdffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_freq_gen.vhd":148:4:148:5|Removing sequential instance nco_core\.nco_phase_accu_0[16:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.sdffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_freq_gen.vhd":148:4:148:5|Removing sequential instance nco_prsc_tick[2:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_freq_gen.vhd":114:4:114:5|Removing sequential instance wr_access\.tuning_word_2[15:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_freq_gen.vhd":114:4:114:5|Removing sequential instance wr_access\.tuning_word_1[15:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_freq_gen.vhd":114:4:114:5|Removing sequential instance wr_access\.tuning_word_0[15:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@W: FX1039 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_top.vhd":248:4:248:5|User-specified initial value defined for instance neo430_top_test_inst.rst_gen[3:0] is being ignored. 
+@W: FX1039 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_test.vhd":106:61:106:61|User-specified initial value defined for instance clk_lat[4:0] is being ignored. 
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 137MB peak: 142MB)
+
+@N: MO231 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_top.vhd":265:4:265:5|Found counter in view:work.neo430_top(neo430_top_rtl) instance clk_div[11:0] 
+Encoding state machine state[0:23] (in view: work.neo430_control(neo430_control_rtl))
+original code -> new code
+   000000000000000000000001 -> 000000000000000000000001
+   000000000000000000000010 -> 000000000000000000000010
+   000000000000000000000100 -> 000000000000000000000100
+   000000000000000000001000 -> 000000000000000000001000
+   000000000000000000010000 -> 000000000000000000010000
+   000000000000000000100000 -> 000000000000000000100000
+   000000000000000001000000 -> 000000000000000001000000
+   000000000000000010000000 -> 000000000000000010000000
+   000000000000000100000000 -> 000000000000000100000000
+   000000000000001000000000 -> 000000000000001000000000
+   000000000000010000000000 -> 000000000000010000000000
+   000000000000100000000000 -> 000000000000100000000000
+   000000000001000000000000 -> 000000000001000000000000
+   000000000010000000000000 -> 000000000010000000000000
+   000000000100000000000000 -> 000000000100000000000000
+   000000001000000000000000 -> 000000001000000000000000
+   000000010000000000000000 -> 000000010000000000000000
+   000000100000000000000000 -> 000000100000000000000000
+   000001000000000000000000 -> 000001000000000000000000
+   000010000000000000000000 -> 000010000000000000000000
+   000100000000000000000000 -> 000100000000000000000000
+   001000000000000000000000 -> 001000000000000000000000
+   010000000000000000000000 -> 010000000000000000000000
+   100000000000000000000000 -> 100000000000000000000000
+@W: MO160 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_control.vhd":668:4:668:5|Register bit irq_buf[3] (in view view:work.neo430_control(neo430_control_rtl)) is always 0. To keep the instance, apply syn_preserve=1 on the instance.
+@W: MO160 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_control.vhd":668:4:668:5|Register bit irq_buf[2] (in view view:work.neo430_control(neo430_control_rtl)) is always 0. To keep the instance, apply syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_control.vhd":127:4:127:5|Removing instance neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[25] because it is equivalent to instance neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[10]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: FX703 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_reg_file.vhd":75:9:75:16|Unable to map RAM instance reg_file[15:0] to RAM for technology specified. 
+@N: MF135 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_reg_file.vhd":75:9:75:16|RAM reg_file[15:0] (in view: work.neo430_reg_file(neo430_reg_file_rtl)) is 16 words by 16 bits.
+Encoding state machine uart_rx_avail[0:2] (in view: work.neo430_uart(neo430_uart_rtl))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   11 -> 10
+@N: MO231 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_uart.vhd":198:4:198:5|Found counter in view:work.neo430_uart(neo430_uart_rtl) instance uart_rx_baud_cnt[7:0] 
+@N: MO231 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_uart.vhd":165:4:165:5|Found counter in view:work.neo430_uart(neo430_uart_rtl) instance uart_tx_baud_cnt[7:0] 
+@N: MF179 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_timer.vhd":155:21:155:31|Found 16 by 16 bit equality operator ('==') match (in view: work.neo430_timer(neo430_timer_rtl))
+Encoding state machine arbiter[0:7] (in view: work.neo430_twi(neo430_twi_rtl))
+original code -> new code
+   000 -> 000
+   001 -> 001
+   010 -> 010
+   011 -> 011
+   100 -> 100
+   101 -> 101
+   110 -> 110
+   111 -> 111
+@N: MO225 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_twi.vhd":166:4:166:5|There are no possible illegal states for state machine arbiter[0:7] (in view: work.neo430_twi(neo430_twi_rtl)); safe FSM implementation is not required.
+@N: MF794 |RAM reg_file[15:0] required 256 registers during mapping 
+
+Starting factoring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 141MB peak: 142MB)
+
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_control.vhd":668:4:668:5|Removing sequential instance neo430_cpu_inst.neo430_control_inst.irq_vec[1] (in view: work.neo430_top(neo430_top_rtl)) because it does not drive other instances.
+
+Finished factoring (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 178MB peak: 178MB)
+
+
+Finished gated-clock and generated-clock conversion (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 169MB peak: 179MB)
+
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_reg_file.vhd":75:9:75:16|Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[14] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_reg_file.vhd":75:9:75:16|Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[14] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_reg_file.vhd":75:9:75:16|Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_reg_file.vhd":75:9:75:16|Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 155MB peak: 179MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 156MB peak: 179MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 156MB peak: 179MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 155MB peak: 179MB)
+
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_00 = 1849B12A0E2A11B1A220AC02208960810888198B188200808088839380B1B899.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_01 = 980240600108822228A28A2228928A06089020008A94820DAE04AEC504005288.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_02 = 8110240812A1918203D8100800522201CC80E2654B1B1A100001098400000220.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_03 = 60644461841842482212AF1092911A15094A60CB1A148A2288288A2088ABC695.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_04 = 222201B182C92114A3923492A106C6064852402086011585614601188092A144.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_05 = 0B211841186111862012C628624620412C4284060A0C0388020B2C01008022A2.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_06 = 03A08555554B7766D34FAB260801F3403008140F0002284A0012CD08A200092A.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_07 = 408100000047222285688AA1168CC001570100AA2A7071881092952C828EA12A.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_08 = 2CCB5CB5421CADECB528AD727E335ACA46A128CA1A34924E4220880E08204086.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_09 = 0000000000000000000000003226AA81F488E18B098182E0F0B82204A28CCFA3.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_0A = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_0B = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_00 = FFBA4F953222855A92E3EF0330FEA3C34048FA9AE8CF13234F8473FE8D2FFC8C.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_01 = A900FCD1E2C4CC2D2BBFB22D2B9FB2C3344F23F48FDBCF3524D53542DB0C7D7C.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_02 = 90203F2403BA8AA33368FD9CE34D120F46732DD4A955A92FFFFE3E0F30FE21F3.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_03 = A423FA9239E7AFB21D3DFF0FBDA8A82FFEFF9369A90FA92E39E7BEC8747FC3E2.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_04 = 00C0455AB2F25A9FD5D15AADA3D56A42787FFAB34A3EFE7FBFCA0C0438ADA1F2.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_05 = D1D2E0EAE0DAE20D8B3EF8E7AEF9E7BEEB9E38DA768B0B33FFA1F403331308C8.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_06 = 8E900FFFFFC1FCAAA6BFFEEACAF10A6C42CCD6C4AC04AFA63D9574F4BF38F379.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_07 = CC033FFFFCFFD2EA0EA4B983EA4F700DEFE2BB280AD29A833F303F3FCC8E83A2.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_08 = 30CDA4D84364B6C8D8FEC69054305ACA3685090BF32F32A55303FCC01043FFCF.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_09 = 000000000000000000000000442EAC0684DCC48C0AA302E8808A1803AE1DC3E3.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_0A = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_0B = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_00 = 8F072C0FD03D20000C03FFB710EC0CF3F73B003C03F0DD1C3733B3FF744007DF.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_01 = 03C3CACCCFFFF9F3C01FE4F3C00FE4F8CF0FD00F400079F64100434000F330F7.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_02 = 0E0B780B0010200FC3DF30331C1FEE3000BC0BCCC00000C000003F7C10ECCCCC.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_03 = 03C3C0FC10411FE4CCC0C8021CC300C04003EC0000FC0FC010412F933332008C.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_04 = 8483F0003CFECC4000FBF83CCE000038F738C0CCF0D0D0D43D0FCC3F0B2CCCC8.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_05 = C03C07C007C00B7C1CE07347343343348F34F37C333BBFF30BF00CEC30DDC088.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_06 = F40E0C0000213CC440000DD0F1FC3CBF0FFF0FF0BF33C3007F3F2F270FD1EB32.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_07 = F8F03000002FCC077C0303DE003F7EFC0CDD000CC23B0039F2BE32BF313F5C22.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_08 = 340AA4AA0EE42A80AA290AB10BAB8C9CA73EBC3C07F07FFFFF3C0333F3CECAC2.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_09 = 00000000000000000000000008B00BAFB9BAAC213D384F0E03D393EE30EBAC08.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_0A = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_0B = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_00 = 4C94A010900C40001220CC6121A001E34642598040E509296846400024800CCC.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_01 = 0300C21B3A4EEA0789A72807898728039EB002000809C7100000030A49CA168C.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_02 = 102610222200002381CE368E69B390A00C0003100400012000020C6421A2B879.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_03 = 042CDA3A0820B72B87800021B100012006070800010DA3A208209CAE1E000850.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_04 = EAE0200002CCC02066C005B129400042C614DA39E18202C0B02380B21AB12850.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_05 = 0A7A664A664A606492964B24B24B24B220B20B2204E92BA8032A71A90089AAEE.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_06 = 801280000028345000100CC00A021750850A45085001689A8C80830EA2900809.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_07 = 0B82400000A3126864049919108C508044509901011000083082B08C00CC5811.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_08 = 044154154154055415415551450150505415114C003000000220948028A0C20A.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_09 = 0000000000000000000000005504014555045505011140445011140144554141.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_0A = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_0B = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_00 = C88080F0B34E3AAA826CC0203030A7E3020248B0E9EC0BFAE01E0D552CEAA0EC.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_01 = 2930F738181EEF5B8B833E5B8B833E0FBE8133A4C28808213328C38208020E00.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_02 = 83020602101E3AA3A0367E4EF983A32B0E8007312CAAA820002A8C2A3031983B.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_03 = A0A0F93A1861833D829019078312A82CEE220A92A82F93A61861BCF60A0649EA.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_04 = FFF02AAA820EC3E4228CCB833AEAAA0E0E09F93BE2B6F6EDA34190C23683383E.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_05 = 0EFA228AA28AAC2880AE4BA4BA4BA4BA24BA4BB24C602C33033EF3ABC00BFFFF.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_06 = 8F83405556BC003233F50EEA892203088082C0880800248A4C0C83D690B02C09.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_07 = 1F10000000F0026C28A09B0A4AC007800033AB000D0C2A9E7DC73EC0C380C923.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_08 = 8AEA8AABA04AAA33A8C95217A32E81E03047AB5F0F7CF55557C6111E71C5FB03.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_09 = 000000000000000000000000112308DC4E313D8B83C2606088242EAC4A94E063.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_0A = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4.INIT_0B = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_00 = 18202010040CC00020804080003300400088B3100040201248C48000800004CC.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_01 = C0008F1200044C093001300930013081042000A00EB200049028270CB2000080.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_02 = 20380238330FC001100080041221000541A2BF112300020FFFE8048200300010.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_03 = 080800100000013000280030213C020224AC23FC02000108000004C000000C30.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_04 = CCC080002080000A4C04402100000080800200104C0000C0200010C000210000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_05 = 001088304830448300008308308308308830831084008C3CFB3011108020CCCC.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_06 = 43E3C3FFFEB2C00F2BCFFCC04210010400400040040008308044013020003C02.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_07 = 0F030FFFFC30208483082120B0400102C01021020204C00C13C3E3C040402204.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_08 = 8EAFD2FC2852BF73FDCD63432332A140705028C00000000003433C003CF38F0F.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_09 = 000000000000000000000000303409CC40027D8BA00228C0BA0426004493C162.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_0A = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5.INIT_0B = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_00 = 214C7273493C05557111C3D0123050D1CDCD047254D33434DC0DC400D0555CDC.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_01 = 1700D337340DDD0344433503444335C74D73104C4124C3099491270104CD01CC.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_02 = 710D000D00000573401D25CD347371D0863093300055571555511CD012337434.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_03 = 5C5C9735041043374340440473005718410334015719735104104CDD0D110101.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_04 = CCC0D55571C9865011CCC073341555C5CD009734D35111C4413340CD9D733401.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_05 = 01351D051D051CD07341C71C71C71C711C71C731CCD0DC31533133740334CCCC.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_06 = C73315555532400999084CC5C731861C61CD21C61CC85C45CCCC734D73484C07.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_07 = 0FC015555430F11CD05C473405C3134640F14487240C154C34C334C3C4C37499.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_08 = 200ABCABCEBC2AE0AA880AE142C73ABBAEFB7309512510000301404138C0D303.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_09 = 0000000000000000000000000A3003AAAFBAEB0E394F0E13C394F4FEE42A8F00.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_0A = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6.INIT_0B = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_00 = 4E1D34B7123D60003443D3C1307505C1DCDC513481C77171CD5CD155C7400DD9.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_01 = 43552773705CCF5711077C5711077CD71C37515D4571D7522324CB4451DC14DD.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_02 = 351C151C11156037105C48DC713735C50B7527745500034555543DC530773071.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_03 = 0D4D23701041077F0714551537560345545771540352370410411DFC1C154558.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_04 = DDDDC00034D2094544DDD537714000D4DC152371C71454D5357704DC2C377058.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_05 = 74704C504C504DC53714D34D34D34D344D34D374DDC1CC75577477315F71DDDD.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_06 = D5B74F555574845222555DD0D374082D02DC42D02DD08D10DDDD349C37109DD3.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_07 = 5FD135555474F44DC50D137150D3170484F5110B491D401D49D749D3D3D37122.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_08 = 04405405445401510541515541541151545541520D48D555575715177DD52747.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_09 = 0000000000000000000000001105015445115500114044501114040045155041.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_0A = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX276 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_boot_rom.vhd":98:17:98:24|Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7.INIT_0B = 0000000000000000000000000000000000000000000000000000000000000000.
+@N: FX211 |Packed ROM neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0[15:0] (11 input, 16 output) to Block SelectRAM 
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_1_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_2_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_3_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_4_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_5_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_6_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_7_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_1_sr_rst_0 because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst_0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :|Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_2_sr_rst_0 because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst_0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MF794 |RAM reg_file[15:0] required 252 registers during mapping 
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_7_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_6_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_5_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_4_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_sr_rst (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_sr_rst_0 (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_sr_en_0 (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: BN362 :|Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N: MF794 |RAM reg_file[15:0] required 252 registers during mapping 
+
+Finished preparing to map (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 159MB peak: 179MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 201MB peak: 203MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:06s		    60.04ns		1560 /       939
+@N: FX1017 :|SB_GB inserted on the net neo430_top_test_inst.rst_gen_i[3].
+@N: FX1017 :|SB_GB inserted on the net neo430_top_test_inst.cpu_bus\.rd_en_i.
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:06s; Memory used current: 199MB peak: 203MB)
+
+Warning: Found 1 combinational loops!
+@W: BN137 :|Found combinational loop during mapping at net N_5011
+1) instance neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_axb_0_l_ofx (in view: work.neo430_test(neo430_test_rtl)), output net N_5011 (in view: work.neo430_test(neo430_test_rtl))
+    net        N_5011
+    input  pin neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_0_c_inv/I1
+    instance   neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_0_c_inv (cell SB_LUT4)
+    output pin neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_0_c_inv/O
+    net        neo430_top_test_inst.N_16_0_i
+    input  pin neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_axb_0_l_ofx/I0
+    instance   neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_axb_0_l_ofx (cell SB_LUT4)
+    output pin neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_axb_0_l_ofx/O
+    net        N_5011
+End of loops
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 199MB peak: 203MB)
+
+
+
+@S |Clock Optimization Summary
+
+
+#### START OF CLOCK OPTIMIZATION REPORT #####[
+
+0 non-gated/non-generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+1 gated/generated clock tree(s) driving 947 clock pin(s) of sequential element(s)
+0 instances converted, 947 sequential instances remain driven by gated/generated clocks
+
+================================================================================================= Gated/Generated Clocks =================================================================================================
+Clock Tree ID     Driving Element     Drive Element Type     Fanout     Sample Instance     Explanation                                                                                                                   
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+@K:CKID0001       u_osc               SB_HFOSC               947        clk_lat[0]          Gating structure creates improper gating logic. See the Gated Clocks description in the user guide for conversion requirements
+==========================================================================================================================================================================================================================
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######]
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 168MB peak: 203MB)
+
+Writing Analyst data base C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\synwork\Neo430_Base_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 196MB peak: 203MB)
+
+Writing EDIF Netlist and constraint files
+@N: BW103 |The default time unit for the Synopsys Constraint File (SDC or FDC) is 1ns.
+@N: BW107 |Synopsys Constraint File capacitance units using default value of 1pF 
+@N: FX1056 |Writing EDF file: C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\Neo430_Base.edf
+L-2016.09L+ice40
+
+Finished Writing EDIF Netlist and constraint files (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 197MB peak: 203MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 195MB peak: 203MB)
+
+@W: MT246 :"c:\users\pc-fhu\documents\fpga\lattice\i2c_break-out_test\hdl\neo430_dmem.vhd":105:2:105:16|Blackbox SB_SPRAM256KA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results) 
+@W: MT420 |Found inferred clock neo430_test|cpu_clk_r_inferred_clock with period 83.32ns. Please declare a user-defined clock on object "n:cpu_clk_r"
+
+
+##### START OF TIMING REPORT #####[
+# Timing Report written on Fri May 03 12:24:21 2024
+#
+
+
+Top view:               neo430_test
+Requested Frequency:    12.0 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: 52.366
+
+                                         Requested     Estimated     Requested     Estimated                Clock        Clock                
+Starting Clock                           Frequency     Frequency     Period        Period        Slack      Type         Group                
+----------------------------------------------------------------------------------------------------------------------------------------------
+neo430_test|cpu_clk_r_inferred_clock     12.0 MHz      32.3 MHz      83.320        30.954        52.366     inferred     Autoconstr_clkgroup_0
+System                                   1.0 MHz       1.1 MHz       1000.000      935.452       64.548     system       system_clkgroup      
+==============================================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                                                                      |    rise  to  rise    |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Starting                              Ending                                |  constraint  slack   |  constraint  slack  |  constraint  slack  |  constraint  slack
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+System                                neo430_test|cpu_clk_r_inferred_clock  |  83.320      64.548  |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|cpu_clk_r_inferred_clock  System                                |  83.320      61.838  |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|cpu_clk_r_inferred_clock  neo430_test|cpu_clk_r_inferred_clock  |  83.320      52.366  |  No paths    -      |  No paths    -      |  No paths    -    
+===================================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: neo430_test|cpu_clk_r_inferred_clock
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                                      Starting                                                                      Arrival           
+Instance                                                              Reference                                Type        Pin     Net              Time        Slack 
+                                                                      Clock                                                                                           
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[15]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      Q       ctrl_bus[15]     0.796       52.366
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[16]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      Q       ctrl_bus[16]     0.796       52.438
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[17]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      Q       ctrl_bus[17]     0.796       52.470
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[18]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      Q       ctrl_bus[18]     0.796       52.563
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff[0]       neo430_test|cpu_clk_r_inferred_clock     SB_DFFE     Q       op_a_ff[0]       0.796       54.430
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.sreg[8]     neo430_test|cpu_clk_r_inferred_clock     SB_DFFR     Q       sreg[0]          0.796       54.623
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff[1]       neo430_test|cpu_clk_r_inferred_clock     SB_DFFE     Q       op_a_ff[1]       0.796       54.630
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff[2]       neo430_test|cpu_clk_r_inferred_clock     SB_DFFE     Q       op_a_ff[2]       0.796       54.830
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff[3]       neo430_test|cpu_clk_r_inferred_clock     SB_DFFE     Q       op_a_ff[3]       0.796       55.030
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff[4]       neo430_test|cpu_clk_r_inferred_clock     SB_DFFE     Q       op_a_ff[4]       0.796       55.230
+======================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                         Starting                                                                      Required           
+Instance                                                                 Reference                                Type        Pin     Net              Time         Slack 
+                                                                         Clock                                                                                            
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.sreg[8]        neo430_test|cpu_clk_r_inferred_clock     SB_DFFR     D       sreg_24[0]       83.165       52.366
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[0]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[0]     83.165       55.462
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[1]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[1]     83.165       55.462
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[2]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[2]     83.165       55.462
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[3]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[3]     83.165       55.462
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[4]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[4]     83.165       55.462
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[5]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[5]     83.165       55.462
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[6]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[6]     83.165       55.462
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[7]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[7]     83.165       55.462
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.data_o[8]     neo430_test|cpu_clk_r_inferred_clock     SB_DFF      D       data_o_17[8]     83.165       55.462
+==========================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      83.320
+    - Setup time:                            0.155
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         83.165
+
+    - Propagation time:                      30.799
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     52.366
+
+    Number of logic level(s):                27
+    Starting point:                          neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[15] / Q
+    Ending point:                            neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.sreg[8] / D
+    The start point is clocked by            neo430_test|cpu_clk_r_inferred_clock [rising] on pin C
+    The end   point is clocked by            neo430_test|cpu_clk_r_inferred_clock [rising] on pin C
+
+Instance / Net                                                                                            Pin      Pin               Arrival     No. of    
+Name                                                                                         Type         Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[15]                            SB_DFF       Q        Out     0.796     0.796       -         
+ctrl_bus[15]                                                                                 Net          -        -       1.599     -           56        
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.binary_arithmetic_core\.un12_ctrl_i     SB_LUT4      I0       In      -         2.395       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.binary_arithmetic_core\.un12_ctrl_i     SB_LUT4      O        Out     0.661     3.056       -         
+carry_null_v                                                                                 Net          -        -       1.371     -           17        
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIHA1K1[0]                     SB_LUT4      I1       In      -         4.427       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIHA1K1[0]                     SB_LUT4      O        Out     0.589     5.017       -         
+op_b_ff_RNIHA1K1[0]                                                                          Net          -        -       0.905     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_0_c                    SB_CARRY     I0       In      -         5.922       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_0_c                    SB_CARRY     CO       Out     0.380     6.301       -         
+un7_add_lo_v_cry_0                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_1_c                    SB_CARRY     CI       In      -         6.315       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_1_c                    SB_CARRY     CO       Out     0.186     6.501       -         
+un7_add_lo_v_cry_1                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_2_c                    SB_CARRY     CI       In      -         6.515       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_2_c                    SB_CARRY     CO       Out     0.186     6.701       -         
+un7_add_lo_v_cry_2                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_3_c                    SB_CARRY     CI       In      -         6.715       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_3_c                    SB_CARRY     CO       Out     0.186     6.901       -         
+un7_add_lo_v_cry_3                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_4_c                    SB_CARRY     CI       In      -         6.915       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_4_c                    SB_CARRY     CO       Out     0.186     7.101       -         
+un7_add_lo_v_cry_4                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_5_c                    SB_CARRY     CI       In      -         7.115       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_5_c                    SB_CARRY     CO       Out     0.186     7.301       -         
+un7_add_lo_v_cry_5                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_6_c                    SB_CARRY     CI       In      -         7.315       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_6_c                    SB_CARRY     CO       Out     0.186     7.501       -         
+un7_add_lo_v_cry_6                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_7_c                    SB_CARRY     CI       In      -         7.515       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_7_c                    SB_CARRY     CO       Out     0.186     7.701       -         
+un7_add_lo_v_cry_7                                                                           Net          -        -       0.014     -           3         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_0_c                    SB_CARRY     CI       In      -         7.715       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_0_c                    SB_CARRY     CO       Out     0.186     7.901       -         
+un7_add_hi_v_cry_0                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_1_c                    SB_CARRY     CI       In      -         7.915       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_1_c                    SB_CARRY     CO       Out     0.186     8.101       -         
+un7_add_hi_v_cry_1                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_2_c                    SB_CARRY     CI       In      -         8.115       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_2_c                    SB_CARRY     CO       Out     0.186     8.301       -         
+un7_add_hi_v_cry_2                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_3_c                    SB_CARRY     CI       In      -         8.315       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_3_c                    SB_CARRY     CO       Out     0.186     8.501       -         
+un7_add_hi_v_cry_3                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_4_c                    SB_CARRY     CI       In      -         8.515       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_4_c                    SB_CARRY     CO       Out     0.186     8.701       -         
+un7_add_hi_v_cry_4                                                                           Net          -        -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_5_c                    SB_CARRY     CI       In      -         8.715       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_5_c                    SB_CARRY     CO       Out     0.186     8.901       -         
+un7_add_hi_v_cry_5                                                                           Net          -        -       0.386     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_5_c_RNINSDM1           SB_LUT4      I3       In      -         9.287       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_5_c_RNINSDM1           SB_LUT4      O        Out     0.465     9.752       -         
+un7_add_hi_v_cry_5_c_RNINSDM1                                                                Net          -        -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNI8KJ92[14]                    SB_LUT4      I0       In      -         11.123      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNI8KJ92[14]                    SB_LUT4      O        Out     0.661     11.785      -         
+op_b_ff_RNI8KJ92[14]                                                                         Net          -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIIM9C4[15]                    SB_LUT4      I1       In      -         13.156      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIIM9C4[15]                    SB_LUT4      O        Out     0.558     13.714      -         
+alu_res_11_ns_1[14]                                                                          Net          -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNI507U7[14]                    SB_LUT4      I3       In      -         15.085      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNI507U7[14]                    SB_LUT4      O        Out     0.465     15.550      -         
+alu_res[14]                                                                                  Net          -        -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIDRUIP[8]                     SB_LUT4      I2       In      -         16.921      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIDRUIP[8]                     SB_LUT4      O        Out     0.517     17.438      -         
+m47_e_3                                                                                      Net          -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNI0R8112[15]                   SB_LUT4      I1       In      -         18.809      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNI0R8112[15]                   SB_LUT4      O        Out     0.589     19.398      -         
+N_103_mux                                                                                    Net          -        -       1.371     -           4         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIDI80E4[4]                    SB_LUT4      I3       In      -         20.769      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIDI80E4[4]                    SB_LUT4      O        Out     0.465     21.234      -         
+N_395                                                                                        Net          -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIR0OME4[0]                    SB_LUT4      I1       In      -         22.605      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIR0OME4[0]                    SB_LUT4      O        Out     0.589     23.194      -         
+op_a_ff_RNIR0OME4[0]                                                                         Net          -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIVAQ1DD[0]                    SB_LUT4      I0       In      -         24.565      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIVAQ1DD[0]                    SB_LUT4      O        Out     0.661     25.227      -         
+alu_flags[0]                                                                                 Net          -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.sreg_RNO_0[8]                      SB_LUT4      I0       In      -         26.598      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.sreg_RNO_0[8]                      SB_LUT4      O        Out     0.661     27.259      -         
+N_146                                                                                        Net          -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.sreg_RNO[8]                        SB_LUT4      I0       In      -         28.630      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.sreg_RNO[8]                        SB_LUT4      O        Out     0.661     29.292      -         
+sreg_24[0]                                                                                   Net          -        -       1.507     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.sreg[8]                            SB_DFFR      D        In      -         30.799      -         
+===========================================================================================================================================================
+Total path delay (propagation time + setup) of 30.954 is 11.294(36.5%) logic and 19.660(63.5%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+
+====================================
+Detailed Report for Clock: System
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                                                 Starting                                                          Arrival           
+Instance                                                                         Reference     Type              Pin            Net                Time        Slack 
+                                                                                 Clock                                                                               
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[0]     spram_do_hi[0]     0.000       64.548
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[8]     spram_do_hi[8]     0.000       64.579
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                            System        SB_SPRAM256KA     DATAOUT[0]     spram_do[0]        0.000       64.589
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                            System        SB_SPRAM256KA     DATAOUT[8]     spram_do[8]        0.000       64.620
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         System        SB_SPRAM256KA     DATAOUT[0]     spram_do_lo[0]     0.000       64.641
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         System        SB_SPRAM256KA     DATAOUT[8]     spram_do_lo[8]     0.000       64.672
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[1]     spram_do_hi[1]     0.000       64.676
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[9]     spram_do_hi[9]     0.000       64.707
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                            System        SB_SPRAM256KA     DATAOUT[1]     spram_do[1]        0.000       64.717
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                            System        SB_SPRAM256KA     DATAOUT[9]     spram_do[9]        0.000       64.748
+=====================================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                                                          Starting                                              Required           
+Instance                                                                                  Reference     Type        Pin     Net                 Time         Slack 
+                                                                                          Clock                                                                    
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram0_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram1_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram4_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram5_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram6_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram7_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram8_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram9_[15]     System        SB_DFFE     D       in_data_0_i[15]     83.165       64.548
+===================================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      83.320
+    - Setup time:                            0.155
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         83.165
+
+    - Propagation time:                      18.617
+    - Clock delay at starting point:         0.000 (ideal)
+    - Estimated clock delay at start point:  -0.000
+    = Slack (non-critical) :                 64.548
+
+    Number of logic level(s):                23
+    Starting point:                          neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst / DATAOUT[0]
+    Ending point:                            neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram0_[15] / D
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            neo430_test|cpu_clk_r_inferred_clock [rising] on pin C
+
+Instance / Net                                                                                                      Pin            Pin               Arrival     No. of    
+Name                                                                                              Type              Name           Dir     Delay     Time        Fan Out(s)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst                      SB_SPRAM256KA     DATAOUT[0]     Out     0.000     0.000       -         
+spram_do_hi[0]                                                                                    Net               -              -       0.000     -           1         
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst_RNI696K              SB_LUT4           I2             In      -         0.000       -         
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst_RNI696K              SB_LUT4           O              Out     0.558     0.558       -         
+rom_rdata[0]                                                                                      Net               -              -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.un2_exirq_rdata[0]                       SB_LUT4           I3             In      -         1.929       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.un2_exirq_rdata[0]                       SB_LUT4           O              Out     0.424     2.353       -         
+un2_exirq_rdata_0[0]                                                                              Net               -              -       1.371     -           5         
+neo430_top_test_inst.neo430_cpu_inst.dio_swap_RNIITUI8_0                                          SB_LUT4           I1             In      -         3.724       -         
+neo430_top_test_inst.neo430_cpu_inst.dio_swap_RNIITUI8_0                                          SB_LUT4           O              Out     0.589     4.313       -         
+mdi[0]                                                                                            Net               -              -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.offset_v_0[0]                           SB_LUT4           I2             In      -         5.684       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.offset_v_0[0]                           SB_LUT4           O              Out     0.558     6.242       -         
+N_65                                                                                              Net               -              -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_0_c_inv_RNIN7J1A_0     SB_LUT4           I1             In      -         7.613       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_0_c_inv_RNIN7J1A_0     SB_LUT4           O              Out     0.589     8.202       -         
+un2_addr_add_cry_0_c_inv_RNIN7J1A_0                                                               Net               -              -       0.905     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_0_c                    SB_CARRY          I0             In      -         9.107       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_0_c                    SB_CARRY          CO             Out     0.380     9.487       -         
+un2_addr_add_cry_0                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_1_c                    SB_CARRY          CI             In      -         9.501       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_1_c                    SB_CARRY          CO             Out     0.186     9.687       -         
+un2_addr_add_cry_1                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_2_c                    SB_CARRY          CI             In      -         9.701       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_2_c                    SB_CARRY          CO             Out     0.186     9.887       -         
+un2_addr_add_cry_2                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_3_c                    SB_CARRY          CI             In      -         9.901       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_3_c                    SB_CARRY          CO             Out     0.186     10.087      -         
+un2_addr_add_cry_3                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_4_c                    SB_CARRY          CI             In      -         10.101      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_4_c                    SB_CARRY          CO             Out     0.186     10.287      -         
+un2_addr_add_cry_4                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_5_c                    SB_CARRY          CI             In      -         10.301      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_5_c                    SB_CARRY          CO             Out     0.186     10.487      -         
+un2_addr_add_cry_5                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_6_c                    SB_CARRY          CI             In      -         10.501      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_6_c                    SB_CARRY          CO             Out     0.186     10.687      -         
+un2_addr_add_cry_6                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_7_c                    SB_CARRY          CI             In      -         10.701      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_7_c                    SB_CARRY          CO             Out     0.186     10.887      -         
+un2_addr_add_cry_7                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_8_c                    SB_CARRY          CI             In      -         10.901      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_8_c                    SB_CARRY          CO             Out     0.186     11.087      -         
+un2_addr_add_cry_8                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_9_c                    SB_CARRY          CI             In      -         11.101      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_9_c                    SB_CARRY          CO             Out     0.186     11.287      -         
+un2_addr_add_cry_9                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_10_c                   SB_CARRY          CI             In      -         11.301      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_10_c                   SB_CARRY          CO             Out     0.186     11.487      -         
+un2_addr_add_cry_10                                                                               Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_11_c                   SB_CARRY          CI             In      -         11.501      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_11_c                   SB_CARRY          CO             Out     0.186     11.687      -         
+un2_addr_add_cry_11                                                                               Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_12_c                   SB_CARRY          CI             In      -         11.701      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_12_c                   SB_CARRY          CO             Out     0.186     11.887      -         
+un2_addr_add_cry_12                                                                               Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_13_c                   SB_CARRY          CI             In      -         11.901      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_13_c                   SB_CARRY          CO             Out     0.186     12.087      -         
+un2_addr_add_cry_13                                                                               Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_14_c                   SB_CARRY          CI             In      -         12.101      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_14_c                   SB_CARRY          CO             Out     0.186     12.287      -         
+un2_addr_add_cry_14                                                                               Net               -              -       0.386     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_14_c_RNIIMQSG          SB_LUT4           I3             In      -         12.673      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_14_c_RNIIMQSG          SB_LUT4           O              Out     0.465     13.138      -         
+addr_fb[15]                                                                                       Net               -              -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIR410P[15]                         SB_LUT4           I0             In      -         14.509      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIR410P[15]                         SB_LUT4           O              Out     0.569     15.078      -         
+in_data_0[15]                                                                                     Net               -              -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIR410P_0[15]                       SB_LUT4           I0             In      -         16.448      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIR410P_0[15]                       SB_LUT4           O              Out     0.661     17.110      -         
+in_data_0_i[15]                                                                                   Net               -              -       1.507     -           16        
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram0_[15]             SB_DFFE           D              In      -         18.617      -         
+===========================================================================================================================================================================
+Total path delay (propagation time + setup) of 18.772 is 7.552(40.2%) logic and 11.220(59.8%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+None
+
+Finished final timing analysis (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:07s; Memory used current: 196MB peak: 203MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:07s; Memory used current: 196MB peak: 203MB)
+
+---------------------------------------
+Resource Usage Report for neo430_test 
+
+Mapping to part: ice40up5ksg48
+Cell usage:
+GND             17 uses
+SB_CARRY        95 uses
+SB_DFF          154 uses
+SB_DFFE         631 uses
+SB_DFFER        12 uses
+SB_DFFESR       8 uses
+SB_DFFESS       1 use
+SB_DFFR         31 uses
+SB_DFFS         1 use
+SB_DFFSR        100 uses
+SB_DFFSS        1 use
+SB_GB           2 uses
+SB_HFOSC        1 use
+SB_RAM2048x2    8 uses
+SB_SPRAM256KA   3 uses
+VCC             17 uses
+SB_LUT4         1449 uses
+
+I/O ports: 13
+I/O primitives: 12
+SB_IO          12 uses
+
+I/O Register bits:                  0
+Register bits not including I/Os:   939 (17%)
+
+RAM/ROM usage summary
+Block Rams : 8 of 30 (26%)
+
+Total load per clock:
+   neo430_test|cpu_clk_r_inferred_clock: 950
+
+@S |Mapping Summary:
+Total  LUTs: 1449 (27%)
+
+Distribution of All Consumed LUTs = LUT4 
+Distribution of All Consumed Luts 1449 = 1449 
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:07s; Memory used current: 34MB peak: 203MB)
+
+Process took 0h:00m:08s realtime, 0h:00m:07s cputime
+# Fri May 03 12:24:21 2024
+
+###########################################################]
+
+
+Synthesis exit by 0.
+Current Implementation Neo430_Base_Implmnt its sbt path: C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt
+Synthesis succeed.
+Synthesis succeeded.
+Synthesis runtime 19 seconds
+
+
+"C:/lscc/iCEcube2.2020.12/sbt_backend/bin/win32/opt\edifparser.exe" "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev" "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/Neo430_Base.edf " "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist" "-pSG48" "-yC:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/sbt/constraint/neo430_test_pcf_sbt.pcf " -c --devicename iCE40UP5K
+starting edif parserrunning edif parserLattice Semiconductor Corporation  Edif Parser
+Release:        2020.12.27943
+Build Date:     Dec  9 2020 17:30:22
+
+Parsing edif file: C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/Neo430_Base.edf...
+Parsing constraint file: C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/sbt/constraint/neo430_test_pcf_sbt.pcf ...
+start to read sdc/scf file C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/Neo430_Base.scf
+sdc_reader OK C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/Neo430_Base.scf
+SB_RAM SB_RAM2048x2 SB_RAM40_4K
+Warning : TEST Instance for SPRAM256KA not found.
+Warning : TEST Instance for SPRAM256KA not found.
+Warning: property ROUTE_THROUGH_FABRIC doesn't exist at instance u_osc. default value (0) is added.
+Warning : TEST Instance for SPRAM256KA not found.
+Stored edif netlist at C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test...
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_0:WCLK is driven by constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_0:WCLKE is driven by non-default constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_1:WCLK is driven by constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_1:WCLKE is driven by non-default constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_2:WCLK is driven by constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_2:WCLKE is driven by non-default constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_3:WCLK is driven by constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_3:WCLKE is driven by non-default constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_4:WCLK is driven by constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_4:WCLKE is driven by non-default constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_5:WCLK is driven by constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_5:WCLKE is driven by non-default constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_6:WCLK is driven by constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_6:WCLKE is driven by non-default constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_7:WCLK is driven by constant value GND
+Warning: The terminal neo430_top_test_inst.neo430_boot_rom_inst_true_neo430_boot_rom_inst.mem_file_access.rdata_1_0_7:WCLKE is driven by non-default constant value GND
+
+write Timing Constraint to C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt/Temp/sbt_temp.sdc
+
+EDIF Parser succeeded
+Top module is: neo430_test
+
+EDF Parser run-time: 1 (sec)
+edif parser succeed.
+
+
+"C:/lscc/iCEcube2.2020.12/sbt_backend/bin/win32/opt\sbtplacer.exe" --des-lib "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test" --outdir "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\placer" --device-file "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev" --package SG48 --deviceMarketName iCE40UP5K --sdc-file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\Temp/sbt_temp.sdc" --lib-file "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ice40UP5K.lib" --effort_level std --out-sdc-file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\placer\neo430_test_pl.sdc"
+starting placerrunning placerExecuting : C:\lscc\iCEcube2.2020.12\sbt_backend\bin\win32\opt\sbtplacer.exe --des-lib C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test --outdir C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\placer --device-file C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev --package SG48 --deviceMarketName iCE40UP5K --sdc-file C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\Temp/sbt_temp.sdc --lib-file C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ice40UP5K.lib --effort_level std --out-sdc-file C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\placer\neo430_test_pl.sdc
+Lattice Semiconductor Corporation  Placer
+Release:        2020.12.27943
+Build Date:     Dec  9 2020 17:55:52
+
+I2004: Option and Settings Summary
+=============================================================
+Device file          - C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev
+Package              - SG48
+Design database      - C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test
+SDC file             - C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\Temp/sbt_temp.sdc
+Output directory     - C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\placer
+Timing library       - C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ice40UP5K.lib
+Effort level         - std
+
+I2050: Starting reading inputs for placer
+=============================================================
+I2100: Reading design library: C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test/BFPGA_DESIGN_ep
+I2065: Reading device file : C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev
+I2051: Reading of inputs for placer completed successfully
+
+I2053: Starting placement of the design
+=============================================================
+
+Input Design Statistics
+    Number of LUTs      	:	1449
+    Number of DFFs      	:	939
+    Number of DFFs packed to IO	:	0
+    Number of Carrys    	:	95
+    Number of RAMs      	:	0
+    Number of ROMs      	:	8
+    Number of IOs       	:	12
+    Number of GBIOs     	:	0
+    Number of GBs       	:	2
+    Number of WarmBoot  	:	0
+    Number of PLLs      	:	0
+    Number of I2Cs      	:	0
+    Number of SPIs      	:	0
+    Number of DSPs     	:	0
+    Number of SBIOODs     	:	0
+    Number of LEDDAIPs     	:	0
+    Number of RGBADRVs     	:	0
+    Number of LFOSCs     	:	0
+    Number of HFOSCs     	:	1
+    Number of FILTER_50NSs     	:	0
+    Number of SPRAMs     	:	3
+
+
+Phase 1
+I2077: Start design legalization
+W2732: The net connected to i2c_sda_io_iobuf:DIN0 is multi-fanout, set_io_ff is not supported incase of muti-fanout
+W2729: set_io_ff -in constraint specified on 'i2c_sda_io' pin is infeasible. Ignoring the constraint
+W2732: The net connected to i2c_scl_io_iobuf:DIN0 is multi-fanout, set_io_ff is not supported incase of muti-fanout
+W2729: set_io_ff -in constraint specified on 'i2c_scl_io' pin is infeasible. Ignoring the constraint
+
+Design Legalization Statistics
+    Number of feedthru LUTs inserted to legalize input of DFFs     	:	102
+    Number of feedthru LUTs inserted for LUTs driving multiple DFFs	:	1
+    Number of LUTs replicated for LUTs driving multiple DFFs       	:	495
+    Number of feedthru LUTs inserted to legalize output of CARRYs  	:	14
+    Number of feedthru LUTs inserted to legalize global signals    	:	0
+    Number of feedthru CARRYs inserted to legalize input of CARRYs 	:	1
+    Number of inserted LUTs to Legalize IOs with PIN_TYPE= 01xxxx  	:	0
+    Number of inserted LUTs to Legalize IOs with PIN_TYPE= 10xxxx  	:	0
+    Number of inserted LUTs to Legalize IOs with PIN_TYPE= 11xxxx  	:	0
+    Total LUTs inserted                                            	:	612
+    Total CARRYs inserted                                          	:	1
+
+
+I2078: Design legalization is completed successfully
+I2088: Phase 1, elapsed time : 0.1 (sec)
+
+
+Phase 2
+I2088: Phase 2, elapsed time : 0.1 (sec)
+
+Phase 3
+Info-1409: Inferred clock at u_osc/CLKHF
+
+Design Statistics after Packing
+    Number of LUTs      	:	2063
+    Number of DFFs      	:	939
+    Number of DFFs packed to IO	:	0
+    Number of Carrys    	:	134
+
+Device Utilization Summary after Packing
+    Sequential LogicCells
+        LUT and DFF      	:	900
+        LUT, DFF and CARRY	:	39
+    Combinational LogicCells
+        Only LUT         	:	1081
+        CARRY Only       	:	52
+        LUT with CARRY   	:	43
+    LogicCells                  :	2115/5280
+    PLBs                        :	299/660
+    BRAMs                       :	8/30
+    IOs and GBIOs               :	12/36
+    PLLs                        :	0/1
+    I2Cs                        :	0/2
+    SPIs                        :	0/2
+    DSPs                        :	0/8
+    SBIOODs                     :	0/3
+    RGBADRVs                    :	0/1
+    LEDDAIPs                    :	0/1
+    LFOSCs                      :	0/1
+    HFOSCs                      :	1/1
+    SPRAMs                      :	3/4
+    FILTER50NSs                 :	0/2
+
+
+I2088: Phase 3, elapsed time : 2.6 (sec)
+
+Phase 4
+I2108: 0 SB_IO_I3C instances present in the design. 2 I3C IOs available in the device
+I2088: Phase 4, elapsed time : 0.2 (sec)
+
+Phase 5
+I2088: Phase 5, elapsed time : 8.6 (sec)
+
+Phase 6
+I2088: Phase 6, elapsed time : 49.9 (sec)
+
+Final Design Statistics
+    Number of LUTs      	:	2063
+    Number of DFFs      	:	939
+    Number of DFFs packed to IO	:	0
+    Number of Carrys    	:	134
+    Number of RAMs      	:	0
+    Number of ROMs      	:	8
+    Number of IOs       	:	12
+    Number of GBIOs     	:	0
+    Number of GBs       	:	2
+    Number of WarmBoot  	:	0
+    Number of PLLs      	:	0
+    Number of I2Cs      	:	0
+    Number of SPIs      	:	0
+    Number of DSPs     	:	0
+    Number of SBIOODs     	:	0
+    Number of LEDDAIPs     	:	0
+    Number of RGBADRVs     	:	0
+    Number of LFOSCs     	:	0
+    Number of HFOSCs     	:	1
+    Number of FILTER_50NSs     	:	0
+    Number of SPRAMs     	:	3
+
+Device Utilization Summary
+    LogicCells                  :	2115/5280
+    PLBs                        :	343/660
+    BRAMs                       :	8/30
+    IOs and GBIOs               :	12/36
+    PLLs                        :	0/1
+    I2Cs                        :	0/2
+    SPIs                        :	0/2
+    DSPs                        :	0/8
+    SBIOODs                     :	0/3
+    RGBADRVs                    :	0/1
+    LEDDAIPs                    :	0/1
+    LFOSCs                      :	0/1
+    HFOSCs                      :	1/1
+    SPRAMs                      :	3/4
+    FILTER50NSs                 :	0/2
+
+
+
+#####################################################################
+Placement Timing Summary
+
+The timing summary is based on estimated routing delays after
+placement. For final timing report, please carry out the timing
+analysis after routing.
+=====================================================================
+
+#####################################################################
+                     Clock Summary 
+=====================================================================
+Number of clocks: 1
+Clock: u_osc/CLKHF | Frequency: 29.93 MHz | Target: 12.00 MHz
+
+=====================================================================
+                     End of Clock Summary
+#####################################################################
+
+I2054: Placement of design completed successfully
+
+I2076: Placer run-time: 62.3 sec.
+
+placer succeed.
+starting IPExporterrunning IPExporterIPExporter succeed.
+
+
+"C:/lscc/iCEcube2.2020.12/sbt_backend/bin/win32/opt\packer.exe" "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev" "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test" --package SG48 --outdir "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\packer" --DRC_only  --translator "C:\lscc\iCEcube2.2020.12\sbt_backend\bin\sdc_translator.tcl" --src_sdc_file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\placer\neo430_test_pl.sdc" --dst_sdc_file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\packer\neo430_test_pk.sdc" --devicename iCE40UP5K
+starting packerrunning packerLattice Semiconductor Corporation  Packer
+Release:        2020.12.27943
+Build Date:     Dec  9 2020 17:32:13
+
+Begin Packing...
+initializing finish
+Total HPWL cost is 12937
+used logic cells: 2115
+Design Rule Checking Succeeded
+
+DRC Checker run-time: 1 (sec)
+packer succeed.
+
+
+"C:/lscc/iCEcube2.2020.12/sbt_backend/bin/win32/opt\packer.exe" "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev" "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test" --package SG48 --outdir "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\packer" --translator "C:\lscc\iCEcube2.2020.12\sbt_backend\bin\sdc_translator.tcl" --src_sdc_file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\placer\neo430_test_pl.sdc" --dst_sdc_file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\packer\neo430_test_pk.sdc" --devicename iCE40UP5K
+starting packerrunning packerLattice Semiconductor Corporation  Packer
+Release:        2020.12.27943
+Build Date:     Dec  9 2020 17:32:13
+
+Begin Packing...
+initializing finish
+Total HPWL cost is 12937
+used logic cells: 2115
+Translating sdc file C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\placer\neo430_test_pl.sdc...
+Translated sdc file is C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\packer\neo430_test_pk.sdc
+Packer succeeded
+
+Packer run-time: 1 (sec)
+packer succeed.
+
+
+"C:\lscc\iCEcube2.2020.12\sbt_backend\bin\win32\opt\sbrouter.exe" "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev" "C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test" "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ice40UP5K.lib" "C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\sbt\outputs\packer\neo430_test_pk.sdc" --outdir "C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\sbt\outputs\router" --sdf_file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\simulation_netlist\neo430_test_sbt.sdf" --pin_permutation
+starting routerrunning routerSJRouter....
+Executing : C:\lscc\iCEcube2.2020.12\sbt_backend\bin\win32\opt\sbrouter.exe C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ice40UP5K.lib C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\sbt\outputs\packer\neo430_test_pk.sdc --outdir C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\sbt\outputs\router --sdf_file C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\simulation_netlist\neo430_test_sbt.sdf --pin_permutation 
+Lattice Semiconductor Corporation  Router
+Release:        2020.12.27943
+Build Date:     Dec  9 2020 17:44:15
+
+I1203: Reading Design neo430_test
+Read design time: 1
+I1202: Reading Architecture of device iCE40UP5K
+Info-1409: Inferred clock at u_osc/CLKHF
+Read device time: 5
+I1209: Started routing
+I1223: Total Nets : 2336 
+I1212: Iteration  1 :   448 unrouted : 6 seconds
+I1212: Iteration  2 :   151 unrouted : 3 seconds
+I1212: Iteration  3 :   109 unrouted : 2 seconds
+I1212: Iteration  4 :    46 unrouted : 0 seconds
+I1212: Iteration  5 :    10 unrouted : 1 seconds
+I1212: Iteration  6 :     4 unrouted : 0 seconds
+I1212: Iteration  7 :     2 unrouted : 0 seconds
+I1212: Iteration  8 :     2 unrouted : 0 seconds
+I1212: Iteration  9 :     0 unrouted : 0 seconds
+I1215: Routing is successful
+Routing time: 13
+I1206: Completed routing
+I1204: Writing Design neo430_test
+Lib Closed
+I1210: Writing routes
+I1218: Exiting the router
+I1224: Router run-time : 20 seconds
+router succeed.
+
+"C:/lscc/iCEcube2.2020.12/sbt_backend/bin/win32/opt\netlister.exe" --verilog "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\simulation_netlist\neo430_test_sbt.v" --vhdl "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/sbt/outputs/simulation_netlist\neo430_test_sbt.vhd" --lib "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test" --view rt --device "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev" --splitio  --in-sdc-file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\packer\neo430_test_pk.sdc" --out-sdc-file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\netlister\neo430_test_sbt.sdc"
+starting netlistrunning netlistLattice Semiconductor Corporation  Verilog & VHDL Netlister
+Release:        2020.12.27943
+Build Date:     Dec  9 2020 18:18:39
+
+Generating Verilog & VHDL netlist files ...
+Writing C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\simulation_netlist\neo430_test_sbt.v
+Writing C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/sbt/outputs/simulation_netlist\neo430_test_sbt.vhd
+Netlister succeeded.
+
+Netlister run-time: 12 (sec)
+netlist succeed.
+
+
+"C:/lscc/iCEcube2.2020.12/sbt_backend/bin/win32/opt\sbtimer.exe" --des-lib "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test" --lib-file "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ice40UP5K.lib" --sdc-file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\netlister\neo430_test_sbt.sdc" --sdf-file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\simulation_netlist\neo430_test_sbt.sdf" --report-file "C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\sbt\outputs\timer\neo430_test_timing.rpt" --device-file "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev" --timing-summary
+starting timerrunning timerExecuting : C:\lscc\iCEcube2.2020.12\sbt_backend\bin\win32\opt\sbtimer.exe --des-lib C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test --lib-file C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ice40UP5K.lib --sdc-file C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\netlister\neo430_test_sbt.sdc --sdf-file C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\simulation_netlist\neo430_test_sbt.sdf --report-file C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\sbt\outputs\timer\neo430_test_timing.rpt --device-file C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev --timing-summary
+Lattice Semiconductor Corporation  Timer
+Release:        2020.12.27943
+Build Date:     Dec  9 2020 17:41:47
+
+Info-1409: Inferred clock at u_osc/CLKHF
+Timer run-time: 20 seconds
+timer succeed.
+timer succeeded.
+
+
+"C:/lscc/iCEcube2.2020.12/sbt_backend/bin/win32/opt\bitmap.exe" "C:\lscc\iCEcube2.2020.12\sbt_backend\devices\ICE40T05.dev" --design "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\netlist\oadb-neo430_test" --device_name iCE40UP5K --package SG48 --outdir "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt\sbt\outputs\bitmap" --low_power on --init_ram on --init_ram_bank 1111 --frequency low --warm_boot on
+starting bitmaprunning bitmapLattice Semiconductor Corporation  Bit Stream Generator
+Release:        2020.12.27943
+Build Date:     Dec  9 2020 18:17:40
+
+Bit Stream File Size: 832584 (813K 72 Bits)
+Bit Stream Generator succeeded
+
+Bitmap run-time: 2 (sec)
+bitmap succeed.
+18:27:16

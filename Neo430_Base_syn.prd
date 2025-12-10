@@ -1,0 +1,13 @@
+#--  Synopsys, Inc.
+#--  Version L-2016.09L+ice40
+#--  Project file C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_syn.prd
+#--  Written on Fri Apr 29 11:48:08 2022
+
+#
+### Watch Implementation type ###
+#
+watch_impl -all
+#
+### Watch Implementation properties ###
+#
+watch_prop -clear

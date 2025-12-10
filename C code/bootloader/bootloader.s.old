@@ -1,0 +1,913 @@
+
+main.elf:     file format elf32-msp430
+
+
+Disassembly of section .image:
+
+0000f000 <__boot_crt0>:
+    f000:	31 40 fe bf 	mov	#-16386,r1	;#0xbffe
+    f004:	11 52 fa ff 	add	&0xfffa,r1	;0xfffa
+    f008:	10 40 fc 03 	br	0x03fc		;PC rel. 0xf406
+
+0000f00c <timer_irq_handler>:
+    f00c:	0f 12       	push	r15		;
+    f00e:	0e 12       	push	r14		;
+    f010:	0d 12       	push	r13		;
+    f012:	0c 12       	push	r12		;
+    f014:	0b 12       	push	r11		;
+    f016:	92 53 04 c0 	inc	&0xc004		;
+    f01a:	5c 43       	mov.b	#1,	r12	;r3 As==01
+    f01c:	b0 12 42 f7 	call	#-2238		;#0xf742
+    f020:	3b 41       	pop	r11		;
+    f022:	3c 41       	pop	r12		;
+    f024:	3d 41       	pop	r13		;
+    f026:	3e 41       	pop	r14		;
+    f028:	3f 41       	pop	r15		;
+    f02a:	00 13       	reti			
+
+0000f02c <print_help>:
+    f02c:	3c 40 8e f7 	mov	#-2162,	r12	;#0xf78e
+    f030:	b0 12 6e f6 	call	#-2450		;#0xf66e
+    f034:	30 41       	ret			
+
+0000f036 <system_error>:
+    f036:	4a 4c       	mov.b	r12,	r10	;
+    f038:	3c 40 c4 f7 	mov	#-2108,	r12	;#0xf7c4
+    f03c:	b0 12 6e f6 	call	#-2450		;#0xf66e
+    f040:	4c 4a       	mov.b	r10,	r12	;
+    f042:	b0 12 c0 f6 	call	#-2368		;#0xf6c0
+    f046:	02 43       	clr	r2		;
+    f048:	5c 43       	mov.b	#1,	r12	;r3 As==01
+    f04a:	b0 12 3c f7 	call	#-2244		;#0xf73c
+
+0000f04e <.L5>:
+    f04e:	30 40 4e f0 	br	#0xf04e		;
+
+0000f052 <spi_flash_read_word>:
+    f052:	4c 43       	clr.b	r12		;
+    f054:	b0 12 26 f7 	call	#-2266		;#0xf726
+    f058:	30 41       	ret			
+
+0000f05a <get_image_word>:
+    f05a:	0a 12       	push	r10		;
+    f05c:	09 12       	push	r9		;
+    f05e:	4c 93       	cmp.b	#0,	r12	;r3 As==00
+    f060:	0b 20       	jnz	$+24     	;abs 0xf078
+    f062:	3a 40 5c f6 	mov	#-2468,	r10	;#0xf65c
+    f066:	8a 12       	call	r10		;
+    f068:	49 4c       	mov.b	r12,	r9	;
+    f06a:	8a 12       	call	r10		;
+    f06c:	4d 4c       	mov.b	r12,	r13	;
+    f06e:	4c 49       	mov.b	r9,	r12	;
+    f070:	b0 12 52 f7 	call	#-2222		;#0xf752
+
+0000f074 <.L7>:
+    f074:	30 40 6e f7 	br	#0xf76e		;
+
+0000f078 <.L8>:
+    f078:	b0 12 52 f0 	call	#-4014		;#0xf052
+    f07c:	30 40 74 f0 	br	#0xf074		;
+
+0000f080 <spi_flash_write_word>:
+    f080:	dd 53 00 00 	inc.b	0(r13)		;
+    f084:	b0 12 26 f7 	call	#-2266		;#0xf726
+    f088:	30 41       	ret			
+
+0000f08a <spi_flash_set_read_1st_addr>:
+    f08a:	0a 12       	push	r10		;
+    f08c:	09 12       	push	r9		;
+    f08e:	09 4c       	mov	r12,	r9	;
+    f090:	3e 40 ac ff 	mov	#-84,	r14	;#0xffac
+    f094:	be 40 40 20 	mov	#8256,	0(r14)	;#0x2040
+    f098:	00 00 
+    f09a:	9e d3 00 00 	bis	#1,	0(r14)	;r3 As==01
+    f09e:	7e 40 10 00 	mov.b	#16,	r14	;#0x0010
+    f0a2:	b0 12 88 f7 	call	#-2168		;#0xf788
+    f0a6:	3c f0 ff 00 	and	#255,	r12	;#0x00ff
+    f0aa:	3a 40 26 f7 	mov	#-2266,	r10	;#0xf726
+    f0ae:	3c d0 00 03 	bis	#768,	r12	;#0x0300
+    f0b2:	8a 12       	call	r10		;
+    f0b4:	0c 49       	mov	r9,	r12	;
+    f0b6:	8a 12       	call	r10		;
+    f0b8:	30 40 6e f7 	br	#0xf76e		;
+
+0000f0bc <get_image>:
+    f0bc:	0a 12       	push	r10		;
+    f0be:	09 12       	push	r9		;
+    f0c0:	08 12       	push	r8		;
+    f0c2:	07 12       	push	r7		;
+    f0c4:	06 12       	push	r6		;
+    f0c6:	05 12       	push	r5		;
+    f0c8:	04 12       	push	r4		;
+    f0ca:	21 83       	decd	r1		;
+    f0cc:	48 4c       	mov.b	r12,	r8	;
+    f0ce:	1a 42 f2 ff 	mov	&0xfff2,r10	;0xfff2
+    f0d2:	3a f0 00 01 	and	#256,	r10	;#0x0100
+    f0d6:	0a 93       	cmp	#0,	r10	;r3 As==00
+    f0d8:	03 24       	jz	$+8      	;abs 0xf0e0
+    f0da:	5c 43       	mov.b	#1,	r12	;r3 As==01
+
+0000f0dc <.L25>:
+    f0dc:	b0 12 36 f0 	call	#-4042		;#0xf036
+
+0000f0e0 <.L13>:
+    f0e0:	36 40 6e f6 	mov	#-2450,	r6	;#0xf66e
+    f0e4:	08 93       	cmp	#0,	r8	;r3 As==00
+    f0e6:	0d 20       	jnz	$+28     	;abs 0xf102
+    f0e8:	3c 40 cb f7 	mov	#-2101,	r12	;#0xf7cb
+    f0ec:	86 12       	call	r6		;
+
+0000f0ee <.L15>:
+    f0ee:	39 40 5a f0 	mov	#-4006,	r9	;#0xf05a
+    f0f2:	4c 48       	mov.b	r8,	r12	;
+    f0f4:	89 12       	call	r9		;
+    f0f6:	3c 90 fe ca 	cmp	#-13570,r12	;#0xcafe
+    f0fa:	0d 24       	jz	$+28     	;abs 0xf116
+    f0fc:	6c 43       	mov.b	#2,	r12	;r3 As==10
+    f0fe:	30 40 dc f0 	br	#0xf0dc		;
+
+0000f102 <.L14>:
+    f102:	3c 40 de f7 	mov	#-2082,	r12	;#0xf7de
+    f106:	86 12       	call	r6		;
+    f108:	4c 43       	clr.b	r12		;
+    f10a:	7d 40 05 00 	mov.b	#5,	r13	;
+    f10e:	b0 12 8a f0 	call	#-3958		;#0xf08a
+    f112:	30 40 ee f0 	br	#0xf0ee		;
+
+0000f116 <.L16>:
+    f116:	4c 48       	mov.b	r8,	r12	;
+    f118:	89 12       	call	r9		;
+    f11a:	04 4c       	mov	r12,	r4	;
+    f11c:	4c 48       	mov.b	r8,	r12	;
+    f11e:	89 12       	call	r9		;
+    f120:	81 4c 00 00 	mov	r12,	0(r1)	;
+    f124:	17 42 f6 ff 	mov	&0xfff6,r7	;0xfff6
+    f128:	07 94       	cmp	r4,	r7	;
+    f12a:	0e 28       	jnc	$+30     	;abs 0xf148
+    f12c:	12 c3       	clrc			
+    f12e:	04 10       	rrc	r4		;
+    f130:	05 4a       	mov	r10,	r5	;
+
+0000f132 <.L18>:
+    f132:	04 9a       	cmp	r10,	r4	;
+    f134:	0c 20       	jnz	$+26     	;abs 0xf14e
+    f136:	12 c3       	clrc			
+    f138:	07 10       	rrc	r7		;
+
+0000f13a <.L20>:
+    f13a:	0a 97       	cmp	r7,	r10	;
+    f13c:	12 28       	jnc	$+38     	;abs 0xf162
+    f13e:	25 91       	cmp	@r1,	r5	;
+    f140:	17 24       	jz	$+48     	;abs 0xf170
+    f142:	7c 42       	mov.b	#8,	r12	;r2 As==11
+    f144:	30 40 dc f0 	br	#0xf0dc		;
+
+0000f148 <.L17>:
+    f148:	6c 42       	mov.b	#4,	r12	;r2 As==10
+    f14a:	30 40 dc f0 	br	#0xf0dc		;
+
+0000f14e <.L19>:
+    f14e:	4c 48       	mov.b	r8,	r12	;
+    f150:	89 12       	call	r9		;
+    f152:	05 ec       	xor	r12,	r5	;
+    f154:	0e 4a       	mov	r10,	r14	;
+    f156:	0e 5a       	add	r10,	r14	;
+    f158:	8e 4c 00 00 	mov	r12,	0(r14)	;
+    f15c:	1a 53       	inc	r10		;
+    f15e:	30 40 32 f1 	br	#0xf132		;
+
+0000f162 <.L21>:
+    f162:	0c 4a       	mov	r10,	r12	;
+    f164:	0c 5a       	add	r10,	r12	;
+    f166:	8c 43 00 00 	mov	#0,	0(r12)	;r3 As==00
+    f16a:	1a 53       	inc	r10		;
+    f16c:	30 40 3a f1 	br	#0xf13a		;
+
+0000f170 <.L24>:
+    f170:	3c 40 e9 f7 	mov	#-2071,	r12	;#0xf7e9
+    f174:	86 12       	call	r6		;
+    f176:	b0 12 1e f7 	call	#-2274		;#0xf71e
+    f17a:	4c 43       	clr.b	r12		;
+    f17c:	b0 12 f6 f6 	call	#-2314		;#0xf6f6
+    f180:	21 53       	incd	r1		;
+    f182:	30 40 64 f7 	br	#0xf764		;
+
+0000f186 <spi_flash_set_write_1st_addr>:
+    f186:	0a 12       	push	r10		;
+    f188:	09 12       	push	r9		;
+    f18a:	0a 4c       	mov	r12,	r10	;
+    f18c:	3d 40 ac ff 	mov	#-84,	r13	;#0xffac
+    f190:	bd 40 40 20 	mov	#8256,	0(r13)	;#0x2040
+    f194:	00 00 
+    f196:	9d d3 00 00 	bis	#1,	0(r13)	;r3 As==01
+    f19a:	7d 42       	mov.b	#8,	r13	;r2 As==11
+    f19c:	b0 12 7a f7 	call	#-2182		;#0xf77a
+    f1a0:	39 40 26 f7 	mov	#-2266,	r9	;#0xf726
+    f1a4:	3c d0 00 02 	bis	#512,	r12	;#0x0200
+    f1a8:	89 12       	call	r9		;
+    f1aa:	0c 4a       	mov	r10,	r12	;
+    f1ac:	0c 5a       	add	r10,	r12	;
+    f1ae:	0c 5c       	rla	r12		;
+    f1b0:	0c 5c       	rla	r12		;
+    f1b2:	0c 5c       	rla	r12		;
+    f1b4:	0c 5c       	rla	r12		;
+    f1b6:	0c 5c       	rla	r12		;
+    f1b8:	0c 5c       	rla	r12		;
+    f1ba:	0c 5c       	rla	r12		;
+    f1bc:	89 12       	call	r9		;
+    f1be:	30 40 6e f7 	br	#0xf76e		;
+
+0000f1c2 <spi_flash_read_status>:
+    f1c2:	0a 12       	push	r10		;
+    f1c4:	92 d3 ac ff 	bis	#1,	&0xffac	;r3 As==01
+    f1c8:	3a 40 26 f7 	mov	#-2266,	r10	;#0xf726
+    f1cc:	7c 40 05 00 	mov.b	#5,	r12	;
+    f1d0:	8a 12       	call	r10		;
+    f1d2:	4c 43       	clr.b	r12		;
+    f1d4:	8a 12       	call	r10		;
+    f1d6:	0a 4c       	mov	r12,	r10	;
+    f1d8:	b0 12 1e f7 	call	#-2274		;#0xf71e
+    f1dc:	4c 4a       	mov.b	r10,	r12	;
+    f1de:	3a 41       	pop	r10		;
+    f1e0:	30 41       	ret			
+
+0000f1e2 <spi_flash_read_1st_id>:
+    f1e2:	0a 12       	push	r10		;
+    f1e4:	92 d3 ac ff 	bis	#1,	&0xffac	;r3 As==01
+    f1e8:	3a 40 26 f7 	mov	#-2266,	r10	;#0xf726
+    f1ec:	7c 40 9e 00 	mov.b	#158,	r12	;#0x009e
+    f1f0:	8a 12       	call	r10		;
+    f1f2:	4c 43       	clr.b	r12		;
+    f1f4:	8a 12       	call	r10		;
+    f1f6:	0a 4c       	mov	r12,	r10	;
+    f1f8:	b0 12 1e f7 	call	#-2274		;#0xf71e
+    f1fc:	4c 4a       	mov.b	r10,	r12	;
+    f1fe:	3a 41       	pop	r10		;
+    f200:	30 41       	ret			
+
+0000f202 <spi_flash_write_cmd>:
+    f202:	92 d3 ac ff 	bis	#1,	&0xffac	;r3 As==01
+    f206:	b0 12 26 f7 	call	#-2266		;#0xf726
+    f20a:	b0 12 1e f7 	call	#-2274		;#0xf71e
+    f20e:	30 41       	ret			
+
+0000f210 <start_app>:
+    f210:	7c 40 b9 00 	mov.b	#185,	r12	;#0x00b9
+    f214:	b0 12 02 f2 	call	#-3582		;#0xf202
+    f218:	3c 40 ec f7 	mov	#-2068,	r12	;#0xf7ec
+    f21c:	b0 12 6e f6 	call	#-2450		;#0xf66e
+    f220:	3d 40 a0 ff 	mov	#-96,	r13	;#0xffa0
+
+0000f224 <.L31>:
+    f224:	2c 4d       	mov	@r13,	r12	;
+    f226:	0c 93       	cmp	#0,	r12	;r3 As==00
+    f228:	fd 3b       	jl	$-4      	;abs 0xf224
+    f22a:	32 40 00 40 	mov	#16384,	r2	;#0x4000
+
+0000f22e <.L32>:
+    f22e:	00 43       	clr	r0		;
+    f230:	30 40 2e f2 	br	#0xf22e		;
+
+0000f234 <spi_flash_adr_conv>:
+    f234:	0a 12       	push	r10		;
+    f236:	09 12       	push	r9		;
+    f238:	08 12       	push	r8		;
+    f23a:	21 83       	decd	r1		;
+    f23c:	0a 4c       	mov	r12,	r10	;
+    f23e:	09 4e       	mov	r14,	r9	;
+    f240:	08 4f       	mov	r15,	r8	;
+    f242:	1e 41 0a 00 	mov	10(r1),	r14	;0x0000a
+    f246:	8e 4c 00 00 	mov	r12,	0(r14)	;
+    f24a:	81 4d 00 00 	mov	r13,	0(r1)	;
+    f24e:	b0 12 4e f7 	call	#-2226		;#0xf74e
+    f252:	88 4c 00 00 	mov	r12,	0(r8)	;
+    f256:	0c 4a       	mov	r10,	r12	;
+    f258:	2d 41       	mov	@r1,	r13	;
+    f25a:	7e 40 10 00 	mov.b	#16,	r14	;#0x0010
+    f25e:	b0 12 88 f7 	call	#-2168		;#0xf788
+    f262:	89 4c 00 00 	mov	r12,	0(r9)	;
+    f266:	21 53       	incd	r1		;
+    f268:	30 40 6c f7 	br	#0xf76c		;
+
+0000f26c <spi_flash_write_byte>:
+    f26c:	0a 12       	push	r10		;
+    f26e:	09 12       	push	r9		;
+    f270:	31 82       	sub	#8,	r1	;r2 As==11
+    f272:	49 4e       	mov.b	r14,	r9	;
+    f274:	6e 43       	mov.b	#2,	r14	;r3 As==10
+    f276:	0e 51       	add	r1,	r14	;
+    f278:	81 4e 00 00 	mov	r14,	0(r1)	;
+    f27c:	0f 41       	mov	r1,	r15	;
+    f27e:	2f 52       	add	#4,	r15	;r2 As==10
+    f280:	0e 41       	mov	r1,	r14	;
+    f282:	3e 50 06 00 	add	#6,	r14	;
+    f286:	b0 12 34 f2 	call	#-3532		;#0xf234
+    f28a:	7c 40 06 00 	mov.b	#6,	r12	;
+    f28e:	b0 12 02 f2 	call	#-3582		;#0xf202
+    f292:	92 d3 ac ff 	bis	#1,	&0xffac	;r3 As==01
+    f296:	3a 40 26 f7 	mov	#-2266,	r10	;#0xf726
+    f29a:	6c 43       	mov.b	#2,	r12	;r3 As==10
+    f29c:	8a 12       	call	r10		;
+    f29e:	1c 41 06 00 	mov	6(r1),	r12	;
+    f2a2:	8a 12       	call	r10		;
+    f2a4:	1c 41 04 00 	mov	4(r1),	r12	;
+    f2a8:	8a 12       	call	r10		;
+    f2aa:	1c 41 02 00 	mov	2(r1),	r12	;
+    f2ae:	8a 12       	call	r10		;
+    f2b0:	0c 49       	mov	r9,	r12	;
+    f2b2:	8a 12       	call	r10		;
+    f2b4:	b0 12 1e f7 	call	#-2274		;#0xf71e
+    f2b8:	3a 40 c2 f1 	mov	#-3646,	r10	;#0xf1c2
+
+0000f2bc <.L37>:
+    f2bc:	8a 12       	call	r10		;
+    f2be:	4c 93       	cmp.b	#0,	r12	;r3 As==00
+    f2c0:	fd 23       	jnz	$-4      	;abs 0xf2bc
+    f2c2:	31 52       	add	#8,	r1	;r2 As==11
+    f2c4:	30 40 6e f7 	br	#0xf76e		;
+
+0000f2c8 <spi_flash_erase_sector>:
+    f2c8:	0a 12       	push	r10		;
+    f2ca:	09 12       	push	r9		;
+    f2cc:	08 12       	push	r8		;
+    f2ce:	31 82       	sub	#8,	r1	;r2 As==11
+    f2d0:	08 4c       	mov	r12,	r8	;
+    f2d2:	09 4d       	mov	r13,	r9	;
+    f2d4:	3a 40 6e f6 	mov	#-2450,	r10	;#0xf66e
+    f2d8:	3c 40 f9 f7 	mov	#-2055,	r12	;#0xf7f9
+    f2dc:	8a 12       	call	r10		;
+    f2de:	6c 43       	mov.b	#2,	r12	;r3 As==10
+    f2e0:	0c 51       	add	r1,	r12	;
+    f2e2:	81 4c 00 00 	mov	r12,	0(r1)	;
+    f2e6:	0f 41       	mov	r1,	r15	;
+    f2e8:	2f 52       	add	#4,	r15	;r2 As==10
+    f2ea:	0e 41       	mov	r1,	r14	;
+    f2ec:	3e 50 06 00 	add	#6,	r14	;
+    f2f0:	0c 48       	mov	r8,	r12	;
+    f2f2:	0d 49       	mov	r9,	r13	;
+    f2f4:	b0 12 34 f2 	call	#-3532		;#0xf234
+    f2f8:	7c 40 06 00 	mov.b	#6,	r12	;
+    f2fc:	b0 12 02 f2 	call	#-3582		;#0xf202
+    f300:	92 d3 ac ff 	bis	#1,	&0xffac	;r3 As==01
+    f304:	39 40 26 f7 	mov	#-2266,	r9	;#0xf726
+    f308:	7c 40 d8 00 	mov.b	#216,	r12	;#0x00d8
+    f30c:	89 12       	call	r9		;
+    f30e:	1c 41 06 00 	mov	6(r1),	r12	;
+    f312:	89 12       	call	r9		;
+    f314:	1c 41 04 00 	mov	4(r1),	r12	;
+    f318:	89 12       	call	r9		;
+    f31a:	1c 41 02 00 	mov	2(r1),	r12	;
+    f31e:	89 12       	call	r9		;
+    f320:	b0 12 1e f7 	call	#-2274		;#0xf71e
+    f324:	39 40 c2 f1 	mov	#-3646,	r9	;#0xf1c2
+
+0000f328 <.L41>:
+    f328:	89 12       	call	r9		;
+    f32a:	4c 93       	cmp.b	#0,	r12	;r3 As==00
+    f32c:	fd 23       	jnz	$-4      	;abs 0xf328
+    f32e:	3c 40 e9 f7 	mov	#-2071,	r12	;#0xf7e9
+    f332:	8a 12       	call	r10		;
+    f334:	31 52       	add	#8,	r1	;r2 As==11
+    f336:	30 40 6c f7 	br	#0xf76c		;
+
+0000f33a <store_eeprom>:
+    f33a:	0a 12       	push	r10		;
+    f33c:	09 12       	push	r9		;
+    f33e:	21 83       	decd	r1		;
+    f340:	4c 43       	clr.b	r12		;
+    f342:	7d 40 05 00 	mov.b	#5,	r13	;
+    f346:	b0 12 c8 f2 	call	#-3384		;#0xf2c8
+    f34a:	3a 40 6e f6 	mov	#-2450,	r10	;#0xf66e
+    f34e:	3c 40 05 f8 	mov	#-2043,	r12	;#0xf805
+    f352:	8a 12       	call	r10		;
+    f354:	b0 12 e2 f1 	call	#-3614		;#0xf1e2
+    f358:	4c 93       	cmp.b	#0,	r12	;r3 As==00
+    f35a:	02 20       	jnz	$+6      	;abs 0xf360
+    f35c:	b0 12 36 f0 	call	#-4042		;#0xf036
+
+0000f360 <.L44>:
+    f360:	f1 40 80 ff 	mov.b	#-128,	1(r1)	;#0xff80
+    f364:	01 00 
+    f366:	3c 40 00 05 	mov	#1280,	r12	;#0x0500
+    f36a:	b0 12 86 f1 	call	#-3706		;#0xf186
+    f36e:	39 40 80 f0 	mov	#-3968,	r9	;#0xf080
+    f372:	0d 41       	mov	r1,	r13	;
+    f374:	1d 53       	inc	r13		;
+    f376:	3c 40 fe ca 	mov	#-13570,r12	;#0xcafe
+    f37a:	89 12       	call	r9		;
+    f37c:	0d 41       	mov	r1,	r13	;
+    f37e:	1d 53       	inc	r13		;
+    f380:	1c 42 f6 ff 	mov	&0xfff6,r12	;0xfff6
+    f384:	89 12       	call	r9		;
+    f386:	0d 41       	mov	r1,	r13	;
+    f388:	1d 53       	inc	r13		;
+    f38a:	4c 43       	clr.b	r12		;
+    f38c:	89 12       	call	r9		;
+    f38e:	b0 12 1e f7 	call	#-2274		;#0xf71e
+    f392:	39 40 c2 f1 	mov	#-3646,	r9	;#0xf1c2
+
+0000f396 <.L45>:
+    f396:	89 12       	call	r9		;
+    f398:	3c f0 ff 00 	and	#255,	r12	;#0x00ff
+    f39c:	0c 93       	cmp	#0,	r12	;r3 As==00
+    f39e:	fb 23       	jnz	$-8      	;abs 0xf396
+    f3a0:	b0 12 f6 f6 	call	#-2314		;#0xf6f6
+    f3a4:	3c 40 e9 f7 	mov	#-2071,	r12	;#0xf7e9
+    f3a8:	8a 12       	call	r10		;
+    f3aa:	21 53       	incd	r1		;
+    f3ac:	30 40 6e f7 	br	#0xf76e		;
+
+0000f3b0 <prog_ser>:
+    f3b0:	0a 12       	push	r10		;
+    f3b2:	09 12       	push	r9		;
+    f3b4:	08 12       	push	r8		;
+    f3b6:	07 12       	push	r7		;
+    f3b8:	06 12       	push	r6		;
+    f3ba:	05 12       	push	r5		;
+    f3bc:	04 12       	push	r4		;
+    f3be:	4c 43       	clr.b	r12		;
+    f3c0:	6d 42       	mov.b	#4,	r13	;r2 As==10
+    f3c2:	b0 12 c8 f2 	call	#-3384		;#0xf2c8
+    f3c6:	3a 40 6e f6 	mov	#-2450,	r10	;#0xf66e
+    f3ca:	3c 40 11 f8 	mov	#-2031,	r12	;#0xf811
+    f3ce:	8a 12       	call	r10		;
+    f3d0:	48 43       	clr.b	r8		;
+    f3d2:	69 42       	mov.b	#4,	r9	;r2 As==10
+    f3d4:	37 40 5c f6 	mov	#-2468,	r7	;#0xf65c
+    f3d8:	36 40 48 f6 	mov	#-2488,	r6	;#0xf648
+    f3dc:	35 40 6c f2 	mov	#-3476,	r5	;#0xf26c
+
+0000f3e0 <.L49>:
+    f3e0:	87 12       	call	r7		;
+    f3e2:	44 4c       	mov.b	r12,	r4	;
+    f3e4:	86 12       	call	r6		;
+    f3e6:	4e 44       	mov.b	r4,	r14	;
+    f3e8:	0c 48       	mov	r8,	r12	;
+    f3ea:	0d 49       	mov	r9,	r13	;
+    f3ec:	85 12       	call	r5		;
+    f3ee:	18 53       	inc	r8		;
+    f3f0:	09 63       	adc	r9		;
+    f3f2:	38 90 06 00 	cmp	#6,	r8	;
+    f3f6:	f4 23       	jnz	$-22     	;abs 0xf3e0
+    f3f8:	29 92       	cmp	#4,	r9	;r2 As==10
+    f3fa:	f2 23       	jnz	$-26     	;abs 0xf3e0
+    f3fc:	3c 40 17 f8 	mov	#-2025,	r12	;#0xf817
+    f400:	8a 12       	call	r10		;
+    f402:	30 40 64 f7 	br	#0xf764		;
+
+0000f406 <main>:
+    f406:	0a 12       	push	r10		;
+    f408:	09 12       	push	r9		;
+    f40a:	08 12       	push	r8		;
+    f40c:	07 12       	push	r7		;
+    f40e:	06 12       	push	r6		;
+    f410:	05 12       	push	r5		;
+    f412:	04 12       	push	r4		;
+    f414:	b0 12 5c f7 	call	#-2212		;#0xf75c
+    f418:	32 40 00 c0 	mov	#-16384,r2	;#0xc000
+    f41c:	82 43 ec ff 	mov	#0,	&0xffec	;r3 As==00
+    f420:	82 43 90 ff 	mov	#0,	&0xff90	;r3 As==00
+    f424:	82 43 e0 ff 	mov	#0,	&0xffe0	;r3 As==00
+    f428:	82 43 e8 ff 	mov	#0,	&0xffe8	;r3 As==00
+    f42c:	82 43 ee ff 	mov	#0,	&0xffee	;r3 As==00
+    f430:	82 43 88 ff 	mov	#0,	&0xff88	;r3 As==00
+    f434:	82 43 b0 ff 	mov	#0,	&0xffb0	;r3 As==00
+    f438:	5c 43       	mov.b	#1,	r12	;r3 As==01
+    f43a:	b0 12 3c f7 	call	#-2244		;#0xf73c
+    f43e:	b2 40 0c f0 	mov	#-4084,	&0xc000	;#0xf00c
+    f442:	00 c0 
+    f444:	3c 40 00 4b 	mov	#19200,	r12	;#0x4b00
+    f448:	4d 43       	clr.b	r13		;
+    f44a:	b0 12 c8 f5 	call	#-2616		;#0xf5c8
+    f44e:	b0 12 68 f6 	call	#-2456		;#0xf668
+    f452:	37 40 f6 f6 	mov	#-2314,	r7	;#0xf6f6
+    f456:	4c 43       	clr.b	r12		;
+    f458:	87 12       	call	r7		;
+    f45a:	82 43 b8 ff 	mov	#0,	&0xffb8	;r3 As==00
+    f45e:	38 40 fe ff 	mov	#-2,	r8	;#0xfffe
+    f462:	2c 48       	mov	@r8,	r12	;
+    f464:	0c 5c       	rla	r12		;
+    f466:	0c 5c       	rla	r12		;
+    f468:	3c 53       	add	#-1,	r12	;r3 As==11
+    f46a:	82 4c bc ff 	mov	r12,	&0xffbc	;
+    f46e:	b2 40 ff 00 	mov	#255,	&0xffb8	;#0x00ff
+    f472:	b8 ff 
+    f474:	b0 12 48 f7 	call	#-2232		;#0xf748
+    f478:	7c 40 ab 00 	mov.b	#171,	r12	;#0x00ab
+    f47c:	b0 12 02 f2 	call	#-3582		;#0xf202
+    f480:	3a 40 6e f6 	mov	#-2450,	r10	;#0xf66e
+    f484:	3c 40 1c f8 	mov	#-2020,	r12	;#0xf81c
+    f488:	8a 12       	call	r10		;
+    f48a:	39 40 dc f6 	mov	#-2340,	r9	;#0xf6dc
+    f48e:	1c 42 f0 ff 	mov	&0xfff0,r12	;0xfff0
+    f492:	89 12       	call	r9		;
+    f494:	3c 40 4a f8 	mov	#-1974,	r12	;#0xf84a
+    f498:	8a 12       	call	r10		;
+    f49a:	1c 42 f4 ff 	mov	&0xfff4,r12	;0xfff4
+    f49e:	89 12       	call	r9		;
+    f4a0:	3c 40 53 f8 	mov	#-1965,	r12	;#0xf853
+    f4a4:	8a 12       	call	r10		;
+    f4a6:	2c 48       	mov	@r8,	r12	;
+    f4a8:	89 12       	call	r9		;
+    f4aa:	1c 42 fc ff 	mov	&0xfffc,r12	;0xfffc
+    f4ae:	89 12       	call	r9		;
+    f4b0:	3c 40 5c f8 	mov	#-1956,	r12	;#0xf85c
+    f4b4:	8a 12       	call	r10		;
+    f4b6:	1c 42 f6 ff 	mov	&0xfff6,r12	;0xfff6
+    f4ba:	89 12       	call	r9		;
+    f4bc:	3c 40 65 f8 	mov	#-1947,	r12	;#0xf865
+    f4c0:	8a 12       	call	r10		;
+    f4c2:	1c 42 fa ff 	mov	&0xfffa,r12	;0xfffa
+    f4c6:	89 12       	call	r9		;
+    f4c8:	3c 40 6e f8 	mov	#-1938,	r12	;#0xf86e
+    f4cc:	8a 12       	call	r10		;
+    f4ce:	1c 42 f2 ff 	mov	&0xfff2,r12	;0xfff2
+    f4d2:	89 12       	call	r9		;
+    f4d4:	3c 40 77 f8 	mov	#-1929,	r12	;#0xf877
+    f4d8:	8a 12       	call	r10		;
+    f4da:	4c 43       	clr.b	r12		;
+    f4dc:	6d 42       	mov.b	#4,	r13	;r2 As==10
+    f4de:	b0 12 8a f0 	call	#-3958		;#0xf08a
+    f4e2:	38 40 52 f0 	mov	#-4014,	r8	;#0xf052
+    f4e6:	88 12       	call	r8		;
+    f4e8:	06 4c       	mov	r12,	r6	;
+    f4ea:	7d 42       	mov.b	#8,	r13	;r2 As==11
+    f4ec:	b0 12 7a f7 	call	#-2182		;#0xf77a
+    f4f0:	39 40 48 f6 	mov	#-2488,	r9	;#0xf648
+    f4f4:	89 12       	call	r9		;
+    f4f6:	4c 46       	mov.b	r6,	r12	;
+    f4f8:	89 12       	call	r9		;
+    f4fa:	88 12       	call	r8		;
+    f4fc:	06 4c       	mov	r12,	r6	;
+    f4fe:	7d 42       	mov.b	#8,	r13	;r2 As==11
+    f500:	b0 12 7a f7 	call	#-2182		;#0xf77a
+    f504:	89 12       	call	r9		;
+    f506:	4c 46       	mov.b	r6,	r12	;
+    f508:	89 12       	call	r9		;
+    f50a:	88 12       	call	r8		;
+    f50c:	08 4c       	mov	r12,	r8	;
+    f50e:	7d 42       	mov.b	#8,	r13	;r2 As==11
+    f510:	b0 12 7a f7 	call	#-2182		;#0xf77a
+    f514:	89 12       	call	r9		;
+    f516:	4c 48       	mov.b	r8,	r12	;
+    f518:	89 12       	call	r9		;
+    f51a:	b0 12 1e f7 	call	#-2274		;#0xf71e
+    f51e:	4c 43       	clr.b	r12		;
+    f520:	87 12       	call	r7		;
+    f522:	82 43 04 c0 	mov	#0,	&0xc004	;r3 As==00
+    f526:	3c 40 7e f8 	mov	#-1922,	r12	;#0xf87e
+    f52a:	8a 12       	call	r10		;
+    f52c:	3e 40 04 c0 	mov	#-16380,r14	;#0xc004
+    f530:	3d 40 a2 ff 	mov	#-94,	r13	;#0xffa2
+
+0000f534 <.L52>:
+    f534:	2c 4e       	mov	@r14,	r12	;
+    f536:	3c 90 10 00 	cmp	#16,	r12	;#0x0010
+    f53a:	08 20       	jnz	$+18     	;abs 0xf54c
+    f53c:	5c 43       	mov.b	#1,	r12	;r3 As==01
+    f53e:	b0 12 bc f0 	call	#-3908		;#0xf0bc
+    f542:	3c 40 a6 f8 	mov	#-1882,	r12	;#0xf8a6
+    f546:	8a 12       	call	r10		;
+
+0000f548 <.L62>:
+    f548:	b0 12 10 f2 	call	#-3568		;#0xf210
+
+0000f54c <.L51>:
+    f54c:	2c 4d       	mov	@r13,	r12	;
+    f54e:	0c 93       	cmp	#0,	r12	;r3 As==00
+    f550:	f1 37       	jge	$-28     	;abs 0xf534
+    f552:	37 40 2c f0 	mov	#-4052,	r7	;#0xf02c
+    f556:	87 12       	call	r7		;
+    f558:	36 40 5c f6 	mov	#-2468,	r6	;#0xf65c
+    f55c:	35 40 b0 f3 	mov	#-3152,	r5	;#0xf3b0
+    f560:	34 40 3a f3 	mov	#-3270,	r4	;#0xf33a
+
+0000f564 <.L53>:
+    f564:	3c 40 a8 f8 	mov	#-1880,	r12	;#0xf8a8
+    f568:	8a 12       	call	r10		;
+    f56a:	86 12       	call	r6		;
+    f56c:	48 4c       	mov.b	r12,	r8	;
+    f56e:	89 12       	call	r9		;
+    f570:	3c 40 a6 f8 	mov	#-1882,	r12	;#0xf8a6
+    f574:	8a 12       	call	r10		;
+    f576:	78 90 72 00 	cmp.b	#114,	r8	;#0x0072
+    f57a:	04 20       	jnz	$+10     	;abs 0xf584
+    f57c:	30 40 00 f0 	br	#0xf000		;
+    f580:	30 40 64 f5 	br	#0xf564		;
+
+0000f584 <.L54>:
+    f584:	78 90 68 00 	cmp.b	#104,	r8	;#0x0068
+    f588:	03 20       	jnz	$+8      	;abs 0xf590
+    f58a:	87 12       	call	r7		;
+    f58c:	30 40 64 f5 	br	#0xf564		;
+
+0000f590 <.L56>:
+    f590:	78 90 75 00 	cmp.b	#117,	r8	;#0x0075
+    f594:	05 20       	jnz	$+12     	;abs 0xf5a0
+    f596:	4c 43       	clr.b	r12		;
+    f598:	b0 12 bc f0 	call	#-3908		;#0xf0bc
+    f59c:	30 40 64 f5 	br	#0xf564		;
+
+0000f5a0 <.L57>:
+    f5a0:	78 90 70 00 	cmp.b	#112,	r8	;#0x0070
+    f5a4:	03 20       	jnz	$+8      	;abs 0xf5ac
+    f5a6:	84 12       	call	r4		;
+    f5a8:	30 40 64 f5 	br	#0xf564		;
+
+0000f5ac <.L58>:
+    f5ac:	78 90 65 00 	cmp.b	#101,	r8	;#0x0065
+    f5b0:	cb 27       	jz	$-104    	;abs 0xf548
+    f5b2:	78 90 73 00 	cmp.b	#115,	r8	;#0x0073
+    f5b6:	03 20       	jnz	$+8      	;abs 0xf5be
+    f5b8:	85 12       	call	r5		;
+    f5ba:	30 40 64 f5 	br	#0xf564		;
+
+0000f5be <.L60>:
+    f5be:	3c 40 b0 f8 	mov	#-1872,	r12	;#0xf8b0
+    f5c2:	8a 12       	call	r10		;
+    f5c4:	30 40 64 f5 	br	#0xf564		;
+
+0000f5c8 <neo430_uart_setup>:
+    f5c8:	0a 12       	push	r10		;
+    f5ca:	09 12       	push	r9		;
+    f5cc:	1a 42 fc ff 	mov	&0xfffc,r10	;0xfffc
+    f5d0:	1b 42 fe ff 	mov	&0xfffe,r11	;0xfffe
+    f5d4:	0e 4c       	mov	r12,	r14	;
+    f5d6:	0e 5c       	add	r12,	r14	;
+    f5d8:	0f 4d       	mov	r13,	r15	;
+    f5da:	0f 6d       	addc	r13,	r15	;
+    f5dc:	4c 43       	clr.b	r12		;
+    f5de:	09 4f       	mov	r15,	r9	;
+
+0000f5e0 <.L2>:
+    f5e0:	0b 9f       	cmp	r15,	r11	;
+    f5e2:	04 28       	jnc	$+10     	;abs 0xf5ec
+    f5e4:	09 9b       	cmp	r11,	r9	;
+    f5e6:	1b 20       	jnz	$+56     	;abs 0xf61e
+    f5e8:	0a 9e       	cmp	r14,	r10	;
+    f5ea:	19 2c       	jc	$+52     	;abs 0xf61e
+
+0000f5ec <.L10>:
+    f5ec:	4a 43       	clr.b	r10		;
+    f5ee:	79 40 03 00 	mov.b	#3,	r9	;
+
+0000f5f2 <.L5>:
+    f5f2:	7d 40 ff 00 	mov.b	#255,	r13	;#0x00ff
+    f5f6:	0d 9c       	cmp	r12,	r13	;
+    f5f8:	17 28       	jnc	$+48     	;abs 0xf628
+    f5fa:	82 43 a0 ff 	mov	#0,	&0xffa0	;r3 As==00
+    f5fe:	0d 4a       	mov	r10,	r13	;
+    f600:	0d 5a       	add	r10,	r13	;
+    f602:	0d 5d       	rla	r13		;
+    f604:	0d 5d       	rla	r13		;
+    f606:	0d 5d       	rla	r13		;
+    f608:	0d 5d       	rla	r13		;
+    f60a:	0d 5d       	rla	r13		;
+    f60c:	0d 5d       	rla	r13		;
+    f60e:	0d 5d       	rla	r13		;
+    f610:	0d dc       	bis	r12,	r13	;
+    f612:	3d d0 00 10 	bis	#4096,	r13	;#0x1000
+    f616:	82 4d a0 ff 	mov	r13,	&0xffa0	;
+    f61a:	30 40 6e f7 	br	#0xf76e		;
+
+0000f61e <.L3>:
+    f61e:	0a 8e       	sub	r14,	r10	;
+    f620:	0b 7f       	subc	r15,	r11	;
+    f622:	1c 53       	inc	r12		;
+    f624:	30 40 e0 f5 	br	#0xf5e0		;
+
+0000f628 <.L9>:
+    f628:	6a 93       	cmp.b	#2,	r10	;r3 As==10
+    f62a:	02 24       	jz	$+6      	;abs 0xf630
+    f62c:	6a 92       	cmp.b	#4,	r10	;r2 As==10
+    f62e:	08 20       	jnz	$+18     	;abs 0xf640
+
+0000f630 <.L6>:
+    f630:	0d 49       	mov	r9,	r13	;
+    f632:	b0 12 7a f7 	call	#-2182		;#0xf77a
+
+0000f636 <.L8>:
+    f636:	5a 53       	inc.b	r10		;
+    f638:	3a f0 ff 00 	and	#255,	r10	;#0x00ff
+    f63c:	30 40 f2 f5 	br	#0xf5f2		;
+
+0000f640 <.L7>:
+    f640:	12 c3       	clrc			
+    f642:	0c 10       	rrc	r12		;
+    f644:	30 40 36 f6 	br	#0xf636		;
+
+0000f648 <neo430_uart_putc>:
+    f648:	3c f0 ff 00 	and	#255,	r12	;#0x00ff
+    f64c:	3e 40 a0 ff 	mov	#-96,	r14	;#0xffa0
+
+0000f650 <.L17>:
+    f650:	2d 4e       	mov	@r14,	r13	;
+    f652:	0d 93       	cmp	#0,	r13	;r3 As==00
+    f654:	fd 3b       	jl	$-4      	;abs 0xf650
+    f656:	82 4c a2 ff 	mov	r12,	&0xffa2	;
+    f65a:	30 41       	ret			
+
+0000f65c <neo430_uart_getc>:
+    f65c:	3d 40 a2 ff 	mov	#-94,	r13	;#0xffa2
+
+0000f660 <.L20>:
+    f660:	2c 4d       	mov	@r13,	r12	;
+    f662:	0c 93       	cmp	#0,	r12	;r3 As==00
+    f664:	fd 37       	jge	$-4      	;abs 0xf660
+    f666:	30 41       	ret			
+
+0000f668 <neo430_uart_char_read>:
+    f668:	1c 42 a2 ff 	mov	&0xffa2,r12	;0xffa2
+    f66c:	30 41       	ret			
+
+0000f66e <neo430_uart_br_print>:
+    f66e:	0a 12       	push	r10		;
+    f670:	09 12       	push	r9		;
+    f672:	08 12       	push	r8		;
+    f674:	07 12       	push	r7		;
+    f676:	09 4c       	mov	r12,	r9	;
+    f678:	38 40 48 f6 	mov	#-2488,	r8	;#0xf648
+    f67c:	77 40 0d 00 	mov.b	#13,	r7	;#0x000d
+
+0000f680 <.L28>:
+    f680:	6a 49       	mov.b	@r9,	r10	;
+    f682:	0a 93       	cmp	#0,	r10	;r3 As==00
+    f684:	02 20       	jnz	$+6      	;abs 0xf68a
+    f686:	30 40 6a f7 	br	#0xf76a		;
+
+0000f68a <.L30>:
+    f68a:	3a 90 0a 00 	cmp	#10,	r10	;#0x000a
+    f68e:	02 20       	jnz	$+6      	;abs 0xf694
+    f690:	4c 47       	mov.b	r7,	r12	;
+    f692:	88 12       	call	r8		;
+
+0000f694 <.L29>:
+    f694:	4c 4a       	mov.b	r10,	r12	;
+    f696:	88 12       	call	r8		;
+    f698:	19 53       	inc	r9		;
+    f69a:	30 40 80 f6 	br	#0xf680		;
+
+0000f69e <neo430_uart_print_hex_char>:
+    f69e:	7c f0 0f 00 	and.b	#15,	r12	;#0x000f
+    f6a2:	7d 40 09 00 	mov.b	#9,	r13	;
+    f6a6:	4d 9c       	cmp.b	r12,	r13	;
+    f6a8:	05 28       	jnc	$+12     	;abs 0xf6b4
+    f6aa:	3c 50 30 00 	add	#48,	r12	;#0x0030
+
+0000f6ae <.L49>:
+    f6ae:	b0 12 48 f6 	call	#-2488		;#0xf648
+    f6b2:	30 41       	ret			
+
+0000f6b4 <.L48>:
+    f6b4:	7c 50 57 00 	add.b	#87,	r12	;#0x0057
+    f6b8:	3c f0 ff 00 	and	#255,	r12	;#0x00ff
+    f6bc:	30 40 ae f6 	br	#0xf6ae		;
+
+0000f6c0 <neo430_uart_print_hex_byte>:
+    f6c0:	0a 12       	push	r10		;
+    f6c2:	09 12       	push	r9		;
+    f6c4:	49 4c       	mov.b	r12,	r9	;
+    f6c6:	0c 49       	mov	r9,	r12	;
+    f6c8:	6d 42       	mov.b	#4,	r13	;r2 As==10
+    f6ca:	b0 12 7a f7 	call	#-2182		;#0xf77a
+    f6ce:	3a 40 9e f6 	mov	#-2402,	r10	;#0xf69e
+    f6d2:	8a 12       	call	r10		;
+    f6d4:	4c 49       	mov.b	r9,	r12	;
+    f6d6:	8a 12       	call	r10		;
+    f6d8:	30 40 6e f7 	br	#0xf76e		;
+
+0000f6dc <neo430_uart_print_hex_word>:
+    f6dc:	0a 12       	push	r10		;
+    f6de:	09 12       	push	r9		;
+    f6e0:	09 4c       	mov	r12,	r9	;
+    f6e2:	7d 42       	mov.b	#8,	r13	;r2 As==11
+    f6e4:	b0 12 7a f7 	call	#-2182		;#0xf77a
+    f6e8:	3a 40 c0 f6 	mov	#-2368,	r10	;#0xf6c0
+    f6ec:	8a 12       	call	r10		;
+    f6ee:	4c 49       	mov.b	r9,	r12	;
+    f6f0:	8a 12       	call	r10		;
+    f6f2:	30 40 6e f7 	br	#0xf76e		;
+
+0000f6f6 <neo430_spi_enable>:
+    f6f6:	3c f0 ff 00 	and	#255,	r12	;#0x00ff
+    f6fa:	3d 40 ac ff 	mov	#-84,	r13	;#0xffac
+    f6fe:	8d 43 00 00 	mov	#0,	0(r13)	;r3 As==00
+    f702:	0c 5c       	rla	r12		;
+    f704:	0c 5c       	rla	r12		;
+    f706:	0c 5c       	rla	r12		;
+    f708:	0c 5c       	rla	r12		;
+    f70a:	0c 5c       	rla	r12		;
+    f70c:	0c 5c       	rla	r12		;
+    f70e:	0c 5c       	rla	r12		;
+    f710:	0c 5c       	rla	r12		;
+    f712:	0c 5c       	rla	r12		;
+    f714:	3c d0 40 00 	bis	#64,	r12	;#0x0040
+    f718:	8d 4c 00 00 	mov	r12,	0(r13)	;
+    f71c:	30 41       	ret			
+
+0000f71e <neo430_spi_cs_dis>:
+    f71e:	b2 f0 c0 ff 	and	#-64,	&0xffac	;#0xffc0
+    f722:	ac ff 
+    f724:	30 41       	ret			
+
+0000f726 <neo430_spi_trans>:
+    f726:	3d 40 ae ff 	mov	#-82,	r13	;#0xffae
+    f72a:	8d 4c 00 00 	mov	r12,	0(r13)	;
+    f72e:	3e 40 ac ff 	mov	#-84,	r14	;#0xffac
+
+0000f732 <.L6>:
+    f732:	2c 4e       	mov	@r14,	r12	;
+    f734:	0c 93       	cmp	#0,	r12	;r3 As==00
+    f736:	fd 3b       	jl	$-4      	;abs 0xf732
+    f738:	2c 4d       	mov	@r13,	r12	;
+    f73a:	30 41       	ret			
+
+0000f73c <neo430_gpio_port_set>:
+    f73c:	82 4c b4 ff 	mov	r12,	&0xffb4	;
+    f740:	30 41       	ret			
+
+0000f742 <neo430_gpio_port_toggle>:
+    f742:	82 ec b4 ff 	xor	r12,	&0xffb4	;
+    f746:	30 41       	ret			
+
+0000f748 <neo430_eint>:
+    f748:	32 d2       	eint			
+    f74a:	03 43       	nop			
+    f74c:	30 41       	ret			
+
+0000f74e <neo430_bswap>:
+    f74e:	8c 10       	swpb	r12		;
+    f750:	30 41       	ret			
+
+0000f752 <neo430_combine_bytes>:
+    f752:	4e 4c       	mov.b	r12,	r14	;
+    f754:	4c 4d       	mov.b	r13,	r12	;
+    f756:	8e 10       	swpb	r14		;
+    f758:	0c de       	bis	r14,	r12	;
+    f75a:	30 41       	ret			
+
+0000f75c <neo430_wdt_disable>:
+    f75c:	b2 40 00 47 	mov	#18176,	&0xffbe	;#0x4700
+    f760:	be ff 
+    f762:	30 41       	ret			
+
+0000f764 <__mspabi_func_epilog_7>:
+    f764:	34 41       	pop	r4		;
+
+0000f766 <__mspabi_func_epilog_6>:
+    f766:	35 41       	pop	r5		;
+
+0000f768 <__mspabi_func_epilog_5>:
+    f768:	36 41       	pop	r6		;
+
+0000f76a <__mspabi_func_epilog_4>:
+    f76a:	37 41       	pop	r7		;
+
+0000f76c <__mspabi_func_epilog_3>:
+    f76c:	38 41       	pop	r8		;
+
+0000f76e <__mspabi_func_epilog_2>:
+    f76e:	39 41       	pop	r9		;
+
+0000f770 <__mspabi_func_epilog_1>:
+    f770:	3a 41       	pop	r10		;
+    f772:	30 41       	ret			
+
+0000f774 <.L11>:
+    f774:	3d 53       	add	#-1,	r13	;r3 As==11
+    f776:	12 c3       	clrc			
+    f778:	0c 10       	rrc	r12		;
+
+0000f77a <__mspabi_srli>:
+    f77a:	0d 93       	cmp	#0,	r13	;r3 As==00
+    f77c:	fb 23       	jnz	$-8      	;abs 0xf774
+    f77e:	30 41       	ret			
+
+0000f780 <.L12>:
+    f780:	3e 53       	add	#-1,	r14	;r3 As==11
+    f782:	12 c3       	clrc			
+    f784:	0d 10       	rrc	r13		;
+    f786:	0c 10       	rrc	r12		;
+
+0000f788 <__mspabi_srll>:
+    f788:	0e 93       	cmp	#0,	r14	;r3 As==00
+    f78a:	fa 23       	jnz	$-10     	;abs 0xf780
+    f78c:	30 41       	ret			
+    f78e:	
+Disassembly of section .comment:
+
+00000000 <.comment>:
+   0:	47 43       	clr.b	r7		;
+   2:	43 3a       	jl	$-888    	;abs 0xfffffffffffffc8a
+   4:	20 28       	jnc	$+66     	;abs 0x46
+   6:	4d 69       	addc.b	r9,	r13	;
+   8:	74 74       	subc.b	@r4+,	r4	;
+   a:	6f 20       	jnz	$+224    	;abs 0xea
+   c:	
+Disassembly of section .MSP430.attributes:
+
+00000000 <.MSP430.attributes>:
+   0:	41 16       	popm.a	#5,	r5	;20-bit words
+   2:	00 00       	beq			
+   4:	00 6d       	addc	r13,	r0	;
+   6:	

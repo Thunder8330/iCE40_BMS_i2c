@@ -1,0 +1,32 @@
+# ##############################################################################
+
+# iCEcube PCF
+
+# Version:            2020.12.27943
+
+# File Generated:     Jan 25 2024 18:33:37
+
+# Family & Device:    iCE40UP5K
+
+# Package:            SG48
+
+# ##############################################################################
+
+###MergeFF List 2
+set_io_ff i2c_scl_io -in ON
+set_io_ff i2c_sda_io -in ON
+
+###IOSet List 12
+set_io test3 26
+set_io i2c_scl_io 31 -pullup yes
+set_io spi_cs_o 16
+set_io spi_sclk_o 15
+set_io test2 34
+set_io test4 23
+set_io uart_txd_o 2
+set_io i2c_sda_io 32 -pullup yes
+set_io spi_miso_i 17
+set_io spi_mosi_o 14
+set_io test1 43
+set_io uart_rxd_i 46
+

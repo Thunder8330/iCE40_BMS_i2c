@@ -1,0 +1,34 @@
+C:\lscc\iCEcube2.2020.12\synpbase\bin64\c_hdl.exe  -osyn  C:\Users\FHU\Documents\Lattice\NEO430_Base\Neo430_Base\Neo430_Base_Implmnt\synwork\Neo430_Base_comp.srs  -top  neo430_test  -dmgen_only  C:\Users\FHU\Documents\Lattice\NEO430_Base\Neo430_Base\Neo430_Base_Implmnt\dm  -hdllog  C:\Users\FHU\Documents\Lattice\NEO430_Base\Neo430_Base\Neo430_Base_Implmnt\synlog\Neo430_Base_compile_dm.srr  -encrypt  -mp  5  -verification_mode 0  -vhdl  -prodtype  synplify_pro  -primux -fixsmult -infer_seqShift -ice -sdff_counter -nram -divnmod -nostructver  -encrypt  -pro  -dmgen_only  C:\Users\FHU\Documents\Lattice\NEO430_Base\Neo430_Base\Neo430_Base_Implmnt\dm  -lite -ui -fid2 -ram -sharing on -ll 2000 -autosm  -ignore_undefined_lib  -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_addr_gen.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_alu.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_application_image.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_boot_rom.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_bootloader_image.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_cfu.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_control.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_cpu.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_crc.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_dmem.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_exirq.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_freq_gen.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_gpio.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_imem.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_muldiv.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_package.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_pwm.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_reg_file.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_spi.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_sysconfig.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_test.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_timer.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_top.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_trng.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_twi.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_uart.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_wb_interface.vhd -lib work C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_wdt.vhd 
+rc:2 success:1 runtime:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\Neo430_Base\Neo430_Base_Implmnt\synwork\Neo430_Base_comp.srs|io:o|time:0|size:0|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\Neo430_Base\Neo430_Base_Implmnt\synlog\Neo430_Base_compile_dm.srr|io:o|time:1618575720|size:5253|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_addr_gen.vhd|io:i|time:1603194637|size:6553|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_alu.vhd|io:i|time:1603194637|size:13056|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_application_image.vhd|io:i|time:1615474968|size:7470|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_boot_rom.vhd|io:i|time:1603194637|size:5946|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_bootloader_image.vhd|io:i|time:1608219389|size:24864|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_cfu.vhd|io:i|time:1603194637|size:11127|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_control.vhd|io:i|time:1603194637|size:37906|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_cpu.vhd|io:i|time:1603194637|size:10226|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_crc.vhd|io:i|time:1603194637|size:8084|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_dmem.vhd|io:i|time:1603194637|size:6152|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_exirq.vhd|io:i|time:1603194637|size:12526|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_freq_gen.vhd|io:i|time:1603194638|size:10756|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_gpio.vhd|io:i|time:1603194638|size:7342|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_imem.vhd|io:i|time:1603194638|size:9171|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_muldiv.vhd|io:i|time:1603194638|size:11228|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_package.vhd|io:i|time:1603194638|size:54859|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_pwm.vhd|io:i|time:1603194638|size:9654|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_reg_file.vhd|io:i|time:1603194638|size:10455|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_spi.vhd|io:i|time:1603194638|size:12898|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_sysconfig.vhd|io:i|time:1603194638|size:9755|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_test.vhd|io:i|time:1603194638|size:8282|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_timer.vhd|io:i|time:1603194638|size:9531|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_top.vhd|io:i|time:1603194638|size:34906|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_trng.vhd|io:i|time:1603194638|size:13168|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_twi.vhd|io:i|time:1603194638|size:14344|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_uart.vhd|io:i|time:1603194638|size:13738|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_wb_interface.vhd|io:i|time:1603194638|size:9138|exec:0
+file:C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_wdt.vhd|io:i|time:1603194638|size:10368|exec:0
+file:C:\lscc\iCEcube2.2020.12\synpbase\bin\c_hdl.exe|io:i|time:1617779497|size:1338368|exec:1
+file:C:\lscc\iCEcube2.2020.12\synpbase\bin64\c_hdl.exe|io:i|time:1617779498|size:1754112|exec:1

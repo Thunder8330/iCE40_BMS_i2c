@@ -1,0 +1,607 @@
+-- #################################################################################################
+-- #  << NEO430 - Custom Functions Unit >>                                                         #
+-- # ********************************************************************************************* #
+-- # This unit is a template for implementing custom functions, which are directly memory-mapped   #
+-- # into the CPU's IO address space. The address space of this unit is 16 bytes large. This unit  #
+-- # can only be accessed using full word (16-bit) accesses.                                       #
+-- # In the original state, this unit only provides 8 16-bit register, that do not perform any     #
+-- # kind of data manipulation.                                                                    #
+-- # Exemplary applications: Cryptography, complex arithmetic, rocket science, ...                 #
+-- # ********************************************************************************************* #
+-- # BSD 3-Clause License                                                                          #
+-- #                                                                                               #
+-- # Copyright (c) 2020, Stephan Nolting. All rights reserved.                                     #
+-- #                                                                                               #
+-- # Redistribution and use in source and binary forms, with or without modification, are          #
+-- # permitted provided that the following conditions are met:                                     #
+-- #                                                                                               #
+-- # 1. Redistributions of source code must retain the above copyright notice, this list of        #
+-- #    conditions and the following disclaimer.                                                   #
+-- #                                                                                               #
+-- # 2. Redistributions in binary form must reproduce the above copyright notice, this list of     #
+-- #    conditions and the following disclaimer in the documentation and/or other materials        #
+-- #    provided with the distribution.                                                            #
+-- #                                                                                               #
+-- # 3. Neither the name of the copyright holder nor the names of its contributors may be used to  #
+-- #    endorse or promote products derived from this software without specific prior written      #
+-- #    permission.                                                                                #
+-- #                                                                                               #
+-- # THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS   #
+-- # OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF               #
+-- # MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE    #
+-- # COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,     #
+-- # EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE #
+-- # GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED    #
+-- # AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING     #
+-- # NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED  #
+-- # OF THE POSSIBILITY OF SUCH DAMAGE.                                                            #
+-- # ********************************************************************************************* #
+-- # The NEO430 Processor - https://github.com/stnolting/neo430                                    #
+-- #################################################################################################
+
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+library neo430;
+use neo430.neo430_package.all;
+
+entity neo430_cfu is
+  port (
+    -- host access --
+    clk_i       : in  std_ulogic; -- global clock line
+	rst_i		: in  std_logic;
+	
+    rden_i      : in  std_ulogic; -- read enable
+    wren_i      : in  std_ulogic; -- write enable
+    addr_i      : in  std_ulogic_vector(15 downto 0); -- address
+    data_i      : in  std_ulogic_vector(15 downto 0); -- data in
+    data_o      : out std_ulogic_vector(15 downto 0); -- data out
+	
+    -- clock generator --
+    clkgen_en_o : out std_ulogic; -- enable clock generator
+    clkgen_i    : in  std_ulogic_vector(07 downto 0);
+	
+    -- GNSS IOs --
+	uart_rx_sel_o 	: out std_logic;
+    gnss_pps_i 		: in std_logic;	  
+	-- Seascan I/O
+	seascan_2khz_i				: in std_logic;		--CSAC Clock (running at 16.384 MHZ.
+	pll_i:						  in std_logic;
+	pll_o						: out std_logic;
+	pps_loc_o 					: out std_logic;
+
+	-- GPIO interface
+	sync_done_o		: out std_logic;
+	sync_req_i		: in std_logic;	  	
+	-- CM4 Phy signals
+	cm4_spi_cs_i		: in std_logic;
+	cm4_spi_sclk_i		: in std_logic;
+	cm4_spi_sdi_i		: in std_logic;		  
+	cm4_spi_sdo_o		: out std_logic;		
+	
+	-- debug
+	test1 : out std_logic;
+	test2 : out std_logic;
+	test3 : out std_logic;
+	test4 : out std_logic	
+  );
+end neo430_cfu;
+
+architecture neo430_cfu_rtl of neo430_cfu is
+
+component clk_validation is
+	generic(
+		GNSS_T_MIN:					integer range 0 to 8000000;
+		GNSS_T_MAX:					integer range 0 to 8000000;
+		GNSS_TIME_OUT:				integer range 0 to 8000000;
+		GNSS_VALID_PERIOD:			integer range 0 to 100;	
+		LOC_CLK_T_MIN:				integer range 0 to 8000000;
+		LOC_CLK_T_MAX:				integer range 0 to 8000000;
+		LOC_CLK_TIME_OUT:			integer range 0 to 8000000;
+		LOC_CLK_VALID_PERIOD:		integer range 0 to 100		
+		);
+	port(
+		-- Entity clock domain
+		rst_i				: in std_logic;
+		clk_i				: in STD_LOGIC;
+		
+		-- GNSS O/O
+		gnss_pps_i 			: in std_logic;	 
+		gnss_date_lat_i		: in std_logic;
+		current_gnss_date_i	: in std_logic_vector(31 downto 0);		
+		
+		-- Local clock I/O
+		loc_clk_i			: in std_logic;
+
+		-- Output status register
+		
+		clock_status_o		: out std_logic_vector(7 downto 0);
+		
+		test1 				: out std_logic;
+		test2 				: out std_logic
+		);
+end component;
+
+
+component Local_clock_handler is
+	generic(
+		PLL_DIV				: integer range 0 to 4000 := 2048;	-- Ftyp 512, Fmin : 461, Fmax : 563	
+		CLK_PERIOD_PER_PPS	: integer range 0 to 8000000
+		);
+	port(
+		-- Entity clock domain
+		rst_i				: in std_logic;
+		clk_i				: in STD_LOGIC;
+		
+		-- GNSS O/O
+		gnss_pps_i 			: in std_logic;	  
+		
+		
+		-- Seascan I/O
+		pll_i				: in std_logic;
+		pll_o				: out std_logic;
+		pps_loc_o 			: out std_logic;
+		
+		-- CPU Control register
+		sync_req_en_i		: in std_logic;
+		gnss_validity_i		: in std_logic;				
+		time_local_lat_o	: out unsigned(31 downto 0);
+		local_clk_sync_o	: out std_logic;
+		local_clk_cnt_o		: out integer range 0 to 8000000;
+		rel_cnt_o			: out std_logic_vector(15 downto 0);
+				
+		gnss_date_lat_i		: in std_logic;	
+		current_gnss_date_i	: in std_logic_vector(31 downto 0);
+		absolute_start_date_o: out std_logic_vector(31 downto 0);
+		
+		drift_1s_cnt_o:		out std_logic_vector(15 downto 0);
+		usec_drift_o:		out signed(31 downto 0);
+		
+		drift_rst_i			: in std_logic;		
+		drift_start_i		: in std_logic;
+		drift_busy_o		: out std_logic;
+		
+		drift_progress_o	: out std_logic_vector(15 downto 0);
+		current_drift_o		: out signed(15 downto 0);			
+		
+		test1 				: out std_logic;
+		test2 				: out std_logic
+		);
+end component;
+
+component SPI_handler is
+   port (
+-- Common signals  
+    Clk_i       : in  std_logic;
+	rst_i 		: in  std_logic;
+	
+-- CM4 Phy signals
+	cm4_spi_cs_i		: in std_logic;
+	cm4_spi_sclk_i		: in std_logic;
+	cm4_spi_sdi_i		: in std_logic;		  
+	cm4_spi_sdo_o		: out std_logic;	
+
+-- Register in
+	gnss_flag_reg_i				: in std_logic_vector(7 downto 0);
+	local_time_flag_reg_i		: in std_logic_vector(7 downto 0);
+	local_current_date_sec_i	: in std_logic_vector(31 downto 0);
+	local_current_date_usec_i	: in std_logic_vector(31 downto 0);	
+	local_sync_date_i			: in std_logic_vector(31 downto 0);
+	local_time_offset_i			: in std_logic_vector(31 downto 0);
+	local_clock_drift_i			: in std_logic_vector(15 downto 0);
+	clock_drift_countdown_i		: in std_logic_vector(7 downto 0);
+	
+	lead_second_data_i			: in std_logic_vector(15 downto 0);
+	
+
+-- Register out
+	resync_reg_o			: out std_logic_vector(7 downto 0);
+	local_alarm_date_o		: out std_logic_vector(31 downto 0);
+	
+
+-- debug
+	test1 : out std_logic;
+	test2 : out std_logic;
+	test3 : out std_logic;
+	test4 : out std_logic	
+   );
+end component;
+
+
+
+  -- IO space: module base address --
+  constant hi_abb_c : natural := index_size_f(io_size_c)-1; -- high address boundary bit
+  constant lo_abb_c : natural := index_size_f(cfu_size_c); 	-- low address boundary bit
+  
+  -- CLK status check, CPU running at 1.048576 MHz
+  constant GNSS_PPS_MIN : integer := 985000; 
+  constant GNSS_PPS_MAX : integer := 1250000; 
+  constant GNSS_PPS_TIMEOUT : integer := 1800000; 
+  constant SEASCAN_CLK_MAX : integer := 533;  		-- FMIN = 1970 Hz	- 1.5%
+  constant SEASCAN_CLK_TIMEOUT : integer := 600; 	-- F_ABS_MAX = 1747 Hz
+  constant SEASCAN_CLK_MIN : integer := 515; 		-- FMAX = 2030 Hz  + 1.5%
+  
+  constant CLK_PERIOD_PER_PPS	: integer := 4096000;	-- PLL Output frequency
+  constant PLL_DIV				: integer := 2048;		-- PLL DIV FACTOR
+  
+
+  -- access control --
+  signal acc_en : std_ulogic; -- module access enable
+  signal addr   : std_ulogic_vector(15 downto 0); -- access address
+  signal wren   : std_ulogic; -- full word write enable
+  signal rden   : std_ulogic; -- read enable
+
+  -- accessible regs (8x16-bit) --
+  signal cfu_ctrl_reg : std_ulogic_vector(15 downto 0);
+  signal user_reg1    : std_ulogic_vector(15 downto 0);
+  signal user_reg2    : std_ulogic_vector(15 downto 0);
+  signal user_reg3    : std_ulogic_vector(15 downto 0);
+  signal user_reg4    : std_ulogic_vector(15 downto 0);
+  signal user_reg5    : std_ulogic_vector(15 downto 0);
+  signal user_reg6    : std_ulogic_vector(15 downto 0);
+  signal user_reg7    : std_ulogic_vector(15 downto 0);
+  signal user_reg8    : std_ulogic_vector(15 downto 0);
+  signal user_reg9    : std_ulogic_vector(15 downto 0);
+  signal user_reg10    : std_ulogic_vector(15 downto 0);
+  signal user_reg11    : std_ulogic_vector(15 downto 0);
+  signal user_reg12    : std_ulogic_vector(15 downto 0);
+  signal user_reg13    : std_ulogic_vector(15 downto 0);
+  signal user_reg14    : std_ulogic_vector(15 downto 0);
+  signal user_reg15    : std_ulogic_vector(15 downto 0);
+  
+  signal time_local_sec_r    	: unsigned(31 downto 0);
+  signal time_local_usec_r    	: unsigned(31 downto 0);
+  
+  signal time_local_sec_lat    	: unsigned(31 downto 0);
+  signal time_local_usec_lat    : unsigned(31 downto 0);
+  
+    
+  signal local_clk_sync_r : std_logic;--
+  
+  signal sync_req_en_r : std_logic;
+  signal sync_rst_en_r : std_logic;
+  
+  signal usec_drift : signed(31 downto 0);
+  
+  signal drift_start_r : std_logic;
+  signal drift_busy_r : std_logic;
+  signal current_drift_r : signed(15 downto 0);
+
+  signal gnss_date_update_en_r: std_logic;
+  signal gnss_date_update_value_r: std_logic_vector(31 downto 0);
+    
+  signal absolute_start_date_r : std_logic_vector(31 downto 0);
+  
+  signal rel_cnt_r			: std_logic_vector(15 downto 0);
+  signal clk_out_pps_r:	 	std_logic;	--
+  signal clk_out_pps_cnt_r: integer range 0 to 8000000;
+  signal clock_shift_calc_rst_r : std_logic;
+
+  signal drift_1s_cnt_r : std_logic_vector(15 downto 0);
+  signal drift_progress_r : std_logic_vector(15 downto 0);
+  
+  signal clk_status_r : std_logic_vector(7 downto 0);
+  
+  signal sync_req_r : std_logic;
+  
+  -- SPI Registers
+  signal gnss_flag_reg			: std_logic_vector(7 downto 0);
+  signal local_time_flag_reg	: std_logic_vector(7 downto 0);
+  signal resync_reg				: std_logic_vector(7 downto 0);
+  signal drift_comp_time_reg	: std_logic_vector(7 downto 0);
+  
+  signal gnss_rdy_to_sync_r 	: std_logic;
+  
+  signal csac_ref_2khz_r	: std_logic;
+  
+  
+
+		
+begin
+
+
+-- Resync of time counters
+process(clk_i)
+begin
+	if rising_edge(clk_i) then
+		time_local_usec_r <= to_unsigned(clk_out_pps_cnt_r,32);
+		time_local_usec_lat <= "00" & time_local_usec_r(31 downto 2);
+		time_local_sec_lat <= time_local_sec_r;
+	end if;
+end process;
+
+gnss_date_update_value_r <= std_logic_vector(USER_REG7 & USER_REG6);
+	
+Local_clock_handler_inst : Local_clock_handler
+generic map(
+		PLL_DIV,
+		CLK_PERIOD_PER_PPS
+		)
+port map(
+	rst_i,clk_i,
+	gnss_pps_i,
+	seascan_2khz_i,csac_ref_2khz_r,clk_out_pps_r,
+	sync_req_r,gnss_rdy_to_sync_r,time_local_sec_lat,local_clk_sync_r,clk_out_pps_cnt_r,rel_cnt_r,
+	gnss_date_update_en_r,gnss_date_update_value_r,absolute_start_date_r,
+	drift_1s_cnt_r,usec_drift,
+	clock_shift_calc_rst_r,drift_start_r,drift_busy_r,
+	drift_progress_r,current_drift_r,
+	open,open
+	);
+	
+pll_o <= csac_ref_2khz_r;
+	
+-- TODO ==> What if current_drift is computing and gnss lost ?
+	
+clock_shift_calc_rst_r <= rst_i and cfu_ctrl_reg(5);
+
+SPI_handler_inst : SPI_handler
+port map(
+	clk_i,rst_i,
+	cm4_spi_cs_i,cm4_spi_sclk_i,cm4_spi_sdi_i,cm4_spi_sdo_o,
+	gnss_flag_reg,local_time_flag_reg,std_logic_vector(time_local_sec_lat),std_logic_vector(time_local_usec_lat),std_logic_vector(absolute_start_date_r),std_logic_vector(usec_drift),std_logic_vector(current_drift_r),drift_progress_r(9 downto 2),
+	std_logic_vector(USER_REG2),
+	open,open,
+	open,open,open,open
+	);
+	
+gnss_flag_reg <=  std_logic(cfu_ctrl_reg(2))	-- Bit 7 PPS State
+				& clk_status_r(0)				-- bit 6
+				& gnss_rdy_to_sync_r			-- Bit 5 GNSS DATE Validity
+				& cfu_ctrl_reg(9)				-- bit 4 GNSS RMC CRC ERROR
+				& cfu_ctrl_reg(10)				-- bit 3 GNSS FIX Flag
+				& cfu_ctrl_reg(11)				-- bit 2 GNSS RMC RECEIVED
+				& cfu_ctrl_reg(12)				-- bit 1 Lead second valid flag
+				& "0";							-- Bit 0
+				
+local_time_flag_reg <=	  clk_out_pps_r			-- Bit 7 local PPS State
+						& clk_status_r(1)		-- Bit 6 Local clock status
+						& local_clk_sync_r		-- Bit 5 Sync state
+						& '0'					-- Bit 4 alarm state
+						& '0'					-- Bit 3 new clock drift meas available
+						& "000";
+						
+sync_done_o <= not(local_clk_sync_r);
+gnss_rdy_to_sync_r <= clk_status_r(0);--cfu_ctrl_reg(10) and clk_status_r(0);
+	
+-- USER_REG13 => Current clock drift
+-- USER_REG7 => DATE to Load on local clock activation when written and local clock disable. Value of local clock when read, MSB
+-- USER_REG6 => DATE to Load on local clock activation when written and local clock disable. Value of local clock when read, LSB
+-- USER_REG5 => DATE of local clock sync with GNSS PPS, MSB
+-- USER_REG4 => DATE of local clock sync with GNSS PPS, LSB
+-- USER_REG3 => Relative GNSS PPS Counter
+-- USER_REG2 => Leap second informations : MSB = Source LSB = LS count
+
+user_reg1 <= std_ulogic_vector(drift_1s_cnt_r);	
+
+user_reg3 <= std_ulogic_vector(rel_cnt_r);
+user_reg4 <= std_ulogic_vector(absolute_start_date_r(15 downto 0));
+user_reg5 <= std_ulogic_vector(absolute_start_date_r(31 downto 16));
+user_reg8 <= std_ulogic_vector(time_local_sec_lat(15 downto 0));
+user_reg9 <= std_ulogic_vector(time_local_sec_lat(31 downto 16));
+user_reg10 <= std_ulogic_vector(usec_drift(15 downto 0));
+user_reg11 <= std_ulogic_vector(usec_drift(31 downto 16));
+user_reg12 <= std_ulogic_vector(x"00" & drift_progress_r(9 downto 2));
+user_reg13 <= std_ulogic_vector(current_drift_r);	
+
+--cfu_ctrl_reg(0) ==> '1' UART_RX is mux to GNSS input, '0' mux to regular uart input
+--cfu_ctrl_reg(1) ==> '1' local clock enable. Start on next GNSS PPS, '0' disable, LOAD current local date using REG6 & REG7
+--cfu_ctrl_reg(2) ==> GNSS PPS State
+--cfu_ctrl_reg(3) ==> Local clock sync status
+
+--cfu_ctrl_reg(4) ==> Seascan status
+--cfu_ctrl_reg(5) ==> GNSS PPS status
+--cfu_ctrl_reg(6) ==> Local PPS state
+--cfu_ctrl_reg(7) ==> Start drift measure
+
+--cfu_ctrl_reg(8) ==> drift busy
+--cfu_ctrl_reg(9) ==> GNSS RMC CRC Error
+--cfu_ctrl_reg(10) ==> GNSS FIX ok flag
+--cfu_ctrl_reg(11) ==> RMC frame received flag
+
+--cfu_ctrl_reg(12) ==> Lead second valid flag
+
+uart_rx_sel_o <= cfu_ctrl_reg(0);
+cfu_ctrl_reg(3) <= std_ulogic(local_clk_sync_r);
+cfu_ctrl_reg(4) <= std_ulogic(clk_status_r(1));
+cfu_ctrl_reg(5) <= std_ulogic(clk_status_r(0));
+cfu_ctrl_reg(6) <= std_ulogic(clk_out_pps_r);
+-- cfu_ctrl_reg(7) ==> direct mod in register write event
+cfu_ctrl_reg(8) <= std_ulogic(drift_busy_r);
+
+-- test3 <= local_clk_sync_r;
+-- test2 <= '1' when clk_out_pps_cnt_r = 0 else '0';
+
+pps_loc_o <= clk_out_pps_r;
+
+
+clk_validation_inst: clk_validation
+generic map(
+	GNSS_PPS_MIN,GNSS_PPS_MAX,GNSS_PPS_TIMEOUT,12,
+	SEASCAN_CLK_MIN,SEASCAN_CLK_MAX,SEASCAN_CLK_TIMEOUT,12
+	)
+port map(
+	rst_i,clk_i,
+	gnss_pps_i,gnss_date_update_en_r,gnss_date_update_value_r,
+	csac_ref_2khz_r,
+	clk_status_r,
+	test1,test2
+	);
+
+  -- Access Control -----------------------------------------------------------
+  -- -----------------------------------------------------------------------------
+  -- These assignments are required to check if this unit is accessed at all.
+  -- Do NOT modify this for your custom application (unless you really know what you are doing)!
+  acc_en <= '1' when (addr_i(hi_abb_c downto lo_abb_c) = cfu_base_c(hi_abb_c downto lo_abb_c)) else '0';
+  addr   <= cfu_base_c(15 downto lo_abb_c) & addr_i(lo_abb_c-1 downto 1) & '0'; -- word aligned
+  wren   <= acc_en and wren_i;
+  rden   <= acc_en and rden_i;
+
+
+  -- Clock System -------------------------------------------------------------
+  -- -----------------------------------------------------------------------------
+  -- The top unit implements a clock generator providing 8 "derived clocks"
+  -- Actually, these signals must not be used as direct clock signals, but as clock enable signals.
+  -- If wou want to drive a system at MAIN_CLK/8 use the following construct:
+
+  -- if rising_edge(clk_i) then -- Always use the main clock for all clock processes!
+  --   if (clkgen_i(clk_div8_c) = '1') then -- the div8 "clock" is actually a clock enable
+  --     ...
+  --   end if;
+  -- end if;
+
+  -- The following clock divider rates are available:
+  -- clkgen_i(clk_div2_c)    -> MAIN_CLK/2
+  -- clkgen_i(clk_div4_c)    -> MAIN_CLK/4
+  -- clkgen_i(clk_div8_c)    -> MAIN_CLK/8
+  -- clkgen_i(clk_div64_c)   -> MAIN_CLK/64
+  -- clkgen_i(clk_div128_c)  -> MAIN_CLK/128
+  -- clkgen_i(clk_div1024_c) -> MAIN_CLK/1024
+  -- clkgen_i(clk_div2048_c) -> MAIN_CLK/2048
+  -- clkgen_i(clk_div4096_c) -> MAIN_CLK/4096
+
+  -- this signal enabled the generator driving the clkgen_i
+  -- set this signal to '0' when you do not need the clkgen_i signal or when your CFU is disabled
+  -- to reduce dynamic power consumption
+  clkgen_en_o <= '0';
+
+
+  -- Write access -------------------------------------------------------------
+  -- -----------------------------------------------------------------------------
+  -- Here we are writing to the interface registers of the module. This unit can only be accessed
+  -- in full 16-bit word mode!
+  -- Please note, that all register of every unit are cleared during the processor boot sequence.
+  -- Make cfu_reg0_addr_c the CFU's control register. This register is cleared first during booting.
+  -- If the control register is cleared no actions should be taken when writing to other CFU registers.
+  wr_access: process(rst_i,clk_i)
+  begin
+    if rst_i = '0' then
+		cfu_ctrl_reg(15 downto 9) <= (others => '0');		
+		cfu_ctrl_reg(7) <= '0';
+		cfu_ctrl_reg(1 downto 0)  <= (others => '0');	
+		cfu_ctrl_reg(2) <= '0';
+		sync_req_en_r <= '0';	
+		sync_rst_en_r <= '0';
+		gnss_date_update_en_r <= '0';
+	elsif rising_edge(clk_i) then
+	  -- Latch signal from outside
+	  cfu_ctrl_reg(2) <= std_ulogic(gnss_pps_i);
+	  sync_req_r <= sync_req_i;
+	  
+      -- write access to user registers --
+      if (wren = '1') then -- valid write access
+        -- use full-parallel IFs instead of a CASE to prevent some EDA tools from complaining (GHDL)
+        if (addr = cfu_reg0_addr_c) then
+          cfu_ctrl_reg(15 downto 9) <= data_i(15 downto 9);
+		  cfu_ctrl_reg(1 downto 0) <= data_i(1 downto 0);
+		  if (data_i(1) = '1') and (local_clk_sync_r = '0') then
+			sync_req_en_r <= '1';
+		  end if;
+		  if (data_i(1) = '0') and (cfu_ctrl_reg(1) = '1') and (local_clk_sync_r = '1')  then
+			sync_rst_en_r <= '1';
+		  end if;
+		  if (data_i(7) = '1') then
+			drift_start_r <= '1';
+		  end if;
+		end if;
+		  -- if local_clk_sync_r = '0' then
+			-- sync_req_en_r <= data_i(1);
+		  -- end if;
+        if (addr = cfu_reg1_addr_c) then
+--          user_reg1 <= data_i;
+        end if;
+        if (addr = cfu_reg2_addr_c) then
+          user_reg2 <= data_i;
+        end if;
+        if (addr = cfu_reg3_addr_c) then
+          --user_reg3 <= data_i;
+        end if;
+        if (addr = cfu_reg4_addr_c) then
+          --user_reg4 <= data_i;
+        end if;
+        if (addr = cfu_reg5_addr_c) then
+          --user_reg5 <= data_i;
+        end if;
+        if (addr = cfu_reg6_addr_c) then
+          user_reg6 <= data_i;
+		  gnss_date_update_en_r <= '1';
+        end if;
+        if (addr = cfu_reg7_addr_c) then
+          user_reg7 <= data_i;
+        end if;
+        if (addr = cfu_reg8_addr_c) then
+          --user_reg8 <= data_i;
+        end if;
+        if (addr = cfu_reg9_addr_c) then
+          --user_reg9 <= data_i;
+        end if;		
+      else
+		if local_clk_sync_r = '1' then
+			sync_req_en_r <= '0';
+		end if;
+		if local_clk_sync_r = '0' then
+			sync_rst_en_r <= '0';
+		end if;
+		drift_start_r <= '0';
+		gnss_date_update_en_r <= '0';
+	  end if;		
+    end if;
+  end process wr_access;
+  
+  
+  -- >>> UNIT HARDWARE RESET <<< --
+  -- The IO devices DO NOT feature a dedicated reset signal, so make sure your CFU does not require a defined initial state.
+  -- If you really require a defined initial state, implement a software reset by implementing a control register with an
+  -- enable bit, which resets all internal states when cleared.
+
+
+  -- Read access --------------------------------------------------------------
+  -- -----------------------------------------------------------------------------
+  -- This is the read access process. Data must be asserted synchronously to the output data bus
+  -- and thus, with exactly 1 cycle delay. The units always output a full 16-bit word, no matter if we want to
+  -- read 8- or 16-bit. For actual 8-bit read accesses the corresponding byte is selected in the
+  -- hardware of the CPU core.
+  rd_access: process(clk_i)
+  begin
+    if rising_edge(clk_i) then
+      data_o <= (others => '0'); -- this is crucial for the final OR-ing of all IO device's outputs
+      if (rden = '1') then -- valid read access
+        -- use IFs instead of a CASE to prevent some EDA tools from complaining (GHDL)
+        if (addr = cfu_reg0_addr_c) then
+          data_o <= cfu_ctrl_reg;
+        elsif (addr = cfu_reg1_addr_c) then
+          data_o <= user_reg1;
+        elsif (addr = cfu_reg2_addr_c) then
+          data_o <= user_reg2;
+        elsif (addr = cfu_reg3_addr_c) then
+          data_o <= user_reg3;
+        elsif (addr = cfu_reg4_addr_c) then
+          data_o <= user_reg4;
+        elsif (addr = cfu_reg5_addr_c) then
+          data_o <= user_reg5;
+        elsif (addr = cfu_reg6_addr_c) then
+          data_o <= user_reg6;
+        elsif (addr = cfu_reg7_addr_c) then
+          data_o <= user_reg7;
+        elsif (addr = cfu_reg8_addr_c) then
+          data_o <= user_reg8;
+        elsif (addr = cfu_reg9_addr_c) then
+          data_o <= user_reg9;		  
+        elsif (addr = cfu_reg10_addr_c) then
+          data_o <= user_reg10;		  
+        elsif (addr = cfu_reg11_addr_c) then
+          data_o <= user_reg11;		
+        elsif (addr = cfu_reg12_addr_c) then
+          data_o <= user_reg12;		  		
+        elsif (addr = cfu_reg13_addr_c) then
+          data_o <= user_reg13;		  				  
+        else
+          data_o <= (others => '0');
+        end if;
+      end if;
+    end if;
+  end process rd_access;
+
+
+end neo430_cfu_rtl;

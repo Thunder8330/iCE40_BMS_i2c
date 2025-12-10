@@ -1,0 +1,49 @@
+Synopsys HDL Compiler, version comp2016q3p1, Build 141R, built Dec  5 2016
+@N|Running in 64-bit mode
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+
+Synopsys VHDL Compiler, version comp2016q3p1, Build 141R, built Dec  5 2016
+@N|Running in 64-bit mode
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+
+@N: CD720 :"C:\lscc\iCEcube2.2020.12\synpbase\lib\vhd\std.vhd":123:18:123:21|Setting time resolution to ps
+@N:"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_test.vhd":46:7:46:17|Top entity is set to neo430_test.
+@W: CD645 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_addr_gen.vhd":41:8:41:13|Ignoring undefined library neo430
+@W: CD642 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_addr_gen.vhd":42:29:42:29|Ignoring use clause - library neo430 not found ...
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_addr_gen.vhd":54:51:54:51|No identifier "ctrl_width_c" in scope
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_addr_gen.vhd":70:35:70:35|No identifier "ctrl_i" in scope
+2 errors parsing file C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_addr_gen.vhd
+@W: CD645 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_alu.vhd":41:8:41:13|Ignoring undefined library neo430
+@W: CD642 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_alu.vhd":42:29:42:29|Ignoring use clause - library neo430 not found ...
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_alu.vhd":53:47:53:47|No identifier "ctrl_width_c" in scope
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_alu.vhd":76:31:76:31|No identifier "ctrl_i" in scope
+4 errors parsing file C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_alu.vhd
+@W: CD645 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_boot_rom.vhd":42:8:42:13|Ignoring undefined library neo430
+@W: CD642 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_boot_rom.vhd":43:29:43:29|Ignoring use clause - library neo430 not found ...
+@W: CD642 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_boot_rom.vhd":44:38:44:38|Ignoring use clause - library neo430 not found ...
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_boot_rom.vhd":58:45:58:45|No identifier "boot_size_c" in scope
+5 errors parsing file C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_boot_rom.vhd
+@W: CD645 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_cfu.vhd":46:8:46:13|Ignoring undefined library neo430
+@W: CD642 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_cfu.vhd":47:29:47:29|Ignoring use clause - library neo430 not found ...
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_cfu.vhd":69:45:69:45|No identifier "index_size_f" in scope
+6 errors parsing file C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_cfu.vhd
+@W: CD645 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_control.vhd":41:8:41:13|Ignoring undefined library neo430
+@W: CD642 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_control.vhd":42:29:42:29|Ignoring use clause - library neo430 not found ...
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_control.vhd":53:50:53:50|No identifier "ctrl_width_c" in scope
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_control.vhd":77:59:77:59|No identifier "ctrl_width_c" in scope
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_control.vhd":97:59:97:59|No identifier "sreg_z_c" in scope
+9 errors parsing file C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_control.vhd
+@W: CD645 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_reg_file.vhd":41:8:41:13|Ignoring undefined library neo430
+@W: CD642 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_reg_file.vhd":42:29:42:29|Ignoring use clause - library neo430 not found ...
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_reg_file.vhd":58:47:58:47|No identifier "ctrl_width_c" in scope
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_reg_file.vhd":71:89:71:89|No identifier "cond_sel_stdulogicvector_f" in scope
+@E: CD255 :"C:\Users\FHU\Documents\Lattice\NEO430_Base\hdl\neo430_reg_file.vhd":71:89:71:89|Too many errors - aborting.
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Fri Apr 16 14:22:00 2021
+
+###########################################################]
+@END
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Fri Apr 16 14:22:00 2021
+
+###########################################################]

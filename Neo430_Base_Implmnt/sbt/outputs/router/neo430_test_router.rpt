@@ -1,0 +1,13 @@
+Router Summary:
+---------------
+    Status:  Successful
+    Runtime: 19 seconds
+
+Routing Resource Utilization:
+-----------------------------
+              Local line of tile    15599 out of 110555      14.1097%
+                          Span 4     5531 out of  23008      24.0395%
+                         Span 12      874 out of   4464      19.5789%
+                  Global network        3 out of      8      37.5%
+      Vertical Inter-LUT Connect      400 out of   4620      8.65801%
+

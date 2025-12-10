@@ -1,0 +1,18 @@
+@P:  Worst Slack : 52.366
+@P:  neo430_test|cpu_clk_r_inferred_clock - Estimated Frequency : 32.3 MHz
+@P:  neo430_test|cpu_clk_r_inferred_clock - Requested Frequency : 12.0 MHz
+@P:  neo430_test|cpu_clk_r_inferred_clock - Estimated Period : 30.954
+@P:  neo430_test|cpu_clk_r_inferred_clock - Requested Period : 83.320
+@P:  neo430_test|cpu_clk_r_inferred_clock - Slack : 52.366
+@P:  System - Estimated Frequency : 1.1 MHz
+@P:  System - Requested Frequency : 1.0 MHz
+@P:  System - Estimated Period : 935.452
+@P:  System - Requested Period : 1000.000
+@P:  System - Slack : 64.548
+@P: neo430_test Part : ice40up5ksg48
+@P: neo430_test I/O primitives : 12
+@P: neo430_test I/O Register bits : 0
+@P: neo430_test Register bits (Non I/O) : 939 (17%)
+@P: neo430_test Block Rams : 8 of 30 (26%)
+@P: neo430_test Total Luts : 1449 (27%)
+@P:  CPU Time : 0h:00m:07s

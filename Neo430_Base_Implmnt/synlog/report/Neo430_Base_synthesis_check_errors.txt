@@ -1,0 +1,9 @@
+@E: CD255 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_boot_rom.vhd":61:62:61:62|No identifier "bootloader_init_image_t" in scope
+@E: CD255 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_crc.vhd":60:56:60:56|No identifier "crc_size_c" in scope
+@E: CD255 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_imem.vhd":79:78:79:78|No identifier "application_init_image_t" in scope
+@E: Parse errors encountered - exiting
+@E: CD255 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_boot_rom.vhd":61:62:61:62|No identifier "bootloader_init_image_t" in scope
+@E: CD255 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_crc.vhd":60:56:60:56|No identifier "crc_size_c" in scope
+@E: CD255 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\hdl\neo430_imem.vhd":79:78:79:78|No identifier "application_init_image_t" in scope
+@E: Parse errors encountered - exiting
+

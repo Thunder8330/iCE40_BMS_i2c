@@ -1,0 +1,79 @@
+Running in Lattice mode
+
+
+Starting:    C:\lscc\iCEcube2.2020.12\synpbase\bin64\mbin\synbatch.exe
+Install:     C:\lscc\iCEcube2.2020.12\synpbase
+Hostname:    DESKTOP-L83DEFS
+Date:        Fri May 03 12:24:05 2024
+Version:     L-2016.09L+ice40
+
+Arguments:   -product synplify_pro -batch Neo430_Base_syn.prj
+ProductType: synplify_pro
+
+
+
+
+
+auto_infer_blackbox is not supported in current product.
+log file: "C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\Neo430_Base.srr"
+Running: Neo430_Base_Implmnt in foreground
+
+Running Neo430_Base_syn|Neo430_Base_Implmnt
+
+Running: compile (Compile) on Neo430_Base_syn|Neo430_Base_Implmnt
+# Fri May 03 12:24:05 2024
+
+Running: compile_flow (Compile Process) on Neo430_Base_syn|Neo430_Base_Implmnt
+# Fri May 03 12:24:05 2024
+
+Running: compiler (Compile Input) on Neo430_Base_syn|Neo430_Base_Implmnt
+# Fri May 03 12:24:05 2024
+Copied C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\synwork\Neo430_Base_comp.srs to C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\Neo430_Base.srs
+
+compiler completed
+# Fri May 03 12:24:12 2024
+
+Return Code: 0
+Run Time:00h:00m:07s
+
+Running: multi_srs_gen (Multi-srs Generator) on Neo430_Base_syn|Neo430_Base_Implmnt
+# Fri May 03 12:24:12 2024
+
+multi_srs_gen completed
+# Fri May 03 12:24:12 2024
+
+Return Code: 0
+Run Time:00h:00m:00s
+Copied C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\synwork\Neo430_Base_mult.srs to C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\Neo430_Base.srs
+Complete: Compile Process on Neo430_Base_syn|Neo430_Base_Implmnt
+
+Running: premap (Pre-mapping) on Neo430_Base_syn|Neo430_Base_Implmnt
+# Fri May 03 12:24:12 2024
+
+premap completed with warnings
+# Fri May 03 12:24:13 2024
+
+Return Code: 1
+Run Time:00h:00m:01s
+Complete: Compile on Neo430_Base_syn|Neo430_Base_Implmnt
+
+Running: map (Map) on Neo430_Base_syn|Neo430_Base_Implmnt
+# Fri May 03 12:24:13 2024
+License granted for 4 parallel jobs
+
+Running: fpga_mapper (Map & Optimize) on Neo430_Base_syn|Neo430_Base_Implmnt
+# Fri May 03 12:24:13 2024
+Copied C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\synwork\Neo430_Base_m.srm to C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\Neo430_Base.srm
+
+fpga_mapper completed with warnings
+# Fri May 03 12:24:21 2024
+
+Return Code: 1
+Run Time:00h:00m:08s
+Complete: Map on Neo430_Base_syn|Neo430_Base_Implmnt
+Complete: Logic Synthesis on Neo430_Base_syn|Neo430_Base_Implmnt
+
+exit status=0
+
+exit status=0
+

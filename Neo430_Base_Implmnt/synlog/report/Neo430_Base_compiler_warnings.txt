@@ -1,0 +1,153 @@
+@W: CD280 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":78:10:78:17|Unbound component SB_HFOSC mapped to black box
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":88:9:88:13|Signal clk_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":89:9:89:19|Signal clk_cycle_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":91:9:91:13|Signal sw1_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":96:9:96:15|Signal twi_sda is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":97:9:97:15|Signal twi_scl is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":107:9:107:17|Signal clk_ref_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":220:8:220:17|Signal cfu_wren_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":221:8:221:17|Signal cfu_rden_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":222:8:222:18|Signal cfu_datai_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":223:8:223:18|Signal cfu_datao_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":224:8:224:17|Signal cfu_addr_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":225:8:225:20|Signal uart_rx_sel_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":227:8:227:17|Signal uart_rxd_r is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CL279 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Pruning register bits 15 to 12 of data_o(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":126:4:126:5|Pruning unused bits 3 to 1 of ctrl_4(8 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL279 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Pruning register bits 14 to 9 of data_o(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Signal user_reg10 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Signal user_reg11 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Signal user_reg12 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Signal user_reg13 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":101:9:101:18|Signal user_reg14 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":102:9:102:18|Signal user_reg15 is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 0 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 1 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 2 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 3 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 4 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 5 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 6 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 7 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 8 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 9 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 10 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 11 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 12 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 13 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 14 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":100:9:100:18|Bit 15 of signal user_reg13 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 0 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 1 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 2 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 3 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 4 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 5 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 6 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 7 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 8 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 9 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 10 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 11 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 12 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 13 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 14 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":99:9:99:18|Bit 15 of signal user_reg12 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 0 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 1 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 2 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 3 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 4 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 5 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 6 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 7 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 8 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 9 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 10 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 11 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 12 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 13 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 14 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":98:9:98:18|Bit 15 of signal user_reg11 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 0 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 1 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 2 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 3 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 4 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 5 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 6 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 7 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 8 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 9 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 10 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 11 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 12 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 13 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 14 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL252 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":97:9:97:18|Bit 15 of signal user_reg10 is floating -- simulation mismatch possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":69:1:69:5|Signal test4 is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":68:1:68:5|Signal test3 is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":67:1:67:5|Signal test2 is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":66:1:66:5|Signal test1 is floating; a simulation mismatch is possible.
+@W: CL271 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_spi.vhd":127:4:127:5|Pruning unused bits 15 to 14 of ctrl_4(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL265 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":198:4:198:5|Removing unused bit 0 of uart_rx_sreg_4(8 downto 0). Either assign all bits or reduce the width of the signal.
+@W: CL265 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":142:4:142:5|Removing unused bit 15 of ctrl_4(15 downto 0). Either assign all bits or reduce the width of the signal.
+@W: CL265 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":142:4:142:5|Removing unused bit 11 of ctrl_4(15 downto 0). Either assign all bits or reduce the width of the signal.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_dmem.vhd":71:9:71:19|Signal dmem_file_l is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_dmem.vhd":72:9:72:19|Signal dmem_file_h is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":101:9:101:28|Signal imem_file_init_ram_l is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":102:9:102:28|Signal imem_file_init_ram_h is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":109:9:109:23|Signal imem_file_ram_l is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":110:9:110:23|Signal imem_file_ram_h is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":70:9:70:14|Signal parity is floating; a simulation mismatch is possible.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(5) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(6) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(7) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(9) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(10) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(11) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(12) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL111 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":98:4:98:5|All reachable assignments to sreg(13) are '0'; removing register. To preserve a constant register, use the syn_preserve attribute.
+@W: CL169 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cpu.vhd":170:4:170:5|Pruning unused register rd_ff_2. Make sure that there are no unused intermediate registers.
+@W: CL271 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":277:4:277:5|Pruning unused bits 8 to 7 of clk_div_ff_2(11 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":277:4:277:5|Pruning unused bits 4 to 3 of clk_div_ff_2(11 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":71:1:71:5|Signal test4 is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":70:1:70:5|Signal test3 is floating; a simulation mismatch is possible.
+@W: CL169 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":217:1:217:2|Pruning unused register clk_div_r_2(3 downto 0). Make sure that there are no unused intermediate registers.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":52:4:52:9|Input port bit 15 of sreg_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":52:4:52:9|Input port bits 13 to 9 of sreg_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":52:4:52:9|Input port bits 7 to 5 of sreg_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":56:4:56:9|Input port bit 4 of flag_i(4 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":58:4:58:9|Input port bits 28 to 12 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":51:4:51:9|Input port bits 15 to 9 of sreg_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":51:4:51:9|Input port bits 7 to 3 of sreg_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":53:4:53:9|Input port bits 28 to 20 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":53:4:53:9|Input port bits 11 to 0 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_addr_gen.vhd":54:4:54:9|Input port bits 28 to 27 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_addr_gen.vhd":54:4:54:9|Input port bits 19 to 0 of ctrl_i(28 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL260 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":165:4:165:5|Pruning register bit 9 of uart_tx_sreg(9 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":58:4:58:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":58:4:58:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":59:4:59:9|Input port bit 15 of data_i(15 downto 0) is unused 
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":59:4:59:9|Input port bit 11 of data_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_spi.vhd":51:4:51:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_spi.vhd":51:4:51:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_gpio.vhd":52:4:52:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_gpio.vhd":52:4:52:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_timer.vhd":53:4:53:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_timer.vhd":53:4:53:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":57:4:57:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":57:4:57:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":52:4:52:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":52:4:52:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":53:4:53:9|Input port bits 15 to 9 of data_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":53:4:53:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":53:4:53:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+@W: CL260 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bit 15 of data_o(15 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@W: CL279 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bits 11 to 9 of data_o(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL260 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bit 7 of data_o(15 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@W: CL279 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bits 5 to 4 of data_o(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL260 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":160:4:160:5|Pruning register bit 1 of data_o(15 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@W: CL246 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":76:4:76:9|Input port bits 15 to 7 of addr_i(15 downto 0) are unused. Assign logic for all port bits or change the input port size.
+@W: CL247 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":76:4:76:9|Input port bit 0 of addr_i(15 downto 0) is unused 
+

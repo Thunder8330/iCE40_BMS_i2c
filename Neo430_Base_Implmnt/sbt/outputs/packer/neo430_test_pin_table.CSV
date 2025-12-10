@@ -1,0 +1,70 @@
+* ******************************************************************************
+
+* iCEcube Pin Table
+
+* Version:            2020.12.27943
+
+* Build Date:         Dec  9 2020 17:31:51
+
+* File Generated:     May 3 2024 12:25:28
+
+* Purpose:            Detailed IO and package pin info
+
+* Copyright (C) 2006-2010 by Lattice Semiconductor Corp. All rights reserved.
+
+* ******************************************************************************
+
+Device, iCE40UP5K
+Package, SG48
+
+Pin Number, Pin Type Name, Signal Name, Direction, Global Buffer, IO Standard, Pull Up, Pullup resistor, Weak Pull Up, IO Function, IO Bank, Drive Strength 
+---------------, ---------------, ---------------, ---------------, ---------------, ---------------, ---------------, ---------------, ---------------, ---------------, 
+1, VCCIO_2, not used, , , , , , bottomBank, 
+2, PIO, uart_txd_o, Output, , SB_LVCMOS, No Pull Up, , , Simple Output, bottomBank, x1
+3, PIO, not used, , , , , , bottomBank, 
+4, PIO, not used, , , , , , bottomBank, 
+5, VCC, not used, , , , , , UnknownBank, 
+6, PIO, not used, , , , , , bottomBank, 
+7, CDONE, not used, , , , , , bottomBank, 
+8, CRESET_B, not used, , , , , , bottomBank, 
+9, PIO, not used, , , , , , bottomBank, 
+10, PIO, not used, , , , , , bottomBank, 
+11, PIO, not used, , , , , , bottomBank, 
+12, PIO, not used, , , , , , bottomBank, 
+13, PIO, not used, , , , , , bottomBank, 
+14, SPI_SO, spi_mosi_o, Output, , SB_LVCMOS, No Pull Up, , , Simple Output, bottomBank, x1
+15, SPI_SCK, spi_sclk_o, Output, , SB_LVCMOS, No Pull Up, , , Simple Output, bottomBank, x1
+16, SPI_SS_B, spi_cs_o, Output, , SB_LVCMOS, No Pull Up, , , Simple Output, bottomBank, x1
+17, SPI_SI, spi_miso_i, Input, , SB_LVCMOS, No Pull Up, , , Simple Input, bottomBank, x1
+18, PIO, not used, , , , , , bottomBank, 
+19, PIO, not used, , , , , , bottomBank, 
+20, PIO_GBIN, not used, , , , , , bottomBank, 
+21, PIO, not used, , , , , , bottomBank, 
+22, VDDIO_SPI, not used, , , , , , bottomBank, 
+23, PIO_I3C, test4, Output, , SB_LVCMOS, No Pull Up, , , Simple Output, topBank, x1
+24, VPP, not used, , , , , , topBank, 
+25, PIO_I3C, not used, , , , , , topBank, 
+26, PIO, test3, Output, , SB_LVCMOS, No Pull Up, , , Simple Output, topBank, x1
+27, PIO, not used, , , , , , topBank, 
+28, PIO, not used, , , , , , topBank, 
+29, AVDD_TOP, not used, , , , , , UnknownBank, 
+30, VCC, not used, , , , , , UnknownBank, 
+31, PIO, i2c_scl_io, InOut, , SB_LVCMOS, Pull Up, , , Simple Input Output Tristatable by Enable, topBank, x1
+32, PIO, i2c_sda_io, InOut, , SB_LVCMOS, Pull Up, , , Simple Input Output Tristatable by Enable, topBank, x1
+33, VCCIO_0, not used, , , , , , topBank, 
+34, PIO, test2, Output, , SB_LVCMOS, No Pull Up, , , Simple Output, topBank, x1
+35, PIO_GBIN, not used, , , , , , topBank, 
+36, PIO, not used, , , , , , topBank, 
+37, PIO_GBIN, not used, , , , , , topBank, 
+38, PIO, not used, , , , , , topBank, 
+39, PIO_RGB, not used, , , , , , topBank, 
+40, PIO_RGB, not used, , , , , , topBank, 
+41, PIO_RGB, not used, , , , , , topBank, 
+42, PIO, not used, , , , , , topBank, 
+43, PIO, test1, Output, , SB_LVCMOS, No Pull Up, , , Simple Output, topBank, x1
+44, PIO_GBIN, not used, , , , , , bottomBank, 
+45, PIO, not used, , , , , , bottomBank, 
+46, PIO, uart_rxd_i, Input, , SB_LVCMOS, No Pull Up, , , Simple Input, bottomBank, x1
+47, PIO, not used, , , , , , bottomBank, 
+48, PIO, not used, , , , , , bottomBank, 
+Total Number of Used Pins, 12

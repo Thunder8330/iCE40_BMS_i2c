@@ -1,0 +1,469 @@
+#### START OF AREA REPORT #####[
+
+Part:			ICE40UP5KSG48 (Lattice)
+
+---------------------------------------------------------------------------
+########   Utilization report for  Top level view:   neo430_test   ########
+===========================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     939                100 %                
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_test:	939 (36.88 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       1449               100 %                
+CARRYS     95                 100 %                
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_test:	1544 (60.64 % Utilization)
+
+
+MEMORY ELEMENTS
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+RAMS     8                  100 %                
+=================================================
+Total MEMORY ELEMENTS in the block neo430_test:	8 (0.31 % Utilization)
+
+
+IO PADS
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+PADS     14                 100 %                
+=================================================
+Total IO PADS in the block neo430_test:	14 (0.55 % Utilization)
+
+----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_top   ########
+Instance path:   neo430_test.neo430_top                         
+================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     933                99.4 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_test.neo430_top:	933 (36.65 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       1441               99.4 %               
+CARRYS     92                 96.8 %               
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_test.neo430_top:	1533 (60.21 % Utilization)
+
+
+MEMORY ELEMENTS
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+RAMS     8                  100 %                
+=================================================
+Total MEMORY ELEMENTS in the block neo430_test.neo430_top:	8 (0.31 % Utilization)
+
+
+IO PADS
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+PADS     2                  14.3 %               
+=================================================
+Total IO PADS in the block neo430_test.neo430_top:	2 (0.08 % Utilization)
+
+---------------------------------------------------------------------
+########   Utilization report for  cell:   neo430_boot_rom   ########
+Instance path:   neo430_top.neo430_boot_rom                          
+=====================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     18                 1.92 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_boot_rom:	18 (0.71 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     17                 1.17 %               
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_boot_rom:	17 (0.67 % Utilization)
+
+
+MEMORY ELEMENTS
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+RAMS     8                  100 %                
+=================================================
+Total MEMORY ELEMENTS in the block neo430_top.neo430_boot_rom:	8 (0.31 % Utilization)
+
+----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_cfu   ########
+Instance path:   neo430_top.neo430_cfu                          
+================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     176                18.7 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_cfu:	176 (6.91 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     145                10 %                 
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_cfu:	145 (5.70 % Utilization)
+
+----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_cpu   ########
+Instance path:   neo430_top.neo430_cpu                          
+================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     395                42.1 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_cpu:	395 (15.51 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       823                56.8 %               
+CARRYS     31                 32.6 %               
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_cpu:	854 (33.54 % Utilization)
+
+
+IO PADS
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+PADS     1                  7.14 %               
+=================================================
+Total IO PADS in the block neo430_top.neo430_cpu:	1 (0.04 % Utilization)
+
+---------------------------------------------------------------------
+########   Utilization report for  cell:   neo430_addr_gen   ########
+Instance path:   neo430_cpu.neo430_addr_gen                          
+=====================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     16                 1.7 %                
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_cpu.neo430_addr_gen:	16 (0.63 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       82                 5.66 %               
+CARRYS     15                 15.8 %               
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_cpu.neo430_addr_gen:	97 (3.81 % Utilization)
+
+----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_alu   ########
+Instance path:   neo430_cpu.neo430_alu                          
+================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     32                 3.41 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_cpu.neo430_alu:	32 (1.26 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       240                16.6 %               
+CARRYS     16                 16.8 %               
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_cpu.neo430_alu:	256 (10.05 % Utilization)
+
+--------------------------------------------------------------------
+########   Utilization report for  cell:   neo430_control   ########
+Instance path:   neo430_cpu.neo430_control                          
+====================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     85                 9.05 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_cpu.neo430_control:	85 (3.34 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     248                17.1 %               
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_cpu.neo430_control:	248 (9.74 % Utilization)
+
+
+IO PADS
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+PADS     1                  7.14 %               
+=================================================
+Total IO PADS in the block neo430_cpu.neo430_control:	1 (0.04 % Utilization)
+
+---------------------------------------------------------------------
+########   Utilization report for  cell:   neo430_reg_file   ########
+Instance path:   neo430_cpu.neo430_reg_file                          
+=====================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     260                27.7 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_cpu.neo430_reg_file:	260 (10.21 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     229                15.8 %               
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_cpu.neo430_reg_file:	229 (8.99 % Utilization)
+
+-----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_dmem   ########
+Instance path:   neo430_top.neo430_dmem                          
+=================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     1                  0.1060 %             
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_dmem:	1 (0.04 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     5                  0.3450 %             
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_dmem:	5 (0.20 % Utilization)
+
+---------------------------------------------------------------------
+########   Utilization report for  cell:   neo430_freq_gen   ########
+Instance path:   neo430_top.neo430_freq_gen                          
+=====================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     25                 2.66 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_freq_gen:	25 (0.98 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     5                  0.3450 %             
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_freq_gen:	5 (0.20 % Utilization)
+
+-----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_gpio   ########
+Instance path:   neo430_top.neo430_gpio                          
+=================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     32                 3.41 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_gpio:	32 (1.26 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     3                  0.2070 %             
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_gpio:	3 (0.12 % Utilization)
+
+-----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_imem   ########
+Instance path:   neo430_top.neo430_imem                          
+=================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     2                  0.2130 %             
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_imem:	2 (0.08 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     17                 1.17 %               
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_imem:	17 (0.67 % Utilization)
+
+----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_spi   ########
+Instance path:   neo430_top.neo430_spi                          
+================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     59                 6.28 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_spi:	59 (2.32 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       100                6.9 %                
+CARRYS     4                  4.21 %               
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_spi:	104 (4.08 % Utilization)
+
+----------------------------------------------------------------------
+########   Utilization report for  cell:   neo430_sysconfig   ########
+Instance path:   neo430_top.neo430_sysconfig                          
+======================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     8                  0.8520 %             
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_sysconfig:	8 (0.31 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name     Total elements     Utilization     Notes
+-------------------------------------------------
+LUTS     10                 0.690 %              
+=================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_sysconfig:	10 (0.39 % Utilization)
+
+------------------------------------------------------------------
+########   Utilization report for  cell:   neo430_timer   ########
+Instance path:   neo430_top.neo430_timer                          
+==================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     57                 6.07 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_timer:	57 (2.24 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       72                 4.97 %               
+CARRYS     23                 24.2 %               
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_timer:	95 (3.73 % Utilization)
+
+----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_twi   ########
+Instance path:   neo430_top.neo430_twi                          
+================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     43                 4.58 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_twi:	43 (1.69 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       98                 6.76 %               
+CARRYS     3                  3.16 %               
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_twi:	101 (3.97 % Utilization)
+
+-----------------------------------------------------------------
+########   Utilization report for  cell:   neo430_uart   ########
+Instance path:   neo430_top.neo430_uart                          
+=================================================================
+
+SEQUENTIAL ELEMENTS
+Name      Total elements     Utilization     Notes
+--------------------------------------------------
+FLOPS     91                 9.69 %               
+==================================================
+Total SEQUENTIAL ELEMENTS in the block neo430_top.neo430_uart:	91 (3.57 % Utilization)
+
+
+COMBINATIONAL LOGIC
+Name       Total elements     Utilization     Notes
+---------------------------------------------------
+LUTS       126                8.7 %                
+CARRYS     20                 21.1 %               
+===================================================
+Total COMBINATIONAL LOGIC in the block neo430_top.neo430_uart:	146 (5.73 % Utilization)
+
+#### START OF Block RAM DETAILED REPORT ####
+
+Total Block RAMs: 8
+
+neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_7
+----------------------------
+----------------------------
+
+neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_6
+----------------------------
+----------------------------
+
+neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_5
+----------------------------
+----------------------------
+
+neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_4
+----------------------------
+----------------------------
+
+neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_3
+----------------------------
+----------------------------
+
+neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_2
+----------------------------
+----------------------------
+
+neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_1
+----------------------------
+----------------------------
+
+neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0
+----------------------------
+----------------------------
+
+#### END OF  Block RAM DETAILED REPORT ####
+
+
+##### END OF AREA REPORT #####]
+

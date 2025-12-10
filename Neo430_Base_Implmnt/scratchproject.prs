@@ -1,0 +1,96 @@
+#--  Synopsys, Inc.
+#--  Version L-2016.09L+ice40
+#--  Project file C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt\scratchproject.prs
+
+#project files
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_addr_gen.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_alu.vhd"
+add_file -vhdl -lib neo430 "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_application_image.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_boot_rom.vhd"
+add_file -vhdl -lib neo430 "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_bootloader_image.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_cfu.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_control.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_cpu.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_dmem.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_exirq.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_freq_gen.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_gpio.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_imem.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_muldiv.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_pwm.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_reg_file.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_spi.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_sysconfig.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_test.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_timer.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_top.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_trng.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_twi.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_uart.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_uart_2stop.vhd"
+add_file -vhdl -lib work "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/neo430_wb_interface.vhd"
+add_file -vhdl -lib neo430 "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/library/neo430_package.vhd"
+add_file -vhdl -lib ice "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/hdl/library/vcomponent_vital.vhd"
+
+
+
+#implementation: "Neo430_Base_Implmnt"
+impl -add C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\Neo430_Base_Implmnt -type fpga
+
+#
+#implementation attributes
+
+set_option -vlog_std v2001
+set_option -project_relative_includes 1
+set_option -include_path {C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/}
+
+#device options
+set_option -technology SBTiCE40UP
+set_option -part iCE40UP5K
+set_option -package SG48
+set_option -speed_grade ""
+set_option -part_companion ""
+
+#compilation/mapping options
+set_option -top_module "neo430_test"
+
+# hdl_compiler_options
+set_option -distributed_compile 0
+
+# mapper_without_write_options
+set_option -frequency auto
+set_option -srs_instrumentation 1
+
+# mapper_options
+set_option -write_verilog 0
+set_option -write_vhdl 0
+
+# Lattice iCE40UP
+set_option -maxfan 10000
+set_option -rw_check_on_ram 0
+set_option -disable_io_insertion 0
+set_option -pipe 1
+set_option -retiming 0
+set_option -update_models_cp 0
+set_option -fix_gated_and_generated_clocks 1
+set_option -run_prop_extract 1
+
+# NFilter
+set_option -no_sequential_opt 0
+
+# sequential_optimization_options
+set_option -symbolic_fsm_compiler 1
+
+# Compiler Options
+set_option -compiler_compatible 0
+set_option -resource_sharing 1
+
+# Compiler Options
+set_option -auto_infer_blackbox 0
+
+#automatic place and route (vendor) options
+set_option -write_apr_constraint 1
+
+#set result format/file last
+project -result_file "C:/Users/PC-FHU/Documents/FPGA/Lattice/I2C_BREAK-OUT_TEST/Neo430_Base_Implmnt/Neo430_Base.edf"
+impl -active "Neo430_Base_Implmnt"

@@ -1,0 +1,54 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CD720 :"C:\lscc\iCEcube2.2020.12\synpbase\lib\vhd\std.vhd":123:18:123:21|Setting time resolution to ps
+@N:"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":48:7:48:17|Top entity is set to neo430_test.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":48:7:48:17|Synthesizing work.neo430_test.neo430_test_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":78:10:78:17|Synthesizing work.sb_hfosc.syn_black_box.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":70:7:70:16|Synthesizing work.neo430_top.neo430_top_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":45:7:45:22|Synthesizing work.neo430_sysconfig.neo430_sysconfig_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":47:7:47:21|Synthesizing work.neo430_freq_gen.neo430_freq_gen_rtl.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Register bit data_o(12) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Register bit data_o(13) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Register bit data_o(14) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_freq_gen.vhd":172:4:172:5|Register bit data_o(15) is always 0.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":46:7:46:16|Synthesizing work.neo430_twi.neo430_twi_rtl.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(9) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(10) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(11) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(12) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(13) is always 0.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":278:4:278:5|Register bit data_o(14) is always 0.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":49:7:49:16|Synthesizing work.neo430_cfu.neo430_cfu_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_timer.vhd":47:7:47:18|Synthesizing work.neo430_timer.neo430_timer_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_gpio.vhd":46:7:46:17|Synthesizing work.neo430_gpio.neo430_gpio_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_spi.vhd":45:7:45:16|Synthesizing work.neo430_spi.neo430_spi_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":45:7:45:17|Synthesizing work.neo430_uart.neo430_uart_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_boot_rom.vhd":46:7:46:21|Synthesizing work.neo430_boot_rom.neo430_boot_rom_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_dmem.vhd":47:7:47:17|Synthesizing work.neo430_dmem.neo430_dmem_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\library\vcomponent_vital.vhd":9:10:9:22|Synthesizing ice.sb_spram256ka.syn_black_box.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_imem.vhd":52:7:52:17|Synthesizing work.neo430_imem.neo430_imem_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cpu.vhd":44:7:44:16|Synthesizing work.neo430_cpu.neo430_cpu_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_addr_gen.vhd":44:7:44:21|Synthesizing work.neo430_addr_gen.neo430_addr_gen_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_alu.vhd":44:7:44:16|Synthesizing work.neo430_alu.neo430_alu_rtl.
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":44:7:44:21|Synthesizing work.neo430_reg_file.neo430_reg_file_rtl.
+@N: CD604 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":200:8:200:21|OTHERS clause is not synthesized.
+@N: CL134 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_reg_file.vhd":75:9:75:16|Found RAM reg_file, depth=16, width=16
+@N: CD630 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":44:7:44:20|Synthesizing work.neo430_control.neo430_control_rtl.
+@N: CD231 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":71:15:71:16|Using onehot encoding for type state_t. For example, enumeration reset is mapped to "100000000000000000000000".
+@N: CD604 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":105:6:105:22|OTHERS clause is not synthesized.
+@N: CD604 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":656:6:656:19|OTHERS clause is not synthesized.
+@N: CL201 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_control.vhd":118:4:118:5|Trying to extract state machine for register state.
+@N: CL189 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":165:4:165:5|Register bit uart_tx_sreg(9) is always 1.
+@N: CL201 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_uart.vhd":198:4:198:5|Trying to extract state machine for register uart_rx_avail.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_cfu.vhd":63:4:63:11|Input clkgen_i is unused.
+@N: CL201 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_twi.vhd":166:4:166:5|Trying to extract state machine for register arbiter.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":75:4:75:9|Input wren_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_sysconfig.vhd":77:4:77:9|Input data_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":114:4:114:14|Input uart1_rxd_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":116:4:116:14|Input uart2_rxd_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":126:4:126:11|Input wb_dat_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":132:4:132:11|Input wb_ack_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_top.vhd":134:4:134:12|Input ext_irq_i is unused.
+@N: CL159 :"C:\Users\PC-FHU\Documents\FPGA\Lattice\I2C_BREAK-OUT_TEST\hdl\neo430_test.vhd":51:4:51:8|Input clk_i is unused.
+@N|Running in 64-bit mode
+

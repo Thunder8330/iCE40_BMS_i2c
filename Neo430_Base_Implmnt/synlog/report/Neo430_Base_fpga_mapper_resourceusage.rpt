@@ -1,0 +1,40 @@
+---------------------------------------
+Resource Usage Report for neo430_test 
+
+Mapping to part: ice40up5ksg48
+Cell usage:
+GND             17 uses
+SB_CARRY        95 uses
+SB_DFF          154 uses
+SB_DFFE         631 uses
+SB_DFFER        12 uses
+SB_DFFESR       8 uses
+SB_DFFESS       1 use
+SB_DFFR         31 uses
+SB_DFFS         1 use
+SB_DFFSR        100 uses
+SB_DFFSS        1 use
+SB_GB           2 uses
+SB_HFOSC        1 use
+SB_RAM2048x2    8 uses
+SB_SPRAM256KA   3 uses
+VCC             17 uses
+SB_LUT4         1449 uses
+
+I/O ports: 13
+I/O primitives: 12
+SB_IO          12 uses
+
+I/O Register bits:                  0
+Register bits not including I/Os:   939 (17%)
+
+RAM/ROM usage summary
+Block Rams : 8 of 30 (26%)
+
+
+@S |Mapping Summary:
+Total  LUTs: 1449 (27%)
+
+Distribution of All Consumed LUTs = LUT4 
+Distribution of All Consumed Luts 1449 = 1449 
+

@@ -1,0 +1,974 @@
+<html><body><samp><pre>
+<!@TC:1635238885>
+# Tue Oct 26 11:01:19 2021
+
+<a name=mapperReport7></a>Synopsys Lattice Technology Mapper, Version maplat, Build 1612R, Built Dec  5 2016 10:31:39</a>
+Copyright (C) 1994-2016 Synopsys, Inc. All rights reserved. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+Product Version L-2016.09L+ice40
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 100MB peak: 100MB)
+
+@N:<a href="@N:MF248:@XP_HELP">MF248</a> : <!@TM:1635238885> | Running in 64-bit mode. 
+@N:<a href="@N:MF666:@XP_HELP">MF666</a> : <!@TM:1635238885> | Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.) 
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 101MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 101MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 101MB peak: 101MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 101MB peak: 103MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 134MB peak: 136MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+@N:<a href="@N:MT206:@XP_HELP">MT206</a> : <!@TM:1635238885> | Auto Constrain mode is enabled 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_freq_gen.vhd:148:4:148:6:@N:BN362:@XP_MSG">neo430_freq_gen.vhd(148)</a><!@TM:1635238885> | Removing sequential instance nco_core\.nco_phase_accu_2[16:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.sdffre(prim) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_freq_gen.vhd:148:4:148:6:@N:BN362:@XP_MSG">neo430_freq_gen.vhd(148)</a><!@TM:1635238885> | Removing sequential instance nco_core\.nco_phase_accu_1[16:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.sdffre(prim) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_freq_gen.vhd:148:4:148:6:@N:BN362:@XP_MSG">neo430_freq_gen.vhd(148)</a><!@TM:1635238885> | Removing sequential instance nco_core\.nco_phase_accu_0[16:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.sdffre(prim) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_freq_gen.vhd:148:4:148:6:@N:BN362:@XP_MSG">neo430_freq_gen.vhd(148)</a><!@TM:1635238885> | Removing sequential instance nco_prsc_tick[2:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_freq_gen.vhd:114:4:114:6:@N:BN362:@XP_MSG">neo430_freq_gen.vhd(114)</a><!@TM:1635238885> | Removing sequential instance wr_access\.tuning_word_2[15:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_freq_gen.vhd:114:4:114:6:@N:BN362:@XP_MSG">neo430_freq_gen.vhd(114)</a><!@TM:1635238885> | Removing sequential instance wr_access\.tuning_word_1[15:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_freq_gen.vhd:114:4:114:6:@N:BN362:@XP_MSG">neo430_freq_gen.vhd(114)</a><!@TM:1635238885> | Removing sequential instance wr_access\.tuning_word_0[15:0] (in view: work.neo430_freq_gen(neo430_freq_gen_rtl)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+<font color=#A52A2A>@W:<a href="@W:FX1039:@XP_HELP">FX1039</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_top.vhd:240:4:240:6:@W:FX1039:@XP_MSG">neo430_top.vhd(240)</a><!@TM:1635238885> | User-specified initial value defined for instance neo430_top_test_inst.rst_gen[3:0] is being ignored. </font>
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 138MB peak: 139MB)
+
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_top.vhd:257:4:257:6:@N:MO231:@XP_MSG">neo430_top.vhd(257)</a><!@TM:1635238885> | Found counter in view:work.neo430_top(neo430_top_rtl) instance clk_div[11:0] 
+Encoding state machine state[0:23] (in view: work.neo430_control(neo430_control_rtl))
+original code -> new code
+   000000000000000000000001 -> 000000000000000000000001
+   000000000000000000000010 -> 000000000000000000000010
+   000000000000000000000100 -> 000000000000000000000100
+   000000000000000000001000 -> 000000000000000000001000
+   000000000000000000010000 -> 000000000000000000010000
+   000000000000000000100000 -> 000000000000000000100000
+   000000000000000001000000 -> 000000000000000001000000
+   000000000000000010000000 -> 000000000000000010000000
+   000000000000000100000000 -> 000000000000000100000000
+   000000000000001000000000 -> 000000000000001000000000
+   000000000000010000000000 -> 000000000000010000000000
+   000000000000100000000000 -> 000000000000100000000000
+   000000000001000000000000 -> 000000000001000000000000
+   000000000010000000000000 -> 000000000010000000000000
+   000000000100000000000000 -> 000000000100000000000000
+   000000001000000000000000 -> 000000001000000000000000
+   000000010000000000000000 -> 000000010000000000000000
+   000000100000000000000000 -> 000000100000000000000000
+   000001000000000000000000 -> 000001000000000000000000
+   000010000000000000000000 -> 000010000000000000000000
+   000100000000000000000000 -> 000100000000000000000000
+   001000000000000000000000 -> 001000000000000000000000
+   010000000000000000000000 -> 010000000000000000000000
+   100000000000000000000000 -> 100000000000000000000000
+<font color=#A52A2A>@W:<a href="@W:MO160:@XP_HELP">MO160</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_control.vhd:668:4:668:6:@W:MO160:@XP_MSG">neo430_control.vhd(668)</a><!@TM:1635238885> | Register bit irq_buf[3] (in view view:work.neo430_control(neo430_control_rtl)) is always 0. To keep the instance, apply syn_preserve=1 on the instance.</font>
+<font color=#A52A2A>@W:<a href="@W:MO160:@XP_HELP">MO160</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_control.vhd:668:4:668:6:@W:MO160:@XP_MSG">neo430_control.vhd(668)</a><!@TM:1635238885> | Register bit irq_buf[2] (in view view:work.neo430_control(neo430_control_rtl)) is always 0. To keep the instance, apply syn_preserve=1 on the instance.</font>
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_control.vhd:127:4:127:6:@W:BN132:@XP_MSG">neo430_control.vhd(127)</a><!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[25] because it is equivalent to instance neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[10]. To keep the instance, apply constraint syn_preserve=1 on the instance.</font>
+<font color=#A52A2A>@W:<a href="@W:FX703:@XP_HELP">FX703</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@W:FX703:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Unable to map RAM instance reg_file[15:0] to RAM for technology specified. </font>
+@N:<a href="@N:MF135:@XP_HELP">MF135</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:MF135:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | RAM reg_file[15:0] (in view: work.neo430_reg_file(neo430_reg_file_rtl)) is 16 words by 16 bits.
+Encoding state machine uart_rx_avail[0:2] (in view: work.neo430_uart(neo430_uart_rtl))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   11 -> 10
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_uart.vhd:191:4:191:6:@N:MO231:@XP_MSG">neo430_uart.vhd(191)</a><!@TM:1635238885> | Found counter in view:work.neo430_uart(neo430_uart_rtl) instance uart_rx_baud_cnt[7:0] 
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_uart.vhd:158:4:158:6:@N:MO231:@XP_MSG">neo430_uart.vhd(158)</a><!@TM:1635238885> | Found counter in view:work.neo430_uart(neo430_uart_rtl) instance uart_tx_baud_cnt[7:0] 
+@N:<a href="@N:MF179:@XP_HELP">MF179</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_timer.vhd:155:21:155:32:@N:MF179:@XP_MSG">neo430_timer.vhd(155)</a><!@TM:1635238885> | Found 16 by 16 bit equality operator ('==') match (in view: work.neo430_timer(neo430_timer_rtl))
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_cfu.vhd:185:1:185:3:@N:MO231:@XP_MSG">neo430_cfu.vhd(185)</a><!@TM:1635238885> | Found counter in view:work.neo430_cfu(neo430_cfu_rtl) instance time_local_lat[31:0] 
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_cfu.vhd:185:1:185:3:@N:MO231:@XP_MSG">neo430_cfu.vhd(185)</a><!@TM:1635238885> | Found counter in view:work.neo430_cfu(neo430_cfu_rtl) instance time_local_cnt[31:0] 
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_cfu.vhd:185:1:185:3:@N:MO231:@XP_MSG">neo430_cfu.vhd(185)</a><!@TM:1635238885> | Found counter in view:work.neo430_cfu(neo430_cfu_rtl) instance user_reg3[15:0] 
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_cfu.vhd:185:1:185:3:@N:MO231:@XP_MSG">neo430_cfu.vhd(185)</a><!@TM:1635238885> | Found counter in view:work.neo430_cfu(neo430_cfu_rtl) instance gnss_cnt_r[20:0] 
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_cfu.vhd:158:1:158:3:@N:MO231:@XP_MSG">neo430_cfu.vhd(158)</a><!@TM:1635238885> | Found counter in view:work.neo430_cfu(neo430_cfu_rtl) instance time_1hz_cnt[15:0] 
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_cfu.vhd:185:1:185:3:@N:MO231:@XP_MSG">neo430_cfu.vhd(185)</a><!@TM:1635238885> | Found counter in view:work.neo430_cfu(neo430_cfu_rtl) instance seascan_cnt_r[9:0] 
+@N:<a href="@N:MF794:@XP_HELP">MF794</a> : <!@TM:1635238885> | RAM reg_file[15:0] required 256 registers during mapping  
+
+Starting factoring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 142MB peak: 143MB)
+
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_control.vhd:668:4:668:6:@N:BN362:@XP_MSG">neo430_control.vhd(668)</a><!@TM:1635238885> | Removing sequential instance neo430_cpu_inst.neo430_control_inst.irq_vec[1] (in view: work.neo430_top(neo430_top_rtl)) because it does not drive other instances.
+
+Finished factoring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 167MB peak: 168MB)
+
+@N:<a href="@N:MF578:@XP_HELP">MF578</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_gpio.vhd:136:4:136:6:@N:MF578:@XP_MSG">neo430_gpio.vhd(136)</a><!@TM:1635238885> | Incompatible asynchronous control logic preventing generated clock conversion of neo430_top_test_inst.neo430_gpio_inst_true\.neo430_gpio_inst.data_o[8] (in view: work.neo430_test(neo430_test_rtl)).
+
+Finished gated-clock and generated-clock conversion (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 160MB peak: 168MB)
+
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[10] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[11] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[10] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[11] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[8] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[8] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[5] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[5] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[14] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_reg_file.vhd:75:9:75:17:@N:BN362:@XP_MSG">neo430_reg_file.vhd(75)</a><!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[14] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances.
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 155MB peak: 168MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 156MB peak: 168MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 156MB peak: 168MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 155MB peak: 168MB)
+
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_00 = A200080C0CDA9A6ABC9A000CC060C2A0C80ECA0808C0FEDCBC0C42BCDEFAA1E1.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_01 = DC68C00CCEC9C8965CD88640C3A0A2A81456789A80ACA0C0AFC200E0E00E4E99.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_02 = A42AE0100C8063CC0A0CCC40A0EEE59C00C00C752A72C4542E767019C49C20E0.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_03 = 0EAE89A189A40002DCC0D806C809C08000420AC80AACAEC0A42A0AC80AACA5C0.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_04 = A801DCA8A80ACA2CA4CA6CAC0A42806CA06EEFF01EE919A60109200EDC088001.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_05 = 1DCA8A80A2CA4CA6CA8C0A42806CA06EEFF01EE1A409DDCCE9DCE2980C78A789.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_06 = AE09ADD6CC764EE083CADCE9949ADCE65ADCEEEA402C80E0DC83C88456789A0A.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_07 = C69A7C8A20420F242CCCCE80200C2020D0C0A260C8282E2820202C2026056789.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_08 = 78A81CC60AAC00C80CC2D4EA2C80BC92CA9C9ACA0C96CA7C9CC9CAEC94CA5C90.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_09 = 94B9CFFEEEBCA9AA0A4CB59A05309A000C559A08389A000429AAC697ACC45266.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_0A = DCC2D022DDD0EFC00C2C0FAA40D8A2AA0CBA80020DDDDDDDDDDD027DFD39A9AB.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_0B = 0D99A80ACA8A40DC99A80FC7C0200C5D9DFCA098C8C2AA402AAD7289789A02C0.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_0C = 408020CECE0C0320C20C20CDCC4E0D6D040200D0CCCCCCCCCC0D4DFC80ACAAA4.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_0D = 791CEE8E2799702575555AAF0AA1C5AA245020508A430AECD2E0BDC2D0A98765.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_0E = E0F241A803300A1A80D200ACA802500A7A22501062A51CF2045A0E0AE79F2B0E.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0.INIT_0F = 00000000000000000000000000000000000000000043420ADAAAE22049B350E4.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_00 = 0735B836B4484873040034B4435B50DB48BD3438BA30333335B50900000BF1F3.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_01 = 648F3D360F384538E300833B50003F1420000000838080343F3AB170904BA300.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_02 = 3A907321B43B80323108002310800084D36D371210010000100F10884084E37B.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_03 = 08010002000E3003F02A38B03BBB733B4BA93343B08489743A903343B0848074.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_04 = 0833F48733B808018018018643A9BB07EB030200806430083208AB1720086B08.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_05 = 3F48733B8018018018D743A9BB07EB03020080630838001048004236B0000000.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_06 = 0432820030000273803866000048660F1864F3733B049BAB6481383000000033.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_07 = 1F3813836B08BFBB83002F3B81B48BEB48300B5B5A888E8E8E898E8037B00000.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_08 = 3823F02CB893BB50132A303873BBA78F18638F18638F18538F1828438F18438F.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_09 = 000040000F1F100838A3C6783807783BB4077838067830307789384889303637.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_0A = F02A33A8F02A3F3530103F359B00606F310083A8030000000000A810F7074101.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_0B = B700083848B39B60400C3F35736B330407079318484003830060763000003A13.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_0C = 33B0B30844383033A83A832F02A308A33ACB3084300000000008A3F383848D39.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_0D = 666422544666705406764306530665307762776263443F000133F00133333333.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_0E = 6266740725503340724503340725503350333262540666643340020026664402.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1.INIT_0F = 0000000000000000000000000000000000000000004464234000276277676523.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_00 = 2000260629C2C2500322162300623352A5260C152603111116230322222DF2F0.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_01 = 232600034A0280026003500234310F2C3222222260292306000620003000F0C2.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_02 = 0F326036236227010303AA1030CAAC280020024187030AA0384F20C28C280002.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_03 = 0C01FEC322210300B3DF05270120016262F311A62C2320060F3211A62C232006.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_04 = 26023321062292012012012360F3120012001210E13E2226030C62001A0C620D.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_05 = 2332106220120120120060F3120012001210E1322602383A728AC2062EEDC222.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_06 = 230322700639E960270222485932235F2223A020020312222327050222222211.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_07 = 250270506203F00FC3CC8F0F36235242350000623F3F3F3F3F3F3F3006222222.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_08 = 020073D12270023000EF00027012002F22702F22702F22702F2282702F22702F.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_09 = B8FF3DDCCF2F222402707004020004002300040200040000002702C227030505.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_0A = 73DF01FCB3EF0005003500036290243403FE60FD00CDDDDDDDAAF38C00003CE0.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_0B = 22C2260292506229C22500000152008C00005032A27000600390050C22221F21.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_0C = 11F701E0DC101321FC1FC1DB3EF00CF01FF010C00CCCCCCCCC03F00060292506.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_0D = EE4F0E5590E411F2A04380572004F0054132AAC8AA3D13300331330331111111.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_0E = 094FF5A00A9A80D200AFA80B300A3A806810029DACA24F4F03FEAEEAEEE4F0FE.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2.INIT_0F = 0000000000000000000000000000000000000000000D010E4300A4F1F0503203.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_00 = 0E5E0E5E055050E538005E05E5E055E05E0E555E0E5055555E05D4000002E4A5.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_01 = 550E5E553D805E50E538E5E05381EE5590000000E50501CE51EE0151C135E550.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_02 = 5EC0E54E05E00E5E541545E541545F05E55E5538380D3850D38E51505505E5E0.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_03 = 15155559000E5555285E5E0E5E0155E0E0EC555E0505015E5EC0555E0505015E.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_04 = 0E54380E5E00501501501505E5ECE015E01454515455900E5415E0155515E015.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_05 = 4380E5E0015015015015E5ECE015E014545154590E50754550555E5E05555000.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_06 = 0E5407514555F5E50E5055538550555E5055D5E5E038E0E0550E5E5000000055.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_07 = 5E50E5E5E0D5E15E54445E5E5E05E0E0535DE5E05E5E5E5E5E5E5E5D5E000000.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_08 = 50E5285E00E5E053185E5D50E5E0150E50E50E50E50E50E50E5050E50E50E50E.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_09 = 838557545E5E500E50E5318E50318E5E05318E50318E5E53180E50500E5E5E5E.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_0A = 285E55E5285E51EE50DE51E4E053838E5469E5E50CC444444445E53815155383.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_0B = 05500E5050E5E055500E51E145E01438151EE540505318E538515E5500005E55.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_0C = 55E555C0555055C5EF5E555285E515E55EEE5151C44444444415E51EE5050E5E.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_0D = 3777135553767544116763776367763667642175216553800D45380D45555555.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_0E = 3767761122416354122516355122416345223265251677673255133133767153.
+@N:<a href="@N:FX276:@XP_HELP">FX276</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_boot_rom.vhd:98:17:98:25:@N:FX276:@XP_MSG">neo430_boot_rom.vhd(98)</a><!@TM:1635238885> | Initial value neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3.INIT_0F = 1111111111111111111111111111111111111111111537125511167773736636.
+@N:<a href="@N:FX211:@XP_HELP">FX211</a> : <!@TM:1635238885> | Packed ROM neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0[15:0] (10 input, 16 output) to Block SelectRAM  
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_1_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_2_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_3_sr_rst because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_1_sr_rst_0 because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst_0. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_2_sr_rst_0 because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst_0. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_3_sr_rst_0 because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_rst_0. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_1_sr_en_0 because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_en_0. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_2_sr_en_0 because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_en_0. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+<font color=#A52A2A>@W:<a href="@W:BN132:@XP_HELP">BN132</a> : <!@TM:1635238885> | Removing instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_3_sr_en_0 because it is equivalent to instance neo430_top_test_inst.neo430_boot_rom_inst_true.neo430_boot_rom_inst.mem_file_access.rdata_1_0_0_sr_en_0. To keep the instance, apply constraint syn_preserve=1 on the instance.</font> 
+@N:<a href="@N:MF794:@XP_HELP">MF794</a> : <!@TM:1635238885> | RAM reg_file[15:0] required 246 registers during mapping  
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3_OLD_0[2] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_3_OLD_0[3] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2_OLD_0[2] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_2_OLD_0[3] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1_OLD_0[2] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_1_OLD_0[3] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_sr_rst (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_sr_rst_0 (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_sr_en_0 (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_OLD_0[0] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_OLD_0[1] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_OLD_0[2] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:BN362:@XP_HELP">BN362</a> : <!@TM:1635238885> | Removing sequential instance neo430_top_test_inst.neo430_boot_rom_inst_true\.neo430_boot_rom_inst.mem_file_access\.rdata_1_0_0_OLD_0[3] (in view: work.neo430_test(neo430_test_rtl)) because it does not drive other instances. 
+@N:<a href="@N:MF794:@XP_HELP">MF794</a> : <!@TM:1635238885> | RAM reg_file[15:0] required 246 registers during mapping  
+
+Finished preparing to map (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:02s; Memory used current: 155MB peak: 168MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 199MB peak: 202MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:03s		   985.29ns		2015 /      1121
+@A:<a href="@A:BN291:@XP_HELP">BN291</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_cfu.vhd:185:1:185:3:@A:BN291:@XP_MSG">neo430_cfu.vhd(185)</a><!@TM:1635238885> | Boundary register neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.gnss_loc_lat_r (in view: work.neo430_test(neo430_test_rtl)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+@N:<a href="@N:FX1017:@XP_HELP">FX1017</a> : <!@TM:1635238885> | SB_GB inserted on the net test4_c. 
+@N:<a href="@N:FX1016:@XP_HELP">FX1016</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_test.vhd:69:4:69:9:@N:FX1016:@XP_MSG">neo430_test.vhd(69)</a><!@TM:1635238885> | SB_GB_IO inserted on the port pll_i.
+@N:<a href="@N:FX1017:@XP_HELP">FX1017</a> : <!@TM:1635238885> | SB_GB inserted on the net seascan_50khz_o_c. 
+@N:<a href="@N:FX1016:@XP_HELP">FX1016</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_test.vhd:51:4:51:9:@N:FX1016:@XP_MSG">neo430_test.vhd(51)</a><!@TM:1635238885> | SB_GB_IO inserted on the port clk_i.
+@N:<a href="@N:FX1017:@XP_HELP">FX1017</a> : <!@TM:1635238885> | SB_GB inserted on the net neo430_top_test_inst.rst_gen_i[3]. 
+@N:<a href="@N:FX1017:@XP_HELP">FX1017</a> : <!@TM:1635238885> | SB_GB inserted on the net neo430_top_test_inst.N_326_0. 
+@N:<a href="@N:FX1017:@XP_HELP">FX1017</a> : <!@TM:1635238885> | SB_GB inserted on the net neo430_top_test_inst.cpu_bus\.rd_en_i. 
+@N:<a href="@N:FX1017:@XP_HELP">FX1017</a> : <!@TM:1635238885> | SB_GB inserted on the net neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_local_late. 
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:03s; Memory used current: 198MB peak: 202MB)
+
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:03s; Memory used current: 198MB peak: 202MB)
+
+
+
+@S |Clock Optimization Summary
+
+
+<a name=clockReport8></a>#### START OF CLOCK OPTIMIZATION REPORT #####[</a>
+
+2 non-gated/non-generated clock tree(s) driving 20 clock pin(s) of sequential element(s)
+2 gated/generated clock tree(s) driving 1105 clock pin(s) of sequential element(s)
+0 instances converted, 1105 sequential instances remain driven by gated/generated clocks
+
+============================ Non-Gated/Non-Generated Clocks ============================
+Clock Tree ID     Driving Element      Drive Element Type     Fanout     Sample Instance
+----------------------------------------------------------------------------------------
+<a href="@|S:pll_i_ibuf_gb_io@|E:pll_cnt_r[10]@|F:@syn_sample_clock_path1==CKID0003@|M:ClockId0003  @XP_NAMES_BY_PROP">ClockId0003 </a>       pll_i_ibuf_gb_io     SB_GB_IO               18         pll_cnt_r[10]  
+<a href="@|S:clk_i_ibuf_gb_io@|E:clk_lat[0]@|F:@syn_sample_clock_path1==CKID0004@|M:ClockId0004  @XP_NAMES_BY_PROP">ClockId0004 </a>       clk_i_ibuf_gb_io     SB_GB_IO               2          clk_lat[0]     
+========================================================================================
+========================================================================================================== Gated/Generated Clocks ===========================================================================================================
+Clock Tree ID     Driving Element     Drive Element Type     Fanout     Sample Instance                                                                Explanation                                                                           
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<a href="@|S:clk_lat[1]@|E:neo430_top_test_inst.clk_div[11]@|F:@syn_sample_clock_path==CKID0001@|M:ClockId0001  @XP_NAMES_BY_PROP">ClockId0001 </a>       clk_lat[1]          SB_DFFR                1088       neo430_top_test_inst.clk_div[11]                                               Inferred clock from port clk_i_ibuf_gb_io (in view: work.neo430_test(neo430_test_rtl))
+<a href="@|S:seascan_50khz_r@|E:neo430_top_test_inst.neo430_cfu_inst_true.neo430_cfu_inst.time_1hz_cnt[15]@|F:@syn_sample_clock_path==CKID0002@|M:ClockId0002  @XP_NAMES_BY_PROP">ClockId0002 </a>       seascan_50khz_r     SB_DFFR                17         neo430_top_test_inst.neo430_cfu_inst_true.neo430_cfu_inst.time_1hz_cnt[15]     Inferred clock from port pll_i_ibuf_gb_io (in view: work.neo430_test(neo430_test_rtl))
+=============================================================================================================================================================================================================================================
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######]
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 168MB peak: 202MB)
+
+Writing Analyst data base C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\synwork\Neo430_Base_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 196MB peak: 202MB)
+
+Writing EDIF Netlist and constraint files
+@N:<a href="@N:BW103:@XP_HELP">BW103</a> : <!@TM:1635238885> | The default time unit for the Synopsys Constraint File (SDC or FDC) is 1ns. 
+@N:<a href="@N:BW107:@XP_HELP">BW107</a> : <!@TM:1635238885> | Synopsys Constraint File capacitance units using default value of 1pF  
+@N:<a href="@N:FX1056:@XP_HELP">FX1056</a> : <!@TM:1635238885> | Writing EDF file: C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\Neo430_Base.edf 
+L-2016.09L+ice40
+
+Finished Writing EDIF Netlist and constraint files (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:04s; Memory used current: 198MB peak: 202MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:04s; Memory used current: 195MB peak: 202MB)
+
+<font color=#A52A2A>@W:<a href="@W:MT246:@XP_HELP">MT246</a> : <a href="c:\users\pc-fhu\documents\fpga\lattice\456.011.402 - time module\hdl\neo430_dmem.vhd:105:2:105:17:@W:MT246:@XP_MSG">neo430_dmem.vhd(105)</a><!@TM:1635238885> | Blackbox SB_SPRAM256KA is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results) </font>
+<font color=#A52A2A>@W:<a href="@W:MT420:@XP_HELP">MT420</a> : <!@TM:1635238885> | Found inferred clock neo430_test|clk_i with period 1000.00ns. Please declare a user-defined clock on object "p:clk_i"</font> 
+<font color=#A52A2A>@W:<a href="@W:MT420:@XP_HELP">MT420</a> : <!@TM:1635238885> | Found inferred clock neo430_test|pll_i with period 1000.00ns. Please declare a user-defined clock on object "p:pll_i"</font> 
+@N:<a href="@N:MT615:@XP_HELP">MT615</a> : <!@TM:1635238885> | Found clock neo430_test|seascan_50khz_o_derived_clock with period 1000.00ns  
+@N:<a href="@N:MT615:@XP_HELP">MT615</a> : <!@TM:1635238885> | Found clock neo430_test|test4_derived_clock with period 1000.00ns  
+
+
+<a name=timingReport9></a>##### START OF TIMING REPORT #####[</a>
+# Timing Report written on Tue Oct 26 11:01:25 2021
+#
+
+
+Top view:               neo430_test
+Requested Frequency:    1.0 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N:<a href="@N:MT320:@XP_HELP">MT320</a> : <!@TM:1635238885> | This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report. 
+
+@N:<a href="@N:MT322:@XP_HELP">MT322</a> : <!@TM:1635238885> | Clock constraints include only register-to-register paths associated with each individual clock. 
+
+
+
+<a name=performanceSummary10></a>Performance Summary</a>
+*******************
+
+
+Worst slack in design: 979.025
+
+                                              Requested     Estimated     Requested     Estimated                  Clock                                Clock                
+Starting Clock                                Frequency     Frequency     Period        Period        Slack        Type                                 Group                
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_test|clk_i                             1.0 MHz       211.9 MHz     1000.000      4.718         995.282      inferred                             Autoconstr_clkgroup_0
+neo430_test|pll_i                             1.0 MHz       95.9 MHz      1000.000      10.423        989.577      inferred                             Autoconstr_clkgroup_1
+neo430_test|seascan_50khz_o_derived_clock     1.0 MHz       141.0 MHz     1000.000      7.094         1985.812     derived (from neo430_test|pll_i)     Autoconstr_clkgroup_1
+neo430_test|test4_derived_clock               1.0 MHz       66.3 MHz      1000.000      15.079        1969.841     derived (from neo430_test|clk_i)     Autoconstr_clkgroup_0
+System                                        1.0 MHz       48.6 MHz      1000.000      20.591        979.409      system                               system_clkgroup      
+=============================================================================================================================================================================
+
+
+
+
+
+<a name=clockRelationships11></a>Clock Relationships</a>
+*******************
+
+Clocks                                                                                |    rise  to  rise      |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Starting                                   Ending                                     |  constraint  slack     |  constraint  slack  |  constraint  slack  |  constraint  slack
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+System                                     neo430_test|test4_derived_clock            |  1000.000    979.409   |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|clk_i                          neo430_test|clk_i                          |  1000.000    995.282   |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|pll_i                          neo430_test|pll_i                          |  1000.000    989.577   |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|pll_i                          neo430_test|test4_derived_clock            |  Diff grp    -         |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|test4_derived_clock            System                                     |  1000.000    979.025   |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|test4_derived_clock            neo430_test|test4_derived_clock            |  1000.000    1969.841  |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|test4_derived_clock            neo430_test|seascan_50khz_o_derived_clock  |  Diff grp    -         |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|seascan_50khz_o_derived_clock  neo430_test|test4_derived_clock            |  Diff grp    -         |  No paths    -      |  No paths    -      |  No paths    -    
+neo430_test|seascan_50khz_o_derived_clock  neo430_test|seascan_50khz_o_derived_clock  |  1000.000    1985.812  |  No paths    -      |  No paths    -      |  No paths    -    
+===============================================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+<a name=interfaceInfo12></a>Interface Information </a>
+*********************
+
+No IO constraint found
+
+
+
+====================================
+<a name=clockReport13></a>Detailed Report for Clock: neo430_test|clk_i</a>
+====================================
+
+
+
+<a name=startingSlack14></a>Starting Points with Worst Slack</a>
+********************************
+
+               Starting                                                 Arrival            
+Instance       Reference             Type        Pin     Net            Time        Slack  
+               Clock                                                                       
+-------------------------------------------------------------------------------------------
+clk_lat[0]     neo430_test|clk_i     SB_DFFR     Q       clk_lat[0]     0.796       995.282
+clk_lat[1]     neo430_test|clk_i     SB_DFFR     Q       test4_i        0.796       995.354
+===========================================================================================
+
+
+<a name=endingSlack15></a>Ending Points with Worst Slack</a>
+******************************
+
+               Starting                                                   Required            
+Instance       Reference             Type        Pin     Net              Time         Slack  
+               Clock                                                                          
+----------------------------------------------------------------------------------------------
+clk_lat[0]     neo430_test|clk_i     SB_DFFR     D       clk_lat_i[0]     999.845      995.282
+clk_lat[1]     neo430_test|clk_i     SB_DFFR     D       N_4_0            999.845      995.282
+==============================================================================================
+
+
+
+<a name=worstPaths16></a>Worst Path Information</a>
+<a href="C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\synlog\Neo430_Base_fpga_mapper.srr:srsfC:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\Neo430_Base.srs:fp:54762:55254:@XP_NAMES_GATE">View Worst Path in Analyst</a>
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      1000.000
+    - Setup time:                            0.155
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         999.845
+
+    - Propagation time:                      4.563
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 995.282
+
+    Number of logic level(s):                1
+    Starting point:                          clk_lat[0] / Q
+    Ending point:                            clk_lat[1] / D
+    The start point is clocked by            neo430_test|clk_i [rising] on pin C
+    The end   point is clocked by            neo430_test|clk_i [rising] on pin C
+
+Instance / Net                 Pin      Pin               Arrival     No. of    
+Name               Type        Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------
+clk_lat[0]         SB_DFFR     Q        Out     0.796     0.796       -         
+clk_lat[0]         Net         -        -       1.599     -           2         
+clk_lat_RNO[1]     SB_LUT4     I0       In      -         2.395       -         
+clk_lat_RNO[1]     SB_LUT4     O        Out     0.661     3.056       -         
+N_4_0              Net         -        -       1.507     -           1         
+clk_lat[1]         SB_DFFR     D        In      -         4.563       -         
+================================================================================
+Total path delay (propagation time + setup) of 4.718 is 1.612(34.2%) logic and 3.106(65.8%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+
+====================================
+<a name=clockReport17></a>Detailed Report for Clock: neo430_test|pll_i</a>
+====================================
+
+
+
+<a name=startingSlack18></a>Starting Points with Worst Slack</a>
+********************************
+
+                           Starting                                                             Arrival            
+Instance                   Reference             Type        Pin     Net                        Time        Slack  
+                           Clock                                                                                   
+-------------------------------------------------------------------------------------------------------------------
+pll_cnt_r[0]               neo430_test|pll_i     SB_DFFR     Q       pll_cnt_r[0]               0.796       989.577
+pll_cnt_r[10]              neo430_test|pll_i     SB_DFFR     Q       pll_cnt_r[10]              0.796       989.649
+pll_cnt_r[4]               neo430_test|pll_i     SB_DFFR     Q       pll_cnt_r[4]               0.796       989.670
+pll_cnt_r[5]               neo430_test|pll_i     SB_DFFR     Q       pll_cnt_r[5]               0.796       989.742
+pll_cnt_r[6]               neo430_test|pll_i     SB_DFFR     Q       pll_cnt_r[6]               0.796       989.773
+pll_cnt_r[7]               neo430_test|pll_i     SB_DFFR     Q       pll_cnt_r[7]               0.796       989.866
+seascan_50khz_cnt_r[2]     neo430_test|pll_i     SB_DFFR     Q       seascan_50khz_cnt_r[2]     0.796       991.485
+pll_cnt_r[2]               neo430_test|pll_i     SB_DFFR     Q       pll_cnt_r[2]               0.796       991.506
+seascan_50khz_cnt_r[3]     neo430_test|pll_i     SB_DFFR     Q       seascan_50khz_cnt_r[3]     0.796       991.558
+pll_cnt_r[9]               neo430_test|pll_i     SB_DFFR     Q       pll_cnt_r[9]               0.796       991.558
+===================================================================================================================
+
+
+<a name=endingSlack19></a>Ending Points with Worst Slack</a>
+******************************
+
+                           Starting                                                               Required            
+Instance                   Reference             Type        Pin     Net                          Time         Slack  
+                           Clock                                                                                      
+----------------------------------------------------------------------------------------------------------------------
+pll_cnt_r[2]               neo430_test|pll_i     SB_DFFR     D       pll_cnt_r_3[2]               999.845      989.577
+pll_cnt_r[4]               neo430_test|pll_i     SB_DFFR     D       pll_cnt_r_3[4]               999.845      989.577
+pll_cnt_r[5]               neo430_test|pll_i     SB_DFFR     D       pll_cnt_r_3[5]               999.845      989.577
+pll_cnt_r[6]               neo430_test|pll_i     SB_DFFR     D       pll_cnt_r_3[6]               999.845      989.577
+pll_cnt_r[7]               neo430_test|pll_i     SB_DFFR     D       pll_cnt_r_3[7]               999.845      989.577
+pll_cnt_r[8]               neo430_test|pll_i     SB_DFFR     D       pll_cnt_r_3[8]               999.845      989.577
+seascan_50khz_r            neo430_test|pll_i     SB_DFFR     D       seascan_50khz_r              999.845      991.485
+seascan_50khz_cnt_r[2]     neo430_test|pll_i     SB_DFFR     D       seascan_50khz_cnt_r_3[2]     999.845      991.506
+pll_o                      neo430_test|pll_i     SB_DFFR     D       pll_o_0                      999.845      991.516
+seascan_50khz_cnt_r[4]     neo430_test|pll_i     SB_DFFR     D       seascan_50khz_cnt_r_3[4]     999.845      991.558
+======================================================================================================================
+
+
+
+<a name=worstPaths20></a>Worst Path Information</a>
+<a href="C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\synlog\Neo430_Base_fpga_mapper.srr:srsfC:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\Neo430_Base.srs:fp:60495:61875:@XP_NAMES_GATE">View Worst Path in Analyst</a>
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      1000.000
+    - Setup time:                            0.155
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         999.845
+
+    - Propagation time:                      10.268
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 989.577
+
+    Number of logic level(s):                4
+    Starting point:                          pll_cnt_r[0] / Q
+    Ending point:                            pll_cnt_r[2] / D
+    The start point is clocked by            neo430_test|pll_i [rising] on pin C
+    The end   point is clocked by            neo430_test|pll_i [rising] on pin C
+
+Instance / Net                           Pin      Pin               Arrival     No. of    
+Name                         Type        Name     Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------
+pll_cnt_r[0]                 SB_DFFR     Q        Out     0.796     0.796       -         
+pll_cnt_r[0]                 Net         -        -       1.599     -           4         
+pll_cnt_r_RNIR7H3[10]        SB_LUT4     I0       In      -         2.395       -         
+pll_cnt_r_RNIR7H3[10]        SB_LUT4     O        Out     0.661     3.056       -         
+un2_pll_cnt_r_i_i_a2_1_3     Net         -        -       1.371     -           1         
+pll_cnt_r_RNIQE4L[2]         SB_LUT4     I2       In      -         4.427       -         
+pll_cnt_r_RNIQE4L[2]         SB_LUT4     O        Out     0.558     4.986       -         
+un6_pll_cnt_r_i_a2_0         Net         -        -       1.371     -           2         
+pll_cnt_r_RNILTTT[1]         SB_LUT4     I3       In      -         6.356       -         
+pll_cnt_r_RNILTTT[1]         SB_LUT4     O        Out     0.465     6.822       -         
+N_110                        Net         -        -       1.371     -           6         
+pll_cnt_r_RNO[2]             SB_LUT4     I0       In      -         8.193       -         
+pll_cnt_r_RNO[2]             SB_LUT4     O        Out     0.569     8.761       -         
+pll_cnt_r_3[2]               Net         -        -       1.507     -           1         
+pll_cnt_r[2]                 SB_DFFR     D        In      -         10.268      -         
+==========================================================================================
+Total path delay (propagation time + setup) of 10.423 is 3.204(30.7%) logic and 7.219(69.3%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+
+====================================
+<a name=clockReport21></a>Detailed Report for Clock: neo430_test|seascan_50khz_o_derived_clock</a>
+====================================
+
+
+
+<a name=startingSlack22></a>Starting Points with Worst Slack</a>
+********************************
+
+                                                                                Starting                                                                               Arrival             
+Instance                                                                        Reference                                     Type        Pin     Net                  Time        Slack   
+                                                                                Clock                                                                                                      
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[0]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[0]      0.796       1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[1]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[1]      0.796       1985.884
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[2]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[2]      0.796       1985.915
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[3]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[3]      0.796       1986.008
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[4]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[4]      0.796       1987.648
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[5]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[5]      0.796       1987.720
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[6]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[6]      0.796       1987.751
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[7]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[7]      0.796       1989.484
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[8]      neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[8]      0.796       1989.556
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[10]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     Q       time_1hz_cnt[10]     0.796       1989.566
+===========================================================================================================================================================================================
+
+
+<a name=endingSlack23></a>Ending Points with Worst Slack</a>
+******************************
+
+                                                                               Starting                                                                                 Required             
+Instance                                                                       Reference                                     Type        Pin     Net                    Time         Slack   
+                                                                               Clock                                                                                                         
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[0]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[0]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[1]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[1]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[2]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[2]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[3]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[3]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[4]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[4]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[5]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[5]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[6]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[6]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[7]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[7]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[8]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[8]     1999.845     1985.812
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[9]     neo430_test|seascan_50khz_o_derived_clock     SB_DFFR     D       time_1hz_cnt_lm[9]     1999.845     1985.812
+=============================================================================================================================================================================================
+
+
+
+<a name=worstPaths24></a>Worst Path Information</a>
+<a href="C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\synlog\Neo430_Base_fpga_mapper.srr:srsfC:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\Neo430_Base.srs:fp:69814:73006:@XP_NAMES_GATE">View Worst Path in Analyst</a>
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      2000.000
+    - Setup time:                            0.155
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         1999.845
+
+    - Propagation time:                      14.033
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 1985.812
+
+    Number of logic level(s):                6
+    Starting point:                          neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[0] / Q
+    Ending point:                            neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[0] / D
+    The start point is clocked by            neo430_test|seascan_50khz_o_derived_clock [rising] on pin C
+    The end   point is clocked by            neo430_test|seascan_50khz_o_derived_clock [rising] on pin C
+    -Timing constraint applied as multi cycle path with factor 2 (from c:neo430_test|seascan_50khz_o_derived_clock to c:neo430_test|seascan_50khz_o_derived_clock)
+
+Instance / Net                                                                                       Pin      Pin               Arrival     No. of    
+Name                                                                                     Type        Name     Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[0]               SB_DFFR     Q        Out     0.796     0.796       -         
+time_1hz_cnt[0]                                                                          Net         -        -       1.599     -           4         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNIIA6O[0]       SB_LUT4     I0       In      -         2.395       -         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNIIA6O[0]       SB_LUT4     O        Out     0.661     3.056       -         
+un1_time_1hz_cnt_1lt5_0                                                                  Net         -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNIADBA1[4]      SB_LUT4     I3       In      -         4.427       -         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNIADBA1[4]      SB_LUT4     O        Out     0.465     4.893       -         
+un1_time_1hz_cnt_1lt7_0                                                                  Net         -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNIBPGS1[7]      SB_LUT4     I3       In      -         6.263       -         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNIBPGS1[7]      SB_LUT4     O        Out     0.465     6.729       -         
+un1_time_1hz_cnt_1lt13_0                                                                 Net         -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNII8V93[15]     SB_LUT4     I2       In      -         8.100       -         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNII8V93[15]     SB_LUT4     O        Out     0.558     8.658       -         
+un1_time_1hz_cnt_1_0                                                                     Net         -        -       1.371     -           1         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.sync_req_en_r_RNISS2O4        SB_LUT4     I2       In      -         10.029      -         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.sync_req_en_r_RNISS2O4        SB_LUT4     O        Out     0.558     10.587      -         
+un1_sync_req_en_r_0_i                                                                    Net         -        -       1.371     -           16        
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNO[0]           SB_LUT4     I0       In      -         11.958      -         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt_RNO[0]           SB_LUT4     O        Out     0.569     12.526      -         
+time_1hz_cnt_lm[0]                                                                       Net         -        -       1.507     -           1         
+neo430_top_test_inst.neo430_cfu_inst_true\.neo430_cfu_inst.time_1hz_cnt[0]               SB_DFFR     D        In      -         14.033      -         
+======================================================================================================================================================
+Total path delay (propagation time + setup) of 14.188 is 4.227(29.8%) logic and 9.961(70.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+
+====================================
+<a name=clockReport25></a>Detailed Report for Clock: neo430_test|test4_derived_clock</a>
+====================================
+
+
+
+<a name=startingSlack26></a>Starting Points with Worst Slack</a>
+********************************
+
+                                                                                          Starting                                                                     Arrival            
+Instance                                                                                  Reference                           Type        Pin     Net                  Time        Slack  
+                                                                                          Clock                                                                                           
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[17]                         neo430_test|test4_derived_clock     SB_DFF      Q       ctrl_bus[17]         0.796       979.025
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[18]                         neo430_test|test4_derived_clock     SB_DFF      Q       ctrl_bus[18]         0.796       979.097
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[15]                         neo430_test|test4_derived_clock     SB_DFF      Q       ctrl_bus[15]         0.796       981.130
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[16]                         neo430_test|test4_derived_clock     SB_DFF      Q       ctrl_bus[16]         0.796       981.161
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[1]                          neo430_test|test4_derived_clock     SB_DFF      Q       ctrl_bus[1]          0.796       981.552
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[2]                          neo430_test|test4_derived_clock     SB_DFF      Q       ctrl_bus[2]          0.796       981.624
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram0_[15]     neo430_test|test4_derived_clock     SB_DFFE     Q       reg_file_ram0_15     0.796       981.655
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram1_[15]     neo430_test|test4_derived_clock     SB_DFFE     Q       reg_file_ram1_15     0.796       981.748
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram4_[15]     neo430_test|test4_derived_clock     SB_DFFE     Q       reg_file_ram4_15     0.796       981.748
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram5_[15]     neo430_test|test4_derived_clock     SB_DFFE     Q       reg_file_ram5_15     0.796       981.841
+==========================================================================================================================================================================================
+
+
+<a name=endingSlack27></a>Ending Points with Worst Slack</a>
+******************************
+
+                                                                                 Starting                                                                           Required            
+Instance                                                                         Reference                           Type              Pin            Net           Time         Slack  
+                                                                                 Clock                                                                                                  
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                            neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[11]     wdata[11]     1000.000     979.025
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[11]     wdata[11]     1000.000     979.025
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[11]     wdata[11]     1000.000     979.025
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                            neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[9]      wdata[9]      1000.000     979.425
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[9]      wdata[9]      1000.000     979.425
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[9]      wdata[9]      1000.000     979.425
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                            neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[7]      wdata[7]      1000.000     980.289
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                            neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[15]     wdata[15]     1000.000     980.289
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[7]      wdata[7]      1000.000     980.289
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     neo430_test|test4_derived_clock     SB_SPRAM256KA     DATAIN[15]     wdata[15]     1000.000     980.289
+========================================================================================================================================================================================
+
+
+
+<a name=worstPaths28></a>Worst Path Information</a>
+<a href="C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\synlog\Neo430_Base_fpga_mapper.srr:srsfC:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\Neo430_Base.srs:fp:80781:91680:@XP_NAMES_GATE">View Worst Path in Analyst</a>
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      1000.000
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    + Estimated clock delay at ending point: 0.000
+    = Required time:                         1000.000
+
+    - Propagation time:                      20.975
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     979.025
+
+    Number of logic level(s):                20
+    Starting point:                          neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[17] / Q
+    Ending point:                            neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst / DATAIN[11]
+    The start point is clocked by            neo430_test|test4_derived_clock [rising] on pin C
+    The end   point is clocked by            System [rising]
+
+Instance / Net                                                                                                      Pin            Pin               Arrival     No. of    
+Name                                                                                              Type              Name           Dir     Delay     Time        Fan Out(s)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl[17]                                 SB_DFF            Q              Out     0.796     0.796       -         
+ctrl_bus[17]                                                                                      Net               -              -       1.599     -           43        
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.carry_in_v_1_0_o2[0]                         SB_LUT4           I0             In      -         2.395       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.carry_in_v_1_0_o2[0]                         SB_LUT4           O              Out     0.661     3.056       -         
+N_496_0                                                                                           Net               -              -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.binary_arithmetic_core\.un12_ctrl_i_0_o2     SB_LUT4           I0             In      -         4.427       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.binary_arithmetic_core\.un12_ctrl_i_0_o2     SB_LUT4           O              Out     0.661     5.089       -         
+carry_null_v_0                                                                                    Net               -              -       1.371     -           18        
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIHA1K1[0]                          SB_LUT4           I1             In      -         6.460       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIHA1K1[0]                          SB_LUT4           O              Out     0.589     7.049       -         
+op_b_ff_RNIHA1K1[0]                                                                               Net               -              -       0.905     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_0_c                         SB_CARRY          I0             In      -         7.954       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_0_c                         SB_CARRY          CO             Out     0.380     8.334       -         
+un7_add_lo_v_cry_0                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_1_c                         SB_CARRY          CI             In      -         8.348       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_1_c                         SB_CARRY          CO             Out     0.186     8.534       -         
+un7_add_lo_v_cry_1                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_2_c                         SB_CARRY          CI             In      -         8.548       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_2_c                         SB_CARRY          CO             Out     0.186     8.734       -         
+un7_add_lo_v_cry_2                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_3_c                         SB_CARRY          CI             In      -         8.748       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_3_c                         SB_CARRY          CO             Out     0.186     8.934       -         
+un7_add_lo_v_cry_3                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_4_c                         SB_CARRY          CI             In      -         8.948       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_4_c                         SB_CARRY          CO             Out     0.186     9.134       -         
+un7_add_lo_v_cry_4                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_5_c                         SB_CARRY          CI             In      -         9.148       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_5_c                         SB_CARRY          CO             Out     0.186     9.334       -         
+un7_add_lo_v_cry_5                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_6_c                         SB_CARRY          CI             In      -         9.348       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_6_c                         SB_CARRY          CO             Out     0.186     9.534       -         
+un7_add_lo_v_cry_6                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_7_c                         SB_CARRY          CI             In      -         9.548       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_lo_v_cry_7_c                         SB_CARRY          CO             Out     0.186     9.734       -         
+un7_add_lo_v_cry_7                                                                                Net               -              -       0.014     -           3         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_0_c                         SB_CARRY          CI             In      -         9.748       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_0_c                         SB_CARRY          CO             Out     0.186     9.934       -         
+un7_add_hi_v_cry_0                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_1_c                         SB_CARRY          CI             In      -         9.948       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_1_c                         SB_CARRY          CO             Out     0.186     10.134      -         
+un7_add_hi_v_cry_1                                                                                Net               -              -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_2_c                         SB_CARRY          CI             In      -         10.148      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_2_c                         SB_CARRY          CO             Out     0.186     10.334      -         
+un7_add_hi_v_cry_2                                                                                Net               -              -       0.386     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_2_c_RNIBDAM1                SB_LUT4           I3             In      -         10.720      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.un7_add_hi_v_cry_2_c_RNIBDAM1                SB_LUT4           O              Out     0.465     11.185      -         
+un7_add_hi_v_cry_2_c_RNIBDAM1                                                                     Net               -              -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIMUF92[11]                         SB_LUT4           I0             In      -         12.556      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_b_ff_RNIMUF92[11]                         SB_LUT4           O              Out     0.661     13.217      -         
+op_b_ff_RNIMUF92[11]                                                                              Net               -              -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIQQ5C4[12]                         SB_LUT4           I1             In      -         14.588      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIQQ5C4[12]                         SB_LUT4           O              Out     0.558     15.146      -         
+alu_res_11_ns_1[11]                                                                               Net               -              -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIOBVT7[11]                         SB_LUT4           I3             In      -         16.517      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_alu_inst.op_a_ff_RNIOBVT7[11]                         SB_LUT4           O              Out     0.465     16.982      -         
+alu_res[11]                                                                                       Net               -              -       1.371     -           4         
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl_RNIJ0978[19]                        SB_LUT4           I1             In      -         18.353      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.ctrl_RNIJ0978[19]                        SB_LUT4           O              Out     0.589     18.943      -         
+N_270                                                                                             Net               -              -       1.371     -           3         
+neo430_top_test_inst.neo430_cpu_inst.dio_swap_RNICF01H                                            SB_LUT4           I0             In      -         20.314      -         
+neo430_top_test_inst.neo430_cpu_inst.dio_swap_RNICF01H                                            SB_LUT4           O              Out     0.661     20.975      -         
+wdata[11]                                                                                         Net               -              -       0.000     -           10        
+neo430_top_test_inst.neo430_dmem_inst.dmem_spram_inst                                             SB_SPRAM256KA     DATAIN[11]     In      -         20.975      -         
+===========================================================================================================================================================================
+Total path delay (propagation time + setup) of 20.975 is 8.348(39.8%) logic and 12.627(60.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+
+====================================
+<a name=clockReport29></a>Detailed Report for Clock: System</a>
+====================================
+
+
+
+<a name=startingSlack30></a>Starting Points with Worst Slack</a>
+********************************
+
+                                                                                 Starting                                                            Arrival            
+Instance                                                                         Reference     Type              Pin             Net                 Time        Slack  
+                                                                                 Clock                                                                                  
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[10]     spram_do_hi[10]     0.000       979.409
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         System        SB_SPRAM256KA     DATAOUT[10]     spram_do_lo[10]     0.000       979.441
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[1]      spram_do_hi[1]      0.000       981.211
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[0]      spram_do_hi[0]      0.000       981.228
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[9]      spram_do_hi[9]      0.000       981.242
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst     System        SB_SPRAM256KA     DATAOUT[8]      spram_do_hi[8]      0.000       981.259
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         System        SB_SPRAM256KA     DATAOUT[1]      spram_do_lo[1]      0.000       981.304
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         System        SB_SPRAM256KA     DATAOUT[0]      spram_do_lo[0]      0.000       981.321
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         System        SB_SPRAM256KA     DATAOUT[9]      spram_do_lo[9]      0.000       981.335
+neo430_top_test_inst.neo430_imem_inst.imem_spram_lo_inst                         System        SB_SPRAM256KA     DATAOUT[8]      spram_do_lo[8]      0.000       981.352
+========================================================================================================================================================================
+
+
+<a name=endingSlack31></a>Ending Points with Worst Slack</a>
+******************************
+
+                                                                                          Starting                                              Required            
+Instance                                                                                  Reference     Type        Pin     Net                 Time         Slack  
+                                                                                          Clock                                                                     
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram0_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram1_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram2_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram3_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram4_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram5_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram6_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram7_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram8_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram9_[15]     System        SB_DFFE     D       in_data_0_i[15]     999.845      979.409
+====================================================================================================================================================================
+
+
+
+<a name=worstPaths32></a>Worst Path Information</a>
+<a href="C:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\synlog\Neo430_Base_fpga_mapper.srr:srsfC:\Users\PC-FHU\Documents\FPGA\Lattice\456.011.402 - Time module\Neo430_Base_Implmnt\Neo430_Base.srs:fp:98914:110575:@XP_NAMES_GATE">View Worst Path in Analyst</a>
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      1000.000
+    - Setup time:                            0.155
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         999.845
+
+    - Propagation time:                      20.436
+    - Clock delay at starting point:         0.000 (ideal)
+    - Estimated clock delay at start point:  -0.000
+    = Slack (non-critical) :                 979.409
+
+    Number of logic level(s):                22
+    Starting point:                          neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst / DATAOUT[10]
+    Ending point:                            neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram0_[15] / D
+    The start point is clocked by            System [rising]
+    The end   point is clocked by            neo430_test|test4_derived_clock [rising] on pin C
+
+Instance / Net                                                                                                 Pin             Pin               Arrival     No. of    
+Name                                                                                         Type              Name            Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst                 SB_SPRAM256KA     DATAOUT[10]     Out     0.000     0.000       -         
+spram_do_hi[10]                                                                              Net               -               -       0.000     -           1         
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst_RNIT54G         SB_LUT4           I1              In      -         0.000       -         
+neo430_top_test_inst.neo430_imem_inst.imem_spram_hi_bank\.imem_spram_hi_inst_RNIT54G         SB_LUT4           O               Out     0.589     0.589       -         
+N_849                                                                                        Net               -               -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.un4_exirq_rdata_i_1[10]             SB_LUT4           I0              In      -         1.960       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.un4_exirq_rdata_i_1[10]             SB_LUT4           O               Out     0.569     2.529       -         
+un4_exirq_rdata_i_1[10]                                                                      Net               -               -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.un4_exirq_rdata_i[10]               SB_LUT4           I3              In      -         3.900       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_control_inst.un4_exirq_rdata_i[10]               SB_LUT4           O               Out     0.424     4.324       -         
+N_19_0                                                                                       Net               -               -       1.371     -           8         
+neo430_top_test_inst.neo430_cpu_inst.dio_swap_RNIMCK48                                       SB_LUT4           I0              In      -         5.694       -         
+neo430_top_test_inst.neo430_cpu_inst.dio_swap_RNIMCK48                                       SB_LUT4           O               Out     0.661     6.356       -         
+mdi[2]                                                                                       Net               -               -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.offset_v_0[2]                      SB_LUT4           I0              In      -         7.727       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.offset_v_0[2]                      SB_LUT4           O               Out     0.661     8.389       -         
+N_67                                                                                         Net               -               -       1.371     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_axb_2_l_fx            SB_LUT4           I0              In      -         9.759       -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_axb_2_l_fx            SB_LUT4           O               Out     0.661     10.421      -         
+un2_addr_add_axb_2_l_fx                                                                      Net               -               -       0.905     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_2_c               SB_CARRY          I0              In      -         11.326      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_2_c               SB_CARRY          CO              Out     0.380     11.706      -         
+un2_addr_add_cry_2                                                                           Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_3_c               SB_CARRY          CI              In      -         11.720      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_3_c               SB_CARRY          CO              Out     0.186     11.906      -         
+un2_addr_add_cry_3                                                                           Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_4_c               SB_CARRY          CI              In      -         11.919      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_4_c               SB_CARRY          CO              Out     0.186     12.105      -         
+un2_addr_add_cry_4                                                                           Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_5_c               SB_CARRY          CI              In      -         12.120      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_5_c               SB_CARRY          CO              Out     0.186     12.306      -         
+un2_addr_add_cry_5                                                                           Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_6_c               SB_CARRY          CI              In      -         12.320      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_6_c               SB_CARRY          CO              Out     0.186     12.506      -         
+un2_addr_add_cry_6                                                                           Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_7_c               SB_CARRY          CI              In      -         12.520      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_7_c               SB_CARRY          CO              Out     0.186     12.706      -         
+un2_addr_add_cry_7                                                                           Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_8_c               SB_CARRY          CI              In      -         12.720      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_8_c               SB_CARRY          CO              Out     0.186     12.906      -         
+un2_addr_add_cry_8                                                                           Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_9_c               SB_CARRY          CI              In      -         12.919      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_9_c               SB_CARRY          CO              Out     0.186     13.105      -         
+un2_addr_add_cry_9                                                                           Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_10_c              SB_CARRY          CI              In      -         13.120      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_10_c              SB_CARRY          CO              Out     0.186     13.306      -         
+un2_addr_add_cry_10                                                                          Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_11_c              SB_CARRY          CI              In      -         13.320      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_11_c              SB_CARRY          CO              Out     0.186     13.506      -         
+un2_addr_add_cry_11                                                                          Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_12_c              SB_CARRY          CI              In      -         13.520      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_12_c              SB_CARRY          CO              Out     0.186     13.706      -         
+un2_addr_add_cry_12                                                                          Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_13_c              SB_CARRY          CI              In      -         13.720      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_13_c              SB_CARRY          CO              Out     0.186     13.906      -         
+un2_addr_add_cry_13                                                                          Net               -               -       0.014     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_14_c              SB_CARRY          CI              In      -         13.919      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_14_c              SB_CARRY          CO              Out     0.186     14.105      -         
+un2_addr_add_cry_14                                                                          Net               -               -       0.386     -           1         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_14_c_RNICH5NG     SB_LUT4           I3              In      -         14.492      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_addr_gen_inst.un2_addr_add_cry_14_c_RNICH5NG     SB_LUT4           O               Out     0.465     14.957      -         
+addr_fb[15]                                                                                  Net               -               -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.in_data[15]                        SB_LUT4           I0              In      -         16.328      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.in_data[15]                        SB_LUT4           O               Out     0.569     16.896      -         
+in_data_0[15]                                                                                Net               -               -       1.371     -           2         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.in_data_0_i[15]                    SB_LUT4           I0              In      -         18.267      -         
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.in_data_0_i[15]                    SB_LUT4           O               Out     0.661     18.929      -         
+in_data_0_i[15]                                                                              Net               -               -       1.507     -           16        
+neo430_top_test_inst.neo430_cpu_inst.neo430_reg_file_inst.reg_file_reg_file_ram0_[15]        SB_DFFE           D               In      -         20.436      -         
+=======================================================================================================================================================================
+Total path delay (propagation time + setup) of 20.591 is 8.028(39.0%) logic and 12.563(61.0%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+None
+
+Finished final timing analysis (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:04s; Memory used current: 195MB peak: 202MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:04s; Memory used current: 195MB peak: 202MB)
+
+---------------------------------------
+<a name=resourceUsage33></a>Resource Usage Report for neo430_test </a>
+
+Mapping to part: ice40up5ksg48
+Cell usage:
+GND             16 uses
+SB_CARRY        309 uses
+SB_DFF          131 uses
+SB_DFFE         565 uses
+SB_DFFER        147 uses
+SB_DFFESR       8 uses
+SB_DFFR         122 uses
+SB_DFFS         32 uses
+SB_DFFSR        84 uses
+SB_DFFSS        32 uses
+SB_GB           6 uses
+SB_RAM1024x4    4 uses
+SB_SPRAM256KA   3 uses
+VCC             16 uses
+SB_LUT4         1877 uses
+
+I/O ports: 21
+I/O primitives: 21
+SB_GB_IO       2 uses
+SB_IO          19 uses
+
+I/O Register bits:                  0
+Register bits not including I/Os:   1121 (21%)
+
+RAM/ROM usage summary
+Block Rams : 4 of 30 (13%)
+
+Total load per clock:
+   neo430_test|clk_i: 1
+   neo430_test|pll_i: 1
+   neo430_test|test4_derived_clock: 1
+   neo430_test|seascan_50khz_o_derived_clock: 2
+
+@S |Mapping Summary:
+Total  LUTs: 1877 (35%)
+
+Distribution of All Consumed LUTs = LUT4 
+Distribution of All Consumed Luts 1877 = 1877 
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:04s; Memory used current: 36MB peak: 202MB)
+
+Process took 0h:00m:05s realtime, 0h:00m:04s cputime
+# Tue Oct 26 11:01:25 2021
+
+###########################################################]
+
+</pre></samp></body></html>
